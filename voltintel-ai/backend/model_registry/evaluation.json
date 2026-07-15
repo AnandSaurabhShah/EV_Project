@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "thresholds": {
+    "battery_mae": 1.2
+  },
+  "metrics": {
+    "battery_mae": 0.7135930831264976,
+    "rows": 900,
+    "feature_schema": [
+      "cycles",
+      "temperature_c",
+      "depth_of_discharge",
+      "fast_charge_ratio"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version": "local-v1",
+  "seed": 4317,
+  "models": [
+    "battery_degradation",
+    "anomaly_detector",
+    "supplier_scorer",
+    "charging_optimizer"
+  ],
+  "open_source_only": true
+}

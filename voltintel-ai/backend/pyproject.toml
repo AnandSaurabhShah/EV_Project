@@ -1,0 +1,33 @@
+[project]
+name = "voltintel-ai-backend"
+version = "1.0.0"
+description = "Local-only VoltIntel AI backend"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi",
+  "uvicorn",
+  "pydantic",
+  "sqlalchemy",
+  "alembic",
+  "python-jose",
+  "passlib[argon2]",
+  "pandas",
+  "numpy",
+  "scikit-learn",
+  "xgboost",
+  "statsmodels",
+  "pulp",
+  "pytest",
+  "httpx",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "black"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 140
+

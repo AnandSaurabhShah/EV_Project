@@ -1,0 +1,6302 @@
+[
+  {
+    "cycles": 329,
+    "temperature_c": 50.75677867984964,
+    "depth_of_discharge": 0.9401636693398717,
+    "fast_charge_ratio": 0.7093848361857199,
+    "soh": 89.45963214376997
+  },
+  {
+    "cycles": 1025,
+    "temperature_c": 18.997930478018365,
+    "depth_of_discharge": 0.41858607957042315,
+    "fast_charge_ratio": 0.7355396683332845,
+    "soh": 93.41965509452334
+  },
+  {
+    "cycles": 758,
+    "temperature_c": 32.650774962100485,
+    "depth_of_discharge": 0.362758828205392,
+    "fast_charge_ratio": 0.6143580816207973,
+    "soh": 96.56668650646284
+  },
+  {
+    "cycles": 134,
+    "temperature_c": 51.0843113017411,
+    "depth_of_discharge": 0.3077636172298637,
+    "fast_charge_ratio": 0.743169068690091,
+    "soh": 99.47509578309077
+  },
+  {
+    "cycles": 1281,
+    "temperature_c": 19.162246658761045,
+    "depth_of_discharge": 0.5290549529886845,
+    "fast_charge_ratio": 0.5294066760958052,
+    "soh": 88.33965756894466
+  },
+  {
+    "cycles": 927,
+    "temperature_c": 40.678134151304405,
+    "depth_of_discharge": 0.602098659673791,
+    "fast_charge_ratio": 0.09526194566813938,
+    "soh": 91.93613211999856
+  },
+  {
+    "cycles": 626,
+    "temperature_c": 23.431877617788032,
+    "depth_of_discharge": 0.3855251815117716,
+    "fast_charge_ratio": 0.870832746565088,
+    "soh": 96.332032050311
+  },
+  {
+    "cycles": 854,
+    "temperature_c": 23.431348822660723,
+    "depth_of_discharge": 0.689256738176502,
+    "fast_charge_ratio": 0.8692260595084023,
+    "soh": 84.07492158501819
+  },
+  {
+    "cycles": 1052,
+    "temperature_c": 29.637622121239957,
+    "depth_of_discharge": 0.9251141274546507,
+    "fast_charge_ratio": 0.27849492757574446,
+    "soh": 75.20565178327244
+  },
+  {
+    "cycles": 888,
+    "temperature_c": 28.529413941255967,
+    "depth_of_discharge": 0.2958925154896979,
+    "fast_charge_ratio": 0.32301237353328155,
+    "soh": 97.77120535009497
+  },
+  {
+    "cycles": 520,
+    "temperature_c": 24.686507745837993,
+    "depth_of_discharge": 0.3187263438863341,
+    "fast_charge_ratio": 0.7118971311321821,
+    "soh": 98.07550760336504
+  },
+  {
+    "cycles": 86,
+    "temperature_c": 51.45498078194968,
+    "depth_of_discharge": 0.7171134823651129,
+    "fast_charge_ratio": 0.3320703571797455,
+    "soh": 98.67634070728374
+  },
+  {
+    "cycles": 979,
+    "temperature_c": 21.521174195192398,
+    "depth_of_discharge": 0.9509950398735648,
+    "fast_charge_ratio": 0.09954940626233097,
+    "soh": 78.76065575013936
+  },
+  {
+    "cycles": 1230,
+    "temperature_c": 29.125322435029837,
+    "depth_of_discharge": 0.34121989621496107,
+    "fast_charge_ratio": 0.017072508520634033,
+    "soh": 96.77925406240098
+  },
+  {
+    "cycles": 50,
+    "temperature_c": 28.055488457420687,
+    "depth_of_discharge": 0.39927333260352027,
+    "fast_charge_ratio": 0.6158230355392781,
+    "soh": 99.70676474192655
+  },
+  {
+    "cycles": 432,
+    "temperature_c": 35.217611655831035,
+    "depth_of_discharge": 0.29455680689308505,
+    "fast_charge_ratio": 0.21809616109578894,
+    "soh": 98.98489921204299
+  },
+  {
+    "cycles": 712,
+    "temperature_c": 21.288122136509596,
+    "depth_of_discharge": 0.6672335759456808,
+    "fast_charge_ratio": 0.8467005135614087,
+    "soh": 87.69705862508454
+  },
+  {
+    "cycles": 249,
+    "temperature_c": 22.22065144402957,
+    "depth_of_discharge": 0.8068367448493133,
+    "fast_charge_ratio": 0.8371875953501411,
+    "soh": 93.73109321092035
+  },
+  {
+    "cycles": 1282,
+    "temperature_c": 40.60196511039176,
+    "depth_of_discharge": 0.7047537338439454,
+    "fast_charge_ratio": 0.7020023068306634,
+    "soh": 77.10464287221484
+  },
+  {
+    "cycles": 1234,
+    "temperature_c": 25.40154921795739,
+    "depth_of_discharge": 0.31951761518347876,
+    "fast_charge_ratio": 0.03645293593867576,
+    "soh": 97.11915921456097
+  },
+  {
+    "cycles": 923,
+    "temperature_c": 27.66146498179502,
+    "depth_of_discharge": 0.25139189844719173,
+    "fast_charge_ratio": 0.027153752547096465,
+    "soh": 98.66502728141884
+  },
+  {
+    "cycles": 193,
+    "temperature_c": 40.93272429567499,
+    "depth_of_discharge": 0.8954853584525199,
+    "fast_charge_ratio": 0.04319040367242536,
+    "soh": 96.42567112161434
+  },
+  {
+    "cycles": 1088,
+    "temperature_c": 42.95152524332775,
+    "depth_of_discharge": 0.7994610004942374,
+    "fast_charge_ratio": 0.2832203356425303,
+    "soh": 80.76135311589823
+  },
+  {
+    "cycles": 920,
+    "temperature_c": 46.022303592436096,
+    "depth_of_discharge": 0.6413540475920209,
+    "fast_charge_ratio": 0.1397442264746344,
+    "soh": 90.5806905447287
+  },
+  {
+    "cycles": 409,
+    "temperature_c": 19.75511423532405,
+    "depth_of_discharge": 0.31444609028440745,
+    "fast_charge_ratio": 0.6039230931290269,
+    "soh": 98.6125551955704
+  },
+  {
+    "cycles": 1170,
+    "temperature_c": 26.86089495033399,
+    "depth_of_discharge": 0.3206794872093814,
+    "fast_charge_ratio": 0.6289987759653247,
+    "soh": 95.83497641438356
+  },
+  {
+    "cycles": 161,
+    "temperature_c": 23.30731892231199,
+    "depth_of_discharge": 0.44583594509646185,
+    "fast_charge_ratio": 0.11936518956489989,
+    "soh": 99.20365641960754
+  },
+  {
+    "cycles": 766,
+    "temperature_c": 27.813313488118546,
+    "depth_of_discharge": 0.3872909511539804,
+    "fast_charge_ratio": 0.8698704476537077,
+    "soh": 95.47294371103749
+  },
+  {
+    "cycles": 598,
+    "temperature_c": 21.293463326191723,
+    "depth_of_discharge": 0.8452103871438829,
+    "fast_charge_ratio": 0.349715747676656,
+    "soh": 87.62831091206837
+  },
+  {
+    "cycles": 965,
+    "temperature_c": 29.162961410798125,
+    "depth_of_discharge": 0.3078893541551687,
+    "fast_charge_ratio": 0.8090549853263662,
+    "soh": 96.50032188497904
+  },
+  {
+    "cycles": 894,
+    "temperature_c": 49.47630304620883,
+    "depth_of_discharge": 0.36963642887660675,
+    "fast_charge_ratio": 0.3812575551792336,
+    "soh": 96.33589686704492
+  },
+  {
+    "cycles": 353,
+    "temperature_c": 47.32375163407738,
+    "depth_of_discharge": 0.47961641136508165,
+    "fast_charge_ratio": 0.6671144225280583,
+    "soh": 97.0913412662676
+  },
+  {
+    "cycles": 800,
+    "temperature_c": 43.47112182777873,
+    "depth_of_discharge": 0.3822825979609424,
+    "fast_charge_ratio": 0.27842539892461715,
+    "soh": 96.7417434029586
+  },
+  {
+    "cycles": 639,
+    "temperature_c": 32.47709681226953,
+    "depth_of_discharge": 0.5439032661948293,
+    "fast_charge_ratio": 0.10086887742376548,
+    "soh": 95.43838228652059
+  },
+  {
+    "cycles": 73,
+    "temperature_c": 28.31127594352121,
+    "depth_of_discharge": 0.31650678171208424,
+    "fast_charge_ratio": 0.5584665564861607,
+    "soh": 99.73732947140314
+  },
+  {
+    "cycles": 613,
+    "temperature_c": 43.047723864847505,
+    "depth_of_discharge": 0.6320143599219248,
+    "fast_charge_ratio": 0.24013034307363382,
+    "soh": 93.40804247398916
+  },
+  {
+    "cycles": 1034,
+    "temperature_c": 30.533175819617696,
+    "depth_of_discharge": 0.4038738395540203,
+    "fast_charge_ratio": 0.17502567441218345,
+    "soh": 95.68184112054138
+  },
+  {
+    "cycles": 819,
+    "temperature_c": 45.49459029037166,
+    "depth_of_discharge": 0.3002432338035054,
+    "fast_charge_ratio": 0.3482680840406967,
+    "soh": 97.82094924521323
+  },
+  {
+    "cycles": 672,
+    "temperature_c": 29.03719973572789,
+    "depth_of_discharge": 0.26877077451611814,
+    "fast_charge_ratio": 0.41800412411291527,
+    "soh": 98.50864025535239
+  },
+  {
+    "cycles": 1171,
+    "temperature_c": 50.144210314471906,
+    "depth_of_discharge": 0.7652606809982733,
+    "fast_charge_ratio": 0.14044568974453073,
+    "soh": 82.94971661098124
+  },
+  {
+    "cycles": 559,
+    "temperature_c": 51.6177782312127,
+    "depth_of_discharge": 0.5281161500355093,
+    "fast_charge_ratio": 0.42558434135772344,
+    "soh": 95.19587252870741
+  },
+  {
+    "cycles": 41,
+    "temperature_c": 32.517868705733946,
+    "depth_of_discharge": 0.6820113910541996,
+    "fast_charge_ratio": 0.6626660499008298,
+    "soh": 99.30488862914653
+  },
+  {
+    "cycles": 248,
+    "temperature_c": 46.49002381098204,
+    "depth_of_discharge": 0.5685165540640437,
+    "fast_charge_ratio": 0.4156705570115011,
+    "soh": 97.52904355138001
+  },
+  {
+    "cycles": 483,
+    "temperature_c": 50.351263310110824,
+    "depth_of_discharge": 0.5030392873816705,
+    "fast_charge_ratio": 0.0326936015318293,
+    "soh": 97.17500763208461
+  },
+  {
+    "cycles": 983,
+    "temperature_c": 22.38315230760481,
+    "depth_of_discharge": 0.5766742404469074,
+    "fast_charge_ratio": 0.8461433856510294,
+    "soh": 87.31546272027725
+  },
+  {
+    "cycles": 1020,
+    "temperature_c": 19.694034542727948,
+    "depth_of_discharge": 0.46621459486405936,
+    "fast_charge_ratio": 0.6073340890588743,
+    "soh": 92.4423594020951
+  },
+  {
+    "cycles": 134,
+    "temperature_c": 26.62988439169517,
+    "depth_of_discharge": 0.6116171213418806,
+    "fast_charge_ratio": 0.8747510888687261,
+    "soh": 98.00965329336002
+  },
+  {
+    "cycles": 847,
+    "temperature_c": 36.66446749997728,
+    "depth_of_discharge": 0.8289892638635793,
+    "fast_charge_ratio": 0.8463527800415768,
+    "soh": 77.40935706421335
+  },
+  {
+    "cycles": 1284,
+    "temperature_c": 42.90658319871747,
+    "depth_of_discharge": 0.678613929156177,
+    "fast_charge_ratio": 0.6680674162171282,
+    "soh": 79.12908974895646
+  },
+  {
+    "cycles": 212,
+    "temperature_c": 25.02129088594114,
+    "depth_of_discharge": 0.57748196243333,
+    "fast_charge_ratio": 0.47832716519217255,
+    "soh": 97.75702586019882
+  },
+  {
+    "cycles": 381,
+    "temperature_c": 41.56648652511805,
+    "depth_of_discharge": 0.2743274356217442,
+    "fast_charge_ratio": 0.7963586148825715,
+    "soh": 98.87888376729396
+  },
+  {
+    "cycles": 101,
+    "temperature_c": 26.572555384838576,
+    "depth_of_discharge": 0.7388599045037938,
+    "fast_charge_ratio": 0.5789793803056679,
+    "soh": 98.13556281209112
+  },
+  {
+    "cycles": 768,
+    "temperature_c": 27.03116594205829,
+    "depth_of_discharge": 0.48162113098998033,
+    "fast_charge_ratio": 0.7711989852316539,
+    "soh": 93.34086184277344
+  },
+  {
+    "cycles": 981,
+    "temperature_c": 23.599355839161596,
+    "depth_of_discharge": 0.7769548656350941,
+    "fast_charge_ratio": 0.7898351671679186,
+    "soh": 77.69385166806093
+  },
+  {
+    "cycles": 946,
+    "temperature_c": 43.40207530931151,
+    "depth_of_discharge": 0.2761067580541349,
+    "fast_charge_ratio": 0.3653833030399195,
+    "soh": 97.8501052440737
+  },
+  {
+    "cycles": 645,
+    "temperature_c": 30.485097797223382,
+    "depth_of_discharge": 0.5619273650572489,
+    "fast_charge_ratio": 0.05534880967386874,
+    "soh": 95.27303558016811
+  },
+  {
+    "cycles": 620,
+    "temperature_c": 30.635826920171365,
+    "depth_of_discharge": 0.7716236696875163,
+    "fast_charge_ratio": 0.03436633148629773,
+    "soh": 91.60425698994021
+  },
+  {
+    "cycles": 570,
+    "temperature_c": 18.496012099950597,
+    "depth_of_discharge": 0.6313952908105436,
+    "fast_charge_ratio": 0.17926757461999274,
+    "soh": 94.18083592423294
+  },
+  {
+    "cycles": 884,
+    "temperature_c": 46.555093857345426,
+    "depth_of_discharge": 0.7422718467833416,
+    "fast_charge_ratio": 0.2690653375006002,
+    "soh": 86.64205080014234
+  },
+  {
+    "cycles": 772,
+    "temperature_c": 38.71728450896974,
+    "depth_of_discharge": 0.8577285983269468,
+    "fast_charge_ratio": 0.07568470561404361,
+    "soh": 86.6202015747057
+  },
+  {
+    "cycles": 725,
+    "temperature_c": 44.097868898426434,
+    "depth_of_discharge": 0.6529873155330891,
+    "fast_charge_ratio": 0.7836670658847208,
+    "soh": 88.35943942227243
+  },
+  {
+    "cycles": 71,
+    "temperature_c": 38.98799709126449,
+    "depth_of_discharge": 0.36255140050793466,
+    "fast_charge_ratio": 0.025855987787522895,
+    "soh": 99.75591327406795
+  },
+  {
+    "cycles": 622,
+    "temperature_c": 44.983478002182636,
+    "depth_of_discharge": 0.5398317263167163,
+    "fast_charge_ratio": 0.0038309718398394144,
+    "soh": 95.95383912666706
+  },
+  {
+    "cycles": 590,
+    "temperature_c": 39.134062853315626,
+    "depth_of_discharge": 0.6714510348579456,
+    "fast_charge_ratio": 0.7864081332748297,
+    "soh": 89.97194639737
+  },
+  {
+    "cycles": 1379,
+    "temperature_c": 25.66738201072112,
+    "depth_of_discharge": 0.771016141476076,
+    "fast_charge_ratio": 0.4740300990324587,
+    "soh": 74.25235988234874
+  },
+  {
+    "cycles": 1034,
+    "temperature_c": 18.34082926109021,
+    "depth_of_discharge": 0.9192671016969287,
+    "fast_charge_ratio": 0.6465740762356593,
+    "soh": 69.57713257330407
+  },
+  {
+    "cycles": 1367,
+    "temperature_c": 42.037239522764786,
+    "depth_of_discharge": 0.608311269533378,
+    "fast_charge_ratio": 0.7124602528255595,
+    "soh": 81.69643494849144
+  },
+  {
+    "cycles": 1166,
+    "temperature_c": 34.50180669096859,
+    "depth_of_discharge": 0.5588582578577069,
+    "fast_charge_ratio": 0.37948842417910217,
+    "soh": 89.22426659552097
+  },
+  {
+    "cycles": 1240,
+    "temperature_c": 43.88691795070174,
+    "depth_of_discharge": 0.5626003444487646,
+    "fast_charge_ratio": 0.5018555964866871,
+    "soh": 87.4228754511932
+  },
+  {
+    "cycles": 1047,
+    "temperature_c": 41.65191259033891,
+    "depth_of_discharge": 0.8884420610897528,
+    "fast_charge_ratio": 0.16148747971047284,
+    "soh": 79.13775574438469
+  },
+  {
+    "cycles": 277,
+    "temperature_c": 25.14391578533689,
+    "depth_of_discharge": 0.7537224446495363,
+    "fast_charge_ratio": 0.18902280004126334,
+    "soh": 95.93094064493278
+  },
+  {
+    "cycles": 473,
+    "temperature_c": 25.04804236763153,
+    "depth_of_discharge": 0.6655610780057444,
+    "fast_charge_ratio": 0.5179468543421314,
+    "soh": 93.22364142200502
+  },
+  {
+    "cycles": 554,
+    "temperature_c": 45.502436851817116,
+    "depth_of_discharge": 0.7495082807430873,
+    "fast_charge_ratio": 0.6389017919032222,
+    "soh": 89.17055898618827
+  },
+  {
+    "cycles": 452,
+    "temperature_c": 30.61501810068205,
+    "depth_of_discharge": 0.6352174530401385,
+    "fast_charge_ratio": 0.22799328565462268,
+    "soh": 95.14102680484376
+  },
+  {
+    "cycles": 685,
+    "temperature_c": 23.152692185917836,
+    "depth_of_discharge": 0.9478418339126297,
+    "fast_charge_ratio": 0.19658645734037838,
+    "soh": 84.04908242545311
+  },
+  {
+    "cycles": 1235,
+    "temperature_c": 43.738902751598786,
+    "depth_of_discharge": 0.4320500445505212,
+    "fast_charge_ratio": 0.5939306490297985,
+    "soh": 92.17502245853008
+  },
+  {
+    "cycles": 102,
+    "temperature_c": 51.55917920723714,
+    "depth_of_discharge": 0.7371841111227917,
+    "fast_charge_ratio": 0.20814216134906557,
+    "soh": 98.49188089849615
+  },
+  {
+    "cycles": 1113,
+    "temperature_c": 46.04425204528469,
+    "depth_of_discharge": 0.5532031641841247,
+    "fast_charge_ratio": 0.031027978317588568,
+    "soh": 92.25035035000036
+  },
+  {
+    "cycles": 709,
+    "temperature_c": 48.73508635390973,
+    "depth_of_discharge": 0.5447120987274258,
+    "fast_charge_ratio": 0.3928116472754605,
+    "soh": 93.68277808709367
+  },
+  {
+    "cycles": 704,
+    "temperature_c": 19.70783682140137,
+    "depth_of_discharge": 0.8771379502842146,
+    "fast_charge_ratio": 0.7254742461102966,
+    "soh": 80.28954310159797
+  },
+  {
+    "cycles": 293,
+    "temperature_c": 41.081739638250475,
+    "depth_of_discharge": 0.8196178212246042,
+    "fast_charge_ratio": 0.45083015645222135,
+    "soh": 93.87537343213543
+  },
+  {
+    "cycles": 818,
+    "temperature_c": 28.736462144001457,
+    "depth_of_discharge": 0.8893686291373738,
+    "fast_charge_ratio": 0.7720262793887253,
+    "soh": 75.85384618311602
+  },
+  {
+    "cycles": 457,
+    "temperature_c": 46.49044477675813,
+    "depth_of_discharge": 0.6688704219620677,
+    "fast_charge_ratio": 0.022672329958293536,
+    "soh": 95.36237298548212
+  },
+  {
+    "cycles": 292,
+    "temperature_c": 26.726097573129188,
+    "depth_of_discharge": 0.32998688189122016,
+    "fast_charge_ratio": 0.3703063502186556,
+    "soh": 99.0478805199278
+  },
+  {
+    "cycles": 203,
+    "temperature_c": 45.40671003462832,
+    "depth_of_discharge": 0.5312934483574999,
+    "fast_charge_ratio": 0.07724581359770646,
+    "soh": 98.60621865215644
+  },
+  {
+    "cycles": 1358,
+    "temperature_c": 38.23420699758621,
+    "depth_of_discharge": 0.35178465362607464,
+    "fast_charge_ratio": 0.43953502856939186,
+    "soh": 94.80736776992678
+  },
+  {
+    "cycles": 1031,
+    "temperature_c": 40.68646291190867,
+    "depth_of_discharge": 0.9392611422692274,
+    "fast_charge_ratio": 0.7143243002453616,
+    "soh": 67.08848354038139
+  },
+  {
+    "cycles": 1296,
+    "temperature_c": 38.10961098700831,
+    "depth_of_discharge": 0.5348530155637377,
+    "fast_charge_ratio": 0.54661582021436,
+    "soh": 87.79841504086326
+  },
+  {
+    "cycles": 126,
+    "temperature_c": 44.16241344205382,
+    "depth_of_discharge": 0.8121853156674521,
+    "fast_charge_ratio": 0.22175264306536108,
+    "soh": 97.7635215039178
+  },
+  {
+    "cycles": 894,
+    "temperature_c": 25.169266803049474,
+    "depth_of_discharge": 0.8765353049943204,
+    "fast_charge_ratio": 0.36646782885602375,
+    "soh": 79.88666582949938
+  },
+  {
+    "cycles": 483,
+    "temperature_c": 27.079330701502386,
+    "depth_of_discharge": 0.30802619212555166,
+    "fast_charge_ratio": 0.830389454661238,
+    "soh": 98.2185433934867
+  },
+  {
+    "cycles": 380,
+    "temperature_c": 27.04526948955852,
+    "depth_of_discharge": 0.8108178455623463,
+    "fast_charge_ratio": 0.42943985075774227,
+    "soh": 92.35995714514199
+  },
+  {
+    "cycles": 230,
+    "temperature_c": 27.883716763441676,
+    "depth_of_discharge": 0.9311440835791975,
+    "fast_charge_ratio": 0.6283268771750533,
+    "soh": 93.11139252784376
+  },
+  {
+    "cycles": 114,
+    "temperature_c": 34.83689323721934,
+    "depth_of_discharge": 0.6595767624745263,
+    "fast_charge_ratio": 0.5083120652072777,
+    "soh": 98.38161705580156
+  },
+  {
+    "cycles": 1175,
+    "temperature_c": 19.014746203278776,
+    "depth_of_discharge": 0.854385106043634,
+    "fast_charge_ratio": 0.543342086145727,
+    "soh": 71.88896850020443
+  },
+  {
+    "cycles": 1253,
+    "temperature_c": 23.53636453907932,
+    "depth_of_discharge": 0.63847493726118,
+    "fast_charge_ratio": 0.7750683292774286,
+    "soh": 80.90717338336874
+  },
+  {
+    "cycles": 1097,
+    "temperature_c": 31.002727062031738,
+    "depth_of_discharge": 0.45052164753614354,
+    "fast_charge_ratio": 0.3104504555760512,
+    "soh": 93.70922165333707
+  },
+  {
+    "cycles": 265,
+    "temperature_c": 24.482014229481926,
+    "depth_of_discharge": 0.7385216699887002,
+    "fast_charge_ratio": 0.7276912989045989,
+    "soh": 94.72015506928214
+  },
+  {
+    "cycles": 398,
+    "temperature_c": 42.58944732021564,
+    "depth_of_discharge": 0.8941714032340631,
+    "fast_charge_ratio": 0.7946854549837041,
+    "soh": 87.95207902702859
+  },
+  {
+    "cycles": 697,
+    "temperature_c": 39.11992559904713,
+    "depth_of_discharge": 0.8642636141933304,
+    "fast_charge_ratio": 0.7435116542956628,
+    "soh": 80.847644781442
+  },
+  {
+    "cycles": 339,
+    "temperature_c": 46.280216556826886,
+    "depth_of_discharge": 0.5059666091088904,
+    "fast_charge_ratio": 0.6782179600832886,
+    "soh": 96.87797366356598
+  },
+  {
+    "cycles": 1111,
+    "temperature_c": 41.475188084373826,
+    "depth_of_discharge": 0.38532988107361255,
+    "fast_charge_ratio": 0.12032777793884745,
+    "soh": 95.93979410427194
+  },
+  {
+    "cycles": 1096,
+    "temperature_c": 35.598552697198016,
+    "depth_of_discharge": 0.34641543151344223,
+    "fast_charge_ratio": 0.16363101071776961,
+    "soh": 96.65120777695239
+  },
+  {
+    "cycles": 1344,
+    "temperature_c": 38.63982811085339,
+    "depth_of_discharge": 0.7296227176364569,
+    "fast_charge_ratio": 0.034854010243339596,
+    "soh": 83.73227742444415
+  },
+  {
+    "cycles": 273,
+    "temperature_c": 37.32521099416503,
+    "depth_of_discharge": 0.8033487840435541,
+    "fast_charge_ratio": 0.10670709179282616,
+    "soh": 95.72014714774157
+  },
+  {
+    "cycles": 550,
+    "temperature_c": 18.290729921311744,
+    "depth_of_discharge": 0.7822989301448457,
+    "fast_charge_ratio": 0.09552902748708254,
+    "soh": 91.9449711071033
+  },
+  {
+    "cycles": 735,
+    "temperature_c": 44.24393704639225,
+    "depth_of_discharge": 0.3776367885016776,
+    "fast_charge_ratio": 0.23000425026859517,
+    "soh": 97.17348575528843
+  },
+  {
+    "cycles": 1213,
+    "temperature_c": 46.58766920189979,
+    "depth_of_discharge": 0.9162677584257748,
+    "fast_charge_ratio": 0.2985803786394826,
+    "soh": 71.52734559287398
+  },
+  {
+    "cycles": 395,
+    "temperature_c": 44.72621401705581,
+    "depth_of_discharge": 0.7868828334553432,
+    "fast_charge_ratio": 0.043357818740742474,
+    "soh": 94.36519483941058
+  },
+  {
+    "cycles": 353,
+    "temperature_c": 32.877291239537655,
+    "depth_of_discharge": 0.5625468458966706,
+    "fast_charge_ratio": 0.8549134267668218,
+    "soh": 95.62568258866727
+  },
+  {
+    "cycles": 360,
+    "temperature_c": 22.743847119536127,
+    "depth_of_discharge": 0.949148827885908,
+    "fast_charge_ratio": 0.20300108349680743,
+    "soh": 91.54518618024825
+  },
+  {
+    "cycles": 100,
+    "temperature_c": 37.191338832734374,
+    "depth_of_discharge": 0.27126099219150257,
+    "fast_charge_ratio": 0.23125747420518725,
+    "soh": 99.77309740242076
+  },
+  {
+    "cycles": 200,
+    "temperature_c": 27.920589436735852,
+    "depth_of_discharge": 0.5034149445603218,
+    "fast_charge_ratio": 0.7010581474026029,
+    "soh": 98.16080701048685
+  },
+  {
+    "cycles": 1233,
+    "temperature_c": 25.20731911085461,
+    "depth_of_discharge": 0.7053846027773445,
+    "fast_charge_ratio": 0.45824781461934044,
+    "soh": 80.91833567090107
+  },
+  {
+    "cycles": 241,
+    "temperature_c": 31.478993597762447,
+    "depth_of_discharge": 0.5083016111878516,
+    "fast_charge_ratio": 0.6778905524766455,
+    "soh": 97.77018911063337
+  },
+  {
+    "cycles": 342,
+    "temperature_c": 36.181950069301394,
+    "depth_of_discharge": 0.796391367040989,
+    "fast_charge_ratio": 0.37168818702375755,
+    "soh": 93.60172902973744
+  },
+  {
+    "cycles": 70,
+    "temperature_c": 45.46826072193441,
+    "depth_of_discharge": 0.44125332720772037,
+    "fast_charge_ratio": 0.11168285550853395,
+    "soh": 99.62437798930395
+  },
+  {
+    "cycles": 1103,
+    "temperature_c": 39.88887527830305,
+    "depth_of_discharge": 0.8160139525825771,
+    "fast_charge_ratio": 0.08164929455431817,
+    "soh": 82.61899451318308
+  },
+  {
+    "cycles": 454,
+    "temperature_c": 45.70484624112948,
+    "depth_of_discharge": 0.3578102503193985,
+    "fast_charge_ratio": 0.25274826078834717,
+    "soh": 98.38424223814009
+  },
+  {
+    "cycles": 729,
+    "temperature_c": 51.335165067315025,
+    "depth_of_discharge": 0.26617755076395533,
+    "fast_charge_ratio": 0.816295565945659,
+    "soh": 97.96931253688113
+  },
+  {
+    "cycles": 126,
+    "temperature_c": 20.47344450149811,
+    "depth_of_discharge": 0.642907381150289,
+    "fast_charge_ratio": 0.3397415000753738,
+    "soh": 98.48926380444964
+  },
+  {
+    "cycles": 674,
+    "temperature_c": 24.545032306809013,
+    "depth_of_discharge": 0.5925917959930291,
+    "fast_charge_ratio": 0.7149091453124046,
+    "soh": 91.42496617025601
+  },
+  {
+    "cycles": 1060,
+    "temperature_c": 26.00541215141467,
+    "depth_of_discharge": 0.36693638006135487,
+    "fast_charge_ratio": 0.8408192418152213,
+    "soh": 94.46525152965825
+  },
+  {
+    "cycles": 193,
+    "temperature_c": 37.682781831604046,
+    "depth_of_discharge": 0.49498567128053383,
+    "fast_charge_ratio": 0.278375325538418,
+    "soh": 98.66700957567018
+  },
+  {
+    "cycles": 665,
+    "temperature_c": 47.01668286125969,
+    "depth_of_discharge": 0.4710928331134292,
+    "fast_charge_ratio": 0.2060149653333109,
+    "soh": 96.10221755518117
+  },
+  {
+    "cycles": 736,
+    "temperature_c": 31.273669602866455,
+    "depth_of_discharge": 0.3805643104581012,
+    "fast_charge_ratio": 0.6229129011989023,
+    "soh": 96.316286634114
+  },
+  {
+    "cycles": 555,
+    "temperature_c": 18.366952366449397,
+    "depth_of_discharge": 0.6439023273871872,
+    "fast_charge_ratio": 0.622710406825603,
+    "soh": 92.08713166196692
+  },
+  {
+    "cycles": 735,
+    "temperature_c": 26.834231579926875,
+    "depth_of_discharge": 0.512353362100104,
+    "fast_charge_ratio": 0.37055725831527264,
+    "soh": 94.3200923070976
+  },
+  {
+    "cycles": 927,
+    "temperature_c": 35.16683189090013,
+    "depth_of_discharge": 0.5716385851946209,
+    "fast_charge_ratio": 0.5060291816666219,
+    "soh": 90.27223083721678
+  },
+  {
+    "cycles": 240,
+    "temperature_c": 31.988403091637743,
+    "depth_of_discharge": 0.43837924733836714,
+    "fast_charge_ratio": 0.3835883893801522,
+    "soh": 98.6102771755419
+  },
+  {
+    "cycles": 763,
+    "temperature_c": 41.11287134084036,
+    "depth_of_discharge": 0.6648508990149595,
+    "fast_charge_ratio": 0.5021766419759004,
+    "soh": 89.1892256285141
+  },
+  {
+    "cycles": 121,
+    "temperature_c": 49.640782434895065,
+    "depth_of_discharge": 0.4821474125602623,
+    "fast_charge_ratio": 0.7740525630225219,
+    "soh": 98.89490317900844
+  },
+  {
+    "cycles": 924,
+    "temperature_c": 36.67397707333062,
+    "depth_of_discharge": 0.41135781046535097,
+    "fast_charge_ratio": 0.8631741049293613,
+    "soh": 93.85735468235805
+  },
+  {
+    "cycles": 303,
+    "temperature_c": 49.45081505869441,
+    "depth_of_discharge": 0.5319517989484136,
+    "fast_charge_ratio": 0.8336358680734968,
+    "soh": 96.6437731657655
+  },
+  {
+    "cycles": 858,
+    "temperature_c": 36.189696333745005,
+    "depth_of_discharge": 0.41084000904016293,
+    "fast_charge_ratio": 0.21295526165898013,
+    "soh": 96.1733536752522
+  },
+  {
+    "cycles": 303,
+    "temperature_c": 39.50869870917581,
+    "depth_of_discharge": 0.7953943553740982,
+    "fast_charge_ratio": 0.31987800925326093,
+    "soh": 94.53382449035159
+  },
+  {
+    "cycles": 954,
+    "temperature_c": 43.24646087809817,
+    "depth_of_discharge": 0.5093740263436273,
+    "fast_charge_ratio": 0.21966741656295197,
+    "soh": 93.43656323607196
+  },
+  {
+    "cycles": 156,
+    "temperature_c": 29.67529022551536,
+    "depth_of_discharge": 0.6756556592735445,
+    "fast_charge_ratio": 0.48076287786782834,
+    "soh": 97.73308440207009
+  },
+  {
+    "cycles": 510,
+    "temperature_c": 25.165749157874888,
+    "depth_of_discharge": 0.912735039684737,
+    "fast_charge_ratio": 0.4554546312148997,
+    "soh": 86.80313758614591
+  },
+  {
+    "cycles": 791,
+    "temperature_c": 42.7677697949847,
+    "depth_of_discharge": 0.6447275432722943,
+    "fast_charge_ratio": 0.7876433405561204,
+    "soh": 87.59836832031016
+  },
+  {
+    "cycles": 1371,
+    "temperature_c": 28.30548987396918,
+    "depth_of_discharge": 0.7972315575379191,
+    "fast_charge_ratio": 0.07340717918899634,
+    "soh": 79.5422589787644
+  },
+  {
+    "cycles": 929,
+    "temperature_c": 23.895598410954314,
+    "depth_of_discharge": 0.8036151023056337,
+    "fast_charge_ratio": 0.8911468376642991,
+    "soh": 76.19821238124916
+  },
+  {
+    "cycles": 1331,
+    "temperature_c": 24.016722947190416,
+    "depth_of_discharge": 0.7868711457246303,
+    "fast_charge_ratio": 0.04472401223725334,
+    "soh": 81.12258331709994
+  },
+  {
+    "cycles": 792,
+    "temperature_c": 34.16075525213824,
+    "depth_of_discharge": 0.8039246289932138,
+    "fast_charge_ratio": 0.294470491219466,
+    "soh": 85.72722265735923
+  },
+  {
+    "cycles": 156,
+    "temperature_c": 19.737596697767245,
+    "depth_of_discharge": 0.37876614733774755,
+    "fast_charge_ratio": 0.5342079205806984,
+    "soh": 99.25673755339436
+  },
+  {
+    "cycles": 1006,
+    "temperature_c": 27.94295951493912,
+    "depth_of_discharge": 0.831089187572739,
+    "fast_charge_ratio": 0.8305070633211463,
+    "soh": 73.26644826181698
+  },
+  {
+    "cycles": 947,
+    "temperature_c": 23.41154629686573,
+    "depth_of_discharge": 0.6995088632424804,
+    "fast_charge_ratio": 0.4197018117281751,
+    "soh": 85.93818951502789
+  },
+  {
+    "cycles": 1382,
+    "temperature_c": 26.506716097395525,
+    "depth_of_discharge": 0.3859689947406285,
+    "fast_charge_ratio": 0.23592210818872908,
+    "soh": 94.48966166451322
+  },
+  {
+    "cycles": 722,
+    "temperature_c": 31.294859255218196,
+    "depth_of_discharge": 0.6053660086686337,
+    "fast_charge_ratio": 0.5870784005056405,
+    "soh": 91.07942614550709
+  },
+  {
+    "cycles": 1002,
+    "temperature_c": 48.138200625526366,
+    "depth_of_discharge": 0.30534846390657394,
+    "fast_charge_ratio": 0.2817226731314017,
+    "soh": 97.3720112313466
+  },
+  {
+    "cycles": 971,
+    "temperature_c": 37.705813534492904,
+    "depth_of_discharge": 0.4302301849182557,
+    "fast_charge_ratio": 0.14101917556799753,
+    "soh": 95.51202773410914
+  },
+  {
+    "cycles": 250,
+    "temperature_c": 28.818072487267322,
+    "depth_of_discharge": 0.6623789486399558,
+    "fast_charge_ratio": 0.5250055506018978,
+    "soh": 96.42528348148856
+  },
+  {
+    "cycles": 1151,
+    "temperature_c": 44.8716033515138,
+    "depth_of_discharge": 0.2827661490120233,
+    "fast_charge_ratio": 0.03782708566364049,
+    "soh": 97.86199097765305
+  },
+  {
+    "cycles": 728,
+    "temperature_c": 43.05502448643639,
+    "depth_of_discharge": 0.476403662915866,
+    "fast_charge_ratio": 0.015761361751692137,
+    "soh": 96.27254124018823
+  },
+  {
+    "cycles": 298,
+    "temperature_c": 38.544105795202746,
+    "depth_of_discharge": 0.5830305540499774,
+    "fast_charge_ratio": 0.07045096788963734,
+    "soh": 97.59683608177808
+  },
+  {
+    "cycles": 1358,
+    "temperature_c": 37.101461233642866,
+    "depth_of_discharge": 0.35907027528077096,
+    "fast_charge_ratio": 0.10870073410517893,
+    "soh": 95.74000355980068
+  },
+  {
+    "cycles": 520,
+    "temperature_c": 51.93203337719382,
+    "depth_of_discharge": 0.44761183355315887,
+    "fast_charge_ratio": 0.1267557175095888,
+    "soh": 97.38521790448665
+  },
+  {
+    "cycles": 365,
+    "temperature_c": 48.772328084880314,
+    "depth_of_discharge": 0.6477854519483206,
+    "fast_charge_ratio": 0.1458396296386714,
+    "soh": 96.13509068101384
+  },
+  {
+    "cycles": 1338,
+    "temperature_c": 18.32054951353666,
+    "depth_of_discharge": 0.2786171670859603,
+    "fast_charge_ratio": 0.39668380131306447,
+    "soh": 96.88587360044333
+  },
+  {
+    "cycles": 597,
+    "temperature_c": 24.61036037420663,
+    "depth_of_discharge": 0.38811717696319525,
+    "fast_charge_ratio": 0.783880353823106,
+    "soh": 96.60810288916821
+  },
+  {
+    "cycles": 1326,
+    "temperature_c": 43.35694615132637,
+    "depth_of_discharge": 0.2637146081308556,
+    "fast_charge_ratio": 0.18406546762565462,
+    "soh": 97.59367449115318
+  },
+  {
+    "cycles": 842,
+    "temperature_c": 36.517231911128505,
+    "depth_of_discharge": 0.31981867466088,
+    "fast_charge_ratio": 0.6702754864131167,
+    "soh": 96.9319294822168
+  },
+  {
+    "cycles": 292,
+    "temperature_c": 24.482341561945745,
+    "depth_of_discharge": 0.7138397900148525,
+    "fast_charge_ratio": 0.38055407268736363,
+    "soh": 95.58780293071034
+  },
+  {
+    "cycles": 1367,
+    "temperature_c": 22.528588562382076,
+    "depth_of_discharge": 0.7658385553441075,
+    "fast_charge_ratio": 0.3250468259522894,
+    "soh": 77.18519808215459
+  },
+  {
+    "cycles": 1026,
+    "temperature_c": 29.800236762026522,
+    "depth_of_discharge": 0.46876576841364315,
+    "fast_charge_ratio": 0.3156800199473872,
+    "soh": 93.60841338895739
+  },
+  {
+    "cycles": 533,
+    "temperature_c": 36.868659402545404,
+    "depth_of_discharge": 0.7043818916513556,
+    "fast_charge_ratio": 0.512793929082579,
+    "soh": 91.46618232094764
+  },
+  {
+    "cycles": 1230,
+    "temperature_c": 22.833546520371492,
+    "depth_of_discharge": 0.402072206142334,
+    "fast_charge_ratio": 0.6652873336697024,
+    "soh": 92.9897981643989
+  },
+  {
+    "cycles": 655,
+    "temperature_c": 36.94303177493863,
+    "depth_of_discharge": 0.3160283000932561,
+    "fast_charge_ratio": 0.05795531473671857,
+    "soh": 98.4547730908213
+  },
+  {
+    "cycles": 153,
+    "temperature_c": 50.192517026902664,
+    "depth_of_discharge": 0.6911980278629886,
+    "fast_charge_ratio": 0.21155570053185677,
+    "soh": 98.02912050893507
+  },
+  {
+    "cycles": 1044,
+    "temperature_c": 25.774099681726362,
+    "depth_of_discharge": 0.9140952239969093,
+    "fast_charge_ratio": 0.4216540465201762,
+    "soh": 73.50707351808742
+  },
+  {
+    "cycles": 1348,
+    "temperature_c": 31.669254248383886,
+    "depth_of_discharge": 0.5783523331416293,
+    "fast_charge_ratio": 0.18536074223693313,
+    "soh": 88.40110142536805
+  },
+  {
+    "cycles": 1064,
+    "temperature_c": 30.670832536328135,
+    "depth_of_discharge": 0.26826227000769165,
+    "fast_charge_ratio": 0.7407910653169129,
+    "soh": 97.1690503727382
+  },
+  {
+    "cycles": 440,
+    "temperature_c": 44.92961275988053,
+    "depth_of_discharge": 0.9193063692457994,
+    "fast_charge_ratio": 0.7429075666635423,
+    "soh": 86.30484136881222
+  },
+  {
+    "cycles": 634,
+    "temperature_c": 22.927659436657486,
+    "depth_of_discharge": 0.3213579626827487,
+    "fast_charge_ratio": 0.21503409943439647,
+    "soh": 98.26442899848917
+  },
+  {
+    "cycles": 336,
+    "temperature_c": 26.573609139047516,
+    "depth_of_discharge": 0.491197346136522,
+    "fast_charge_ratio": 0.4284102383181399,
+    "soh": 97.50949770514103
+  },
+  {
+    "cycles": 1194,
+    "temperature_c": 41.84738524448413,
+    "depth_of_discharge": 0.7474405764105976,
+    "fast_charge_ratio": 0.6248748433682458,
+    "soh": 77.03313481070751
+  },
+  {
+    "cycles": 698,
+    "temperature_c": 49.81603848907835,
+    "depth_of_discharge": 0.7006008896073814,
+    "fast_charge_ratio": 0.6414383119688302,
+    "soh": 88.05574723909027
+  },
+  {
+    "cycles": 589,
+    "temperature_c": 41.4315942507435,
+    "depth_of_discharge": 0.38325410391150305,
+    "fast_charge_ratio": 0.38529141510747394,
+    "soh": 97.39869395509322
+  },
+  {
+    "cycles": 423,
+    "temperature_c": 22.033866254861266,
+    "depth_of_discharge": 0.5264961948767279,
+    "fast_charge_ratio": 0.07058331760103985,
+    "soh": 97.2407940094089
+  },
+  {
+    "cycles": 641,
+    "temperature_c": 34.66762936582265,
+    "depth_of_discharge": 0.8060248317860832,
+    "fast_charge_ratio": 0.4882816891428608,
+    "soh": 86.78418051309187
+  },
+  {
+    "cycles": 244,
+    "temperature_c": 49.343133273207506,
+    "depth_of_discharge": 0.47881835844231657,
+    "fast_charge_ratio": 0.5687246546820585,
+    "soh": 98.08492744864603
+  },
+  {
+    "cycles": 943,
+    "temperature_c": 41.058857664089984,
+    "depth_of_discharge": 0.747701449733529,
+    "fast_charge_ratio": 0.6835588447430458,
+    "soh": 81.22919378745067
+  },
+  {
+    "cycles": 1054,
+    "temperature_c": 41.20288804427469,
+    "depth_of_discharge": 0.6762526335951804,
+    "fast_charge_ratio": 0.15317594512248486,
+    "soh": 87.89623539107662
+  },
+  {
+    "cycles": 841,
+    "temperature_c": 46.67390285123378,
+    "depth_of_discharge": 0.6573425462845559,
+    "fast_charge_ratio": 0.7338423059874013,
+    "soh": 86.67692694665288
+  },
+  {
+    "cycles": 997,
+    "temperature_c": 47.17811406669161,
+    "depth_of_discharge": 0.45736026515893,
+    "fast_charge_ratio": 0.22773011286463923,
+    "soh": 94.42218626100791
+  },
+  {
+    "cycles": 563,
+    "temperature_c": 45.864699253796104,
+    "depth_of_discharge": 0.4509519952465286,
+    "fast_charge_ratio": 0.3916759147238298,
+    "soh": 96.54684944087651
+  },
+  {
+    "cycles": 812,
+    "temperature_c": 40.98026811278477,
+    "depth_of_discharge": 0.6092596339415024,
+    "fast_charge_ratio": 0.28548752427366925,
+    "soh": 91.62793645661598
+  },
+  {
+    "cycles": 1282,
+    "temperature_c": 24.30474322617104,
+    "depth_of_discharge": 0.25345440349622467,
+    "fast_charge_ratio": 0.6978122543857447,
+    "soh": 97.03289243217584
+  },
+  {
+    "cycles": 273,
+    "temperature_c": 39.10838758523732,
+    "depth_of_discharge": 0.5310529480193429,
+    "fast_charge_ratio": 0.5830262434207915,
+    "soh": 97.38324925532031
+  },
+  {
+    "cycles": 1210,
+    "temperature_c": 34.95665956292998,
+    "depth_of_discharge": 0.4762259589336426,
+    "fast_charge_ratio": 0.17211417767592113,
+    "soh": 92.9993408331312
+  },
+  {
+    "cycles": 842,
+    "temperature_c": 46.59959161240031,
+    "depth_of_discharge": 0.7267951011257998,
+    "fast_charge_ratio": 0.01450759103874526,
+    "soh": 90.0392396610445
+  },
+  {
+    "cycles": 283,
+    "temperature_c": 50.45256552756002,
+    "depth_of_discharge": 0.42863925183261464,
+    "fast_charge_ratio": 0.642245817123494,
+    "soh": 98.13763793787497
+  },
+  {
+    "cycles": 622,
+    "temperature_c": 38.88807614244013,
+    "depth_of_discharge": 0.3895395544027599,
+    "fast_charge_ratio": 0.7395638439498182,
+    "soh": 96.50765133812662
+  },
+  {
+    "cycles": 1025,
+    "temperature_c": 23.97492366543838,
+    "depth_of_discharge": 0.2901670179242297,
+    "fast_charge_ratio": 0.6025146833344519,
+    "soh": 97.05461674185555
+  },
+  {
+    "cycles": 941,
+    "temperature_c": 24.474648313823423,
+    "depth_of_discharge": 0.5401840448128019,
+    "fast_charge_ratio": 0.7359758247023181,
+    "soh": 89.94029899564526
+  },
+  {
+    "cycles": 541,
+    "temperature_c": 48.18637856127435,
+    "depth_of_discharge": 0.34807126741404787,
+    "fast_charge_ratio": 0.13637348502881724,
+    "soh": 98.32940783479334
+  },
+  {
+    "cycles": 721,
+    "temperature_c": 49.06846727856922,
+    "depth_of_discharge": 0.5766492971705406,
+    "fast_charge_ratio": 0.7428913530147875,
+    "soh": 91.14520124345573
+  },
+  {
+    "cycles": 791,
+    "temperature_c": 28.26203262328641,
+    "depth_of_discharge": 0.32543532095367855,
+    "fast_charge_ratio": 0.3082499092907729,
+    "soh": 97.62481155455932
+  },
+  {
+    "cycles": 555,
+    "temperature_c": 42.210931618441094,
+    "depth_of_discharge": 0.8281995871480312,
+    "fast_charge_ratio": 0.6454951724292587,
+    "soh": 86.72019617669278
+  },
+  {
+    "cycles": 315,
+    "temperature_c": 29.405477569616572,
+    "depth_of_discharge": 0.6482690512617098,
+    "fast_charge_ratio": 0.5119864331708416,
+    "soh": 95.72368155099875
+  },
+  {
+    "cycles": 645,
+    "temperature_c": 36.77184422779779,
+    "depth_of_discharge": 0.285574876343585,
+    "fast_charge_ratio": 0.4097782059005644,
+    "soh": 98.38523661362123
+  },
+  {
+    "cycles": 558,
+    "temperature_c": 25.582745491582973,
+    "depth_of_discharge": 0.6881789375916181,
+    "fast_charge_ratio": 0.8557217813615696,
+    "soh": 89.69023185297851
+  },
+  {
+    "cycles": 1066,
+    "temperature_c": 18.22379246842177,
+    "depth_of_discharge": 0.6952612556087583,
+    "fast_charge_ratio": 0.14103054700018042,
+    "soh": 87.21144785384686
+  },
+  {
+    "cycles": 849,
+    "temperature_c": 32.266730646217184,
+    "depth_of_discharge": 0.7114390886647203,
+    "fast_charge_ratio": 0.6832210408954198,
+    "soh": 84.70804420030287
+  },
+  {
+    "cycles": 945,
+    "temperature_c": 46.82603542919394,
+    "depth_of_discharge": 0.5562584444013889,
+    "fast_charge_ratio": 0.2696360476230045,
+    "soh": 91.95745176161643
+  },
+  {
+    "cycles": 1049,
+    "temperature_c": 33.43231648215071,
+    "depth_of_discharge": 0.6748794941411567,
+    "fast_charge_ratio": 0.2248878556096576,
+    "soh": 87.33498357941018
+  },
+  {
+    "cycles": 941,
+    "temperature_c": 43.51674124187248,
+    "depth_of_discharge": 0.45966213273579104,
+    "fast_charge_ratio": 0.27649574879323635,
+    "soh": 94.49564442009793
+  },
+  {
+    "cycles": 349,
+    "temperature_c": 28.1956915307588,
+    "depth_of_discharge": 0.5375435765486938,
+    "fast_charge_ratio": 0.42297816527613874,
+    "soh": 96.91603350489882
+  },
+  {
+    "cycles": 555,
+    "temperature_c": 50.70515067791371,
+    "depth_of_discharge": 0.7146283541132515,
+    "fast_charge_ratio": 0.8565476239856321,
+    "soh": 88.89956972652985
+  },
+  {
+    "cycles": 193,
+    "temperature_c": 43.11595334633581,
+    "depth_of_discharge": 0.5901135226087859,
+    "fast_charge_ratio": 0.4748806621773348,
+    "soh": 97.84844492156506
+  },
+  {
+    "cycles": 514,
+    "temperature_c": 32.98105315814332,
+    "depth_of_discharge": 0.36085218185160295,
+    "fast_charge_ratio": 0.32718359890167703,
+    "soh": 98.06807585108494
+  },
+  {
+    "cycles": 370,
+    "temperature_c": 35.85512052444193,
+    "depth_of_discharge": 0.8974425102000475,
+    "fast_charge_ratio": 0.6571359085737782,
+    "soh": 89.5371834900627
+  },
+  {
+    "cycles": 1368,
+    "temperature_c": 24.649479004211077,
+    "depth_of_discharge": 0.8885298014278816,
+    "fast_charge_ratio": 0.3437705237594692,
+    "soh": 68.87064151243399
+  },
+  {
+    "cycles": 1015,
+    "temperature_c": 35.820827839783036,
+    "depth_of_discharge": 0.951160872337663,
+    "fast_charge_ratio": 0.4300177291034739,
+    "soh": 71.94991838594478
+  },
+  {
+    "cycles": 1165,
+    "temperature_c": 40.25889589482058,
+    "depth_of_discharge": 0.8719293749511041,
+    "fast_charge_ratio": 0.31552117278532693,
+    "soh": 74.9452241661781
+  },
+  {
+    "cycles": 253,
+    "temperature_c": 47.959593760413924,
+    "depth_of_discharge": 0.41616985154844044,
+    "fast_charge_ratio": 0.37469849674633776,
+    "soh": 98.65977913668374
+  },
+  {
+    "cycles": 748,
+    "temperature_c": 51.77604585705227,
+    "depth_of_discharge": 0.9075483321238706,
+    "fast_charge_ratio": 0.277208658494129,
+    "soh": 83.00379343288279
+  },
+  {
+    "cycles": 1356,
+    "temperature_c": 46.53036790138894,
+    "depth_of_discharge": 0.8795257064622736,
+    "fast_charge_ratio": 0.5623379342342661,
+    "soh": 65.1957314773573
+  },
+  {
+    "cycles": 1110,
+    "temperature_c": 31.54039578334249,
+    "depth_of_discharge": 0.5542870036114171,
+    "fast_charge_ratio": 0.13907027625656793,
+    "soh": 91.53405515470396
+  },
+  {
+    "cycles": 474,
+    "temperature_c": 27.356359282879154,
+    "depth_of_discharge": 0.2616554454232837,
+    "fast_charge_ratio": 0.7157555770081002,
+    "soh": 98.80612222650983
+  },
+  {
+    "cycles": 1132,
+    "temperature_c": 24.965120611824354,
+    "depth_of_discharge": 0.4793006769005864,
+    "fast_charge_ratio": 0.37662812690615594,
+    "soh": 92.32157433700388
+  },
+  {
+    "cycles": 780,
+    "temperature_c": 30.558207478570466,
+    "depth_of_discharge": 0.5938328408373406,
+    "fast_charge_ratio": 0.8570330904116197,
+    "soh": 89.25805188048994
+  },
+  {
+    "cycles": 49,
+    "temperature_c": 31.321318048063674,
+    "depth_of_discharge": 0.3850137205031793,
+    "fast_charge_ratio": 0.2765673046487941,
+    "soh": 99.776435049144
+  },
+  {
+    "cycles": 822,
+    "temperature_c": 24.635096312594364,
+    "depth_of_discharge": 0.771509062909659,
+    "fast_charge_ratio": 0.5041490701735112,
+    "soh": 84.33419803034406
+  },
+  {
+    "cycles": 937,
+    "temperature_c": 41.44190566796607,
+    "depth_of_discharge": 0.5280875484300166,
+    "fast_charge_ratio": 0.2171920618341676,
+    "soh": 93.08950876869208
+  },
+  {
+    "cycles": 246,
+    "temperature_c": 26.661264493599226,
+    "depth_of_discharge": 0.7600877080490989,
+    "fast_charge_ratio": 0.34722471704491303,
+    "soh": 95.8767968948483
+  },
+  {
+    "cycles": 846,
+    "temperature_c": 48.83306167784424,
+    "depth_of_discharge": 0.6110880641579512,
+    "fast_charge_ratio": 0.7732940610187304,
+    "soh": 88.15943514406467
+  },
+  {
+    "cycles": 1295,
+    "temperature_c": 32.88835636894484,
+    "depth_of_discharge": 0.8406480272518632,
+    "fast_charge_ratio": 0.7120198198067994,
+    "soh": 66.93871205571176
+  },
+  {
+    "cycles": 866,
+    "temperature_c": 47.5242792839105,
+    "depth_of_discharge": 0.5103097158856742,
+    "fast_charge_ratio": 0.7789743641435611,
+    "soh": 91.51009000833585
+  },
+  {
+    "cycles": 59,
+    "temperature_c": 42.64672474195673,
+    "depth_of_discharge": 0.37840916991407214,
+    "fast_charge_ratio": 0.36231533738223154,
+    "soh": 99.71338230982435
+  },
+  {
+    "cycles": 603,
+    "temperature_c": 25.078395454451815,
+    "depth_of_discharge": 0.3550033604527223,
+    "fast_charge_ratio": 0.37758692754478773,
+    "soh": 97.7419046501553
+  },
+  {
+    "cycles": 663,
+    "temperature_c": 25.964233180194725,
+    "depth_of_discharge": 0.7007705691981807,
+    "fast_charge_ratio": 0.05332711519124388,
+    "soh": 92.47453120005598
+  },
+  {
+    "cycles": 477,
+    "temperature_c": 28.466404735320864,
+    "depth_of_discharge": 0.5428824987686768,
+    "fast_charge_ratio": 0.36078799423751323,
+    "soh": 95.8818590588592
+  },
+  {
+    "cycles": 847,
+    "temperature_c": 50.425617693973734,
+    "depth_of_discharge": 0.9311440309301889,
+    "fast_charge_ratio": 0.23971063234258005,
+    "soh": 80.30106835266344
+  },
+  {
+    "cycles": 499,
+    "temperature_c": 36.46129409977786,
+    "depth_of_discharge": 0.7324496841188347,
+    "fast_charge_ratio": 0.6664481674727413,
+    "soh": 90.54764383555465
+  },
+  {
+    "cycles": 740,
+    "temperature_c": 23.18887379667686,
+    "depth_of_discharge": 0.8921623922840213,
+    "fast_charge_ratio": 0.26886117848656943,
+    "soh": 83.88975216604538
+  },
+  {
+    "cycles": 900,
+    "temperature_c": 33.54556777175497,
+    "depth_of_discharge": 0.6628370824437915,
+    "fast_charge_ratio": 0.779683023151148,
+    "soh": 85.16991733310417
+  },
+  {
+    "cycles": 340,
+    "temperature_c": 23.079915906987964,
+    "depth_of_discharge": 0.4331276872588605,
+    "fast_charge_ratio": 0.6514616411854829,
+    "soh": 97.7575151779422
+  },
+  {
+    "cycles": 402,
+    "temperature_c": 47.05775437587759,
+    "depth_of_discharge": 0.598831725222378,
+    "fast_charge_ratio": 0.0882174613413571,
+    "soh": 96.52768909419355
+  },
+  {
+    "cycles": 911,
+    "temperature_c": 32.62222920229139,
+    "depth_of_discharge": 0.39671705248457434,
+    "fast_charge_ratio": 0.6570532498600585,
+    "soh": 94.95496048441589
+  },
+  {
+    "cycles": 62,
+    "temperature_c": 29.902490941334555,
+    "depth_of_discharge": 0.9121423003951191,
+    "fast_charge_ratio": 0.3344897344496059,
+    "soh": 98.50101696579532
+  },
+  {
+    "cycles": 310,
+    "temperature_c": 25.320047443061284,
+    "depth_of_discharge": 0.7096092597119914,
+    "fast_charge_ratio": 0.03755261250451891,
+    "soh": 96.43149112056983
+  },
+  {
+    "cycles": 504,
+    "temperature_c": 30.341990704855952,
+    "depth_of_discharge": 0.6876765859427314,
+    "fast_charge_ratio": 0.3456997436463861,
+    "soh": 93.10213734777471
+  },
+  {
+    "cycles": 721,
+    "temperature_c": 34.69274053812339,
+    "depth_of_discharge": 0.8604088409222004,
+    "fast_charge_ratio": 0.19205514781029231,
+    "soh": 86.19962294662517
+  },
+  {
+    "cycles": 1208,
+    "temperature_c": 26.624751368537922,
+    "depth_of_discharge": 0.6654573790498728,
+    "fast_charge_ratio": 0.1809911726829442,
+    "soh": 86.2948417697832
+  },
+  {
+    "cycles": 171,
+    "temperature_c": 35.498488077763,
+    "depth_of_discharge": 0.31771859936999564,
+    "fast_charge_ratio": 0.4931699815313422,
+    "soh": 99.42268077247584
+  },
+  {
+    "cycles": 1099,
+    "temperature_c": 50.696102413927,
+    "depth_of_discharge": 0.538018302215653,
+    "fast_charge_ratio": 0.5807252733543805,
+    "soh": 89.28560125302633
+  },
+  {
+    "cycles": 1126,
+    "temperature_c": 48.66364120866294,
+    "depth_of_discharge": 0.40186535605632023,
+    "fast_charge_ratio": 0.7538462136311203,
+    "soh": 93.2324191614513
+  },
+  {
+    "cycles": 567,
+    "temperature_c": 49.72628881281086,
+    "depth_of_discharge": 0.34847197928679385,
+    "fast_charge_ratio": 0.46424642059748683,
+    "soh": 97.79696779556448
+  },
+  {
+    "cycles": 678,
+    "temperature_c": 47.458978644275845,
+    "depth_of_discharge": 0.8229963846289926,
+    "fast_charge_ratio": 0.6178230990879793,
+    "soh": 84.22943618801733
+  },
+  {
+    "cycles": 645,
+    "temperature_c": 24.677800869619375,
+    "depth_of_discharge": 0.778411922178296,
+    "fast_charge_ratio": 0.7002142278439413,
+    "soh": 85.96573768193464
+  },
+  {
+    "cycles": 216,
+    "temperature_c": 45.42887669825878,
+    "depth_of_discharge": 0.7190487181301319,
+    "fast_charge_ratio": 0.7676467762554159,
+    "soh": 95.80006168177928
+  },
+  {
+    "cycles": 544,
+    "temperature_c": 18.821084530963706,
+    "depth_of_discharge": 0.7939983927896963,
+    "fast_charge_ratio": 0.43592024498267085,
+    "soh": 89.48125286801249
+  },
+  {
+    "cycles": 157,
+    "temperature_c": 47.36479164775699,
+    "depth_of_discharge": 0.4923065143212355,
+    "fast_charge_ratio": 0.4381507152495971,
+    "soh": 98.78301105952555
+  },
+  {
+    "cycles": 1317,
+    "temperature_c": 46.67713160184,
+    "depth_of_discharge": 0.2835302757777808,
+    "fast_charge_ratio": 0.8328526403829886,
+    "soh": 95.87668621835608
+  },
+  {
+    "cycles": 533,
+    "temperature_c": 42.869752763858145,
+    "depth_of_discharge": 0.3614980282755074,
+    "fast_charge_ratio": 0.5234083134565887,
+    "soh": 97.70523615630016
+  },
+  {
+    "cycles": 336,
+    "temperature_c": 51.18805098081599,
+    "depth_of_discharge": 0.5261505342125428,
+    "fast_charge_ratio": 0.6343430330043224,
+    "soh": 96.72616645282828
+  },
+  {
+    "cycles": 187,
+    "temperature_c": 46.930825070387534,
+    "depth_of_discharge": 0.8307435610760305,
+    "fast_charge_ratio": 0.6539892584372168,
+    "soh": 95.44087530024221
+  },
+  {
+    "cycles": 1094,
+    "temperature_c": 38.50744831245175,
+    "depth_of_discharge": 0.4061337880904349,
+    "fast_charge_ratio": 0.8274650512699087,
+    "soh": 93.0404031977407
+  },
+  {
+    "cycles": 470,
+    "temperature_c": 34.53180706865389,
+    "depth_of_discharge": 0.9456232681407137,
+    "fast_charge_ratio": 0.7936341388726705,
+    "soh": 84.12198412752133
+  },
+  {
+    "cycles": 963,
+    "temperature_c": 31.61679227947557,
+    "depth_of_discharge": 0.9367294073444146,
+    "fast_charge_ratio": 0.7525442291810965,
+    "soh": 68.79501817908226
+  },
+  {
+    "cycles": 1217,
+    "temperature_c": 23.100546643238232,
+    "depth_of_discharge": 0.5066121400239909,
+    "fast_charge_ratio": 0.8443920769004623,
+    "soh": 87.88961371529692
+  },
+  {
+    "cycles": 870,
+    "temperature_c": 44.98387752650852,
+    "depth_of_discharge": 0.5050299299120036,
+    "fast_charge_ratio": 0.29270680147353717,
+    "soh": 93.7875672966421
+  },
+  {
+    "cycles": 1162,
+    "temperature_c": 40.97500553512573,
+    "depth_of_discharge": 0.31434520916526376,
+    "fast_charge_ratio": 0.681958277707377,
+    "soh": 95.88634270091698
+  },
+  {
+    "cycles": 638,
+    "temperature_c": 18.089918779639206,
+    "depth_of_discharge": 0.27855022127399476,
+    "fast_charge_ratio": 0.8244242911908887,
+    "soh": 98.08973539024016
+  },
+  {
+    "cycles": 503,
+    "temperature_c": 33.242768472258035,
+    "depth_of_discharge": 0.5673238487254755,
+    "fast_charge_ratio": 0.17610536508130273,
+    "soh": 95.8476513347053
+  },
+  {
+    "cycles": 733,
+    "temperature_c": 19.03454348202564,
+    "depth_of_discharge": 0.45772172340017514,
+    "fast_charge_ratio": 0.47218210457116755,
+    "soh": 95.17197045796497
+  },
+  {
+    "cycles": 762,
+    "temperature_c": 38.36644197378726,
+    "depth_of_discharge": 0.4818116867308433,
+    "fast_charge_ratio": 0.07218296037147591,
+    "soh": 95.8224970055903
+  },
+  {
+    "cycles": 800,
+    "temperature_c": 37.07671849996576,
+    "depth_of_discharge": 0.8412798139573932,
+    "fast_charge_ratio": 0.3870833056034974,
+    "soh": 83.17289545946097
+  },
+  {
+    "cycles": 864,
+    "temperature_c": 20.49137097244404,
+    "depth_of_discharge": 0.43234820861593326,
+    "fast_charge_ratio": 0.6118911772044181,
+    "soh": 94.47558262901241
+  },
+  {
+    "cycles": 952,
+    "temperature_c": 47.92270610492603,
+    "depth_of_discharge": 0.8493186046207363,
+    "fast_charge_ratio": 0.49080353259996207,
+    "soh": 78.16772587109551
+  },
+  {
+    "cycles": 55,
+    "temperature_c": 19.16426291548906,
+    "depth_of_discharge": 0.2761492819808536,
+    "fast_charge_ratio": 0.06675181437403366,
+    "soh": 99.88837776544256
+  },
+  {
+    "cycles": 247,
+    "temperature_c": 21.44269656694231,
+    "depth_of_discharge": 0.8045860419282003,
+    "fast_charge_ratio": 0.13854037850099638,
+    "soh": 96.02832520648063
+  },
+  {
+    "cycles": 1087,
+    "temperature_c": 50.69808326983749,
+    "depth_of_discharge": 0.7399222157808236,
+    "fast_charge_ratio": 0.06619157882344395,
+    "soh": 86.06960586632496
+  },
+  {
+    "cycles": 904,
+    "temperature_c": 31.89618960735827,
+    "depth_of_discharge": 0.3261494656775798,
+    "fast_charge_ratio": 0.09025154275468032,
+    "soh": 97.68797861359988
+  },
+  {
+    "cycles": 1085,
+    "temperature_c": 43.655764715311804,
+    "depth_of_discharge": 0.45803734455389156,
+    "fast_charge_ratio": 0.18450031214466178,
+    "soh": 94.11852727994349
+  },
+  {
+    "cycles": 433,
+    "temperature_c": 22.98679452152882,
+    "depth_of_discharge": 0.5608376302480953,
+    "fast_charge_ratio": 0.5683446301950447,
+    "soh": 95.45464057768363
+  },
+  {
+    "cycles": 645,
+    "temperature_c": 22.49196681447781,
+    "depth_of_discharge": 0.33706698478794683,
+    "fast_charge_ratio": 0.24168525707054545,
+    "soh": 98.02107738837555
+  },
+  {
+    "cycles": 995,
+    "temperature_c": 23.187138990137477,
+    "depth_of_discharge": 0.2719353383311037,
+    "fast_charge_ratio": 0.8975435618743778,
+    "soh": 97.05708335485186
+  },
+  {
+    "cycles": 890,
+    "temperature_c": 49.544580588451154,
+    "depth_of_discharge": 0.918363470407805,
+    "fast_charge_ratio": 0.03681644812221412,
+    "soh": 82.88429147086866
+  },
+  {
+    "cycles": 1172,
+    "temperature_c": 26.374493710269352,
+    "depth_of_discharge": 0.3041284949990986,
+    "fast_charge_ratio": 0.6559980667379425,
+    "soh": 96.18794812218853
+  },
+  {
+    "cycles": 992,
+    "temperature_c": 49.11928563870356,
+    "depth_of_discharge": 0.6639950957966796,
+    "fast_charge_ratio": 0.28280397701540405,
+    "soh": 87.87513207404061
+  },
+  {
+    "cycles": 983,
+    "temperature_c": 45.23897402140189,
+    "depth_of_discharge": 0.26766028501922656,
+    "fast_charge_ratio": 0.4178220044133538,
+    "soh": 97.8228944399625
+  },
+  {
+    "cycles": 409,
+    "temperature_c": 38.162170284370006,
+    "depth_of_discharge": 0.49861863982214116,
+    "fast_charge_ratio": 0.34173867049847556,
+    "soh": 97.04212108400162
+  },
+  {
+    "cycles": 552,
+    "temperature_c": 26.84904944232735,
+    "depth_of_discharge": 0.6702202760804841,
+    "fast_charge_ratio": 0.032335278267555,
+    "soh": 94.36664418628659
+  },
+  {
+    "cycles": 52,
+    "temperature_c": 35.41461913064127,
+    "depth_of_discharge": 0.849231667690358,
+    "fast_charge_ratio": 0.1190754613839061,
+    "soh": 99.05763732803935
+  },
+  {
+    "cycles": 129,
+    "temperature_c": 35.653122243942796,
+    "depth_of_discharge": 0.46556128203966735,
+    "fast_charge_ratio": 0.8228782722567638,
+    "soh": 98.90009985651925
+  },
+  {
+    "cycles": 1152,
+    "temperature_c": 47.77347335199615,
+    "depth_of_discharge": 0.2539218778858058,
+    "fast_charge_ratio": 0.09653776666550493,
+    "soh": 98.17325615831068
+  },
+  {
+    "cycles": 630,
+    "temperature_c": 19.967107306401722,
+    "depth_of_discharge": 0.7745699050854524,
+    "fast_charge_ratio": 0.8175771277646066,
+    "soh": 85.55160402254398
+  },
+  {
+    "cycles": 855,
+    "temperature_c": 26.744410779253922,
+    "depth_of_discharge": 0.6888743409949176,
+    "fast_charge_ratio": 0.44538477669227544,
+    "soh": 87.47621708824485
+  },
+  {
+    "cycles": 269,
+    "temperature_c": 50.90357209808936,
+    "depth_of_discharge": 0.6900129511999789,
+    "fast_charge_ratio": 0.30252680280277927,
+    "soh": 96.35672832831854
+  },
+  {
+    "cycles": 1249,
+    "temperature_c": 46.52281377532705,
+    "depth_of_discharge": 0.415850606586096,
+    "fast_charge_ratio": 0.08454191616709378,
+    "soh": 94.83874777237295
+  },
+  {
+    "cycles": 637,
+    "temperature_c": 42.227254295296646,
+    "depth_of_discharge": 0.7079392319332276,
+    "fast_charge_ratio": 0.8516215192746861,
+    "soh": 87.55387199649752
+  },
+  {
+    "cycles": 966,
+    "temperature_c": 49.88012792084312,
+    "depth_of_discharge": 0.4774945759524692,
+    "fast_charge_ratio": 0.04147964463902742,
+    "soh": 94.91785857581803
+  },
+  {
+    "cycles": 568,
+    "temperature_c": 28.815793366355315,
+    "depth_of_discharge": 0.43380323058340875,
+    "fast_charge_ratio": 0.1646541024878901,
+    "soh": 97.27855307177495
+  },
+  {
+    "cycles": 426,
+    "temperature_c": 27.255960033770688,
+    "depth_of_discharge": 0.513943134728346,
+    "fast_charge_ratio": 0.4868711266174321,
+    "soh": 96.41983593321233
+  },
+  {
+    "cycles": 41,
+    "temperature_c": 34.63955925404802,
+    "depth_of_discharge": 0.6991516672841183,
+    "fast_charge_ratio": 0.34802968522018346,
+    "soh": 99.39308862831999
+  },
+  {
+    "cycles": 360,
+    "temperature_c": 20.199757272784144,
+    "depth_of_discharge": 0.8183625494720016,
+    "fast_charge_ratio": 0.7147941303827368,
+    "soh": 91.26912316205006
+  },
+  {
+    "cycles": 269,
+    "temperature_c": 32.85220587231112,
+    "depth_of_discharge": 0.7482470587920316,
+    "fast_charge_ratio": 0.8341653393090556,
+    "soh": 94.17346684085358
+  },
+  {
+    "cycles": 438,
+    "temperature_c": 27.47769296011882,
+    "depth_of_discharge": 0.5316311307523608,
+    "fast_charge_ratio": 0.009599667623634312,
+    "soh": 97.23288587022634
+  },
+  {
+    "cycles": 600,
+    "temperature_c": 48.751089992428774,
+    "depth_of_discharge": 0.8596534829314569,
+    "fast_charge_ratio": 0.5183871183936528,
+    "soh": 85.64105125716242
+  },
+  {
+    "cycles": 393,
+    "temperature_c": 22.090813567443107,
+    "depth_of_discharge": 0.9592827095819425,
+    "fast_charge_ratio": 0.01841206427181269,
+    "soh": 91.89613688146375
+  },
+  {
+    "cycles": 700,
+    "temperature_c": 20.722768500424646,
+    "depth_of_discharge": 0.6540780232193866,
+    "fast_charge_ratio": 0.8123526017720355,
+    "soh": 88.57989011953077
+  },
+  {
+    "cycles": 934,
+    "temperature_c": 23.07477319438732,
+    "depth_of_discharge": 0.8023590352091491,
+    "fast_charge_ratio": 0.2727872706771785,
+    "soh": 83.50743312638318
+  },
+  {
+    "cycles": 456,
+    "temperature_c": 37.72760632808013,
+    "depth_of_discharge": 0.3216842117089325,
+    "fast_charge_ratio": 0.32024959046719015,
+    "soh": 98.63056852552039
+  },
+  {
+    "cycles": 352,
+    "temperature_c": 19.983098668121823,
+    "depth_of_discharge": 0.4324693888516254,
+    "fast_charge_ratio": 0.6305746646444086,
+    "soh": 97.71534340374737
+  },
+  {
+    "cycles": 949,
+    "temperature_c": 25.619110811900764,
+    "depth_of_discharge": 0.36690679865480136,
+    "fast_charge_ratio": 0.13198677440862858,
+    "soh": 96.83701051794351
+  },
+  {
+    "cycles": 59,
+    "temperature_c": 23.152249705243364,
+    "depth_of_discharge": 0.3899775349732888,
+    "fast_charge_ratio": 0.3917843243014588,
+    "soh": 99.71644151270542
+  },
+  {
+    "cycles": 469,
+    "temperature_c": 22.10186051241265,
+    "depth_of_discharge": 0.8922932666504149,
+    "fast_charge_ratio": 0.5009531128852925,
+    "soh": 88.0653373469726
+  },
+  {
+    "cycles": 1061,
+    "temperature_c": 49.28091045788365,
+    "depth_of_discharge": 0.28046785363483173,
+    "fast_charge_ratio": 0.5068023326268108,
+    "soh": 97.27209125195897
+  },
+  {
+    "cycles": 1348,
+    "temperature_c": 36.87192383433598,
+    "depth_of_discharge": 0.319061550914008,
+    "fast_charge_ratio": 0.08866479543850339,
+    "soh": 96.70922407898215
+  },
+  {
+    "cycles": 754,
+    "temperature_c": 25.93455404660243,
+    "depth_of_discharge": 0.73102844497033,
+    "fast_charge_ratio": 0.6436681876707425,
+    "soh": 85.98123323778748
+  },
+  {
+    "cycles": 589,
+    "temperature_c": 28.79978776659472,
+    "depth_of_discharge": 0.25420468891712555,
+    "fast_charge_ratio": 0.3052211415103687,
+    "soh": 98.91124197694137
+  },
+  {
+    "cycles": 933,
+    "temperature_c": 33.6418391321846,
+    "depth_of_discharge": 0.9134117663709602,
+    "fast_charge_ratio": 0.3698749447317388,
+    "soh": 77.14727674985971
+  },
+  {
+    "cycles": 303,
+    "temperature_c": 43.508977448403286,
+    "depth_of_discharge": 0.4435384962338148,
+    "fast_charge_ratio": 0.6117900344857096,
+    "soh": 97.92481298879201
+  },
+  {
+    "cycles": 1227,
+    "temperature_c": 19.8666981074131,
+    "depth_of_discharge": 0.845545023612391,
+    "fast_charge_ratio": 0.5885101150673568,
+    "soh": 70.46445298008908
+  },
+  {
+    "cycles": 1327,
+    "temperature_c": 28.00116401803325,
+    "depth_of_discharge": 0.7617043309897048,
+    "fast_charge_ratio": 0.7811072324616525,
+    "soh": 71.13372699221651
+  },
+  {
+    "cycles": 1192,
+    "temperature_c": 39.82411205528625,
+    "depth_of_discharge": 0.8139927897896942,
+    "fast_charge_ratio": 0.10858744671727831,
+    "soh": 80.89098351852516
+  },
+  {
+    "cycles": 543,
+    "temperature_c": 36.00771077513171,
+    "depth_of_discharge": 0.5736958811964115,
+    "fast_charge_ratio": 0.8452132293228274,
+    "soh": 93.04771095522051
+  },
+  {
+    "cycles": 533,
+    "temperature_c": 48.75834607455916,
+    "depth_of_discharge": 0.49560600373779895,
+    "fast_charge_ratio": 0.5635255911108502,
+    "soh": 95.60603637461256
+  },
+  {
+    "cycles": 663,
+    "temperature_c": 22.67128981021454,
+    "depth_of_discharge": 0.3208003947331646,
+    "fast_charge_ratio": 0.5773894473364742,
+    "soh": 97.70267962048774
+  },
+  {
+    "cycles": 278,
+    "temperature_c": 32.050451028573605,
+    "depth_of_discharge": 0.7014468057727545,
+    "fast_charge_ratio": 0.24696700747250686,
+    "soh": 96.29709408481999
+  },
+  {
+    "cycles": 1314,
+    "temperature_c": 51.94563566054343,
+    "depth_of_discharge": 0.26165633708732916,
+    "fast_charge_ratio": 0.36586735037244633,
+    "soh": 97.30788022686133
+  },
+  {
+    "cycles": 542,
+    "temperature_c": 51.552323638686005,
+    "depth_of_discharge": 0.3622349197638878,
+    "fast_charge_ratio": 0.1710662187056344,
+    "soh": 98.13434052750056
+  },
+  {
+    "cycles": 736,
+    "temperature_c": 47.64242536222207,
+    "depth_of_discharge": 0.839202856447505,
+    "fast_charge_ratio": 0.7014750212630069,
+    "soh": 81.34693897865205
+  },
+  {
+    "cycles": 779,
+    "temperature_c": 49.65391854892157,
+    "depth_of_discharge": 0.9115810707885948,
+    "fast_charge_ratio": 0.06107392718547682,
+    "soh": 84.92066474765691
+  },
+  {
+    "cycles": 542,
+    "temperature_c": 20.34794549087392,
+    "depth_of_discharge": 0.5279407281870812,
+    "fast_charge_ratio": 0.3386206749761879,
+    "soh": 95.64909925888435
+  },
+  {
+    "cycles": 1081,
+    "temperature_c": 39.56387077722696,
+    "depth_of_discharge": 0.9531473750401064,
+    "fast_charge_ratio": 0.8000334698664086,
+    "soh": 62.80263693689175
+  },
+  {
+    "cycles": 873,
+    "temperature_c": 46.22096506502841,
+    "depth_of_discharge": 0.31549748966172975,
+    "fast_charge_ratio": 0.37236720431749476,
+    "soh": 97.40035137880534
+  },
+  {
+    "cycles": 309,
+    "temperature_c": 28.046613672059504,
+    "depth_of_discharge": 0.890696986125274,
+    "fast_charge_ratio": 0.6870121592016878,
+    "soh": 91.25156041147332
+  },
+  {
+    "cycles": 460,
+    "temperature_c": 23.8202955579171,
+    "depth_of_discharge": 0.8296616863751146,
+    "fast_charge_ratio": 0.45597297499303896,
+    "soh": 90.15828290464819
+  },
+  {
+    "cycles": 361,
+    "temperature_c": 51.439380562168644,
+    "depth_of_discharge": 0.8700320476890703,
+    "fast_charge_ratio": 0.7344786287547717,
+    "soh": 89.95444127962564
+  },
+  {
+    "cycles": 517,
+    "temperature_c": 20.396392504414464,
+    "depth_of_discharge": 0.6161367166417994,
+    "fast_charge_ratio": 0.34189222695327126,
+    "soh": 94.33893510654029
+  },
+  {
+    "cycles": 433,
+    "temperature_c": 29.729237387310864,
+    "depth_of_discharge": 0.9284428798141648,
+    "fast_charge_ratio": 0.6283057492457806,
+    "soh": 87.12282945067878
+  },
+  {
+    "cycles": 611,
+    "temperature_c": 37.20901804921949,
+    "depth_of_discharge": 0.634049538648168,
+    "fast_charge_ratio": 0.5720825086210987,
+    "soh": 91.78236149427524
+  },
+  {
+    "cycles": 310,
+    "temperature_c": 38.68881510157283,
+    "depth_of_discharge": 0.622106320436363,
+    "fast_charge_ratio": 0.39243569464733596,
+    "soh": 96.39478067590817
+  },
+  {
+    "cycles": 246,
+    "temperature_c": 43.59927273903841,
+    "depth_of_discharge": 0.6589036139159579,
+    "fast_charge_ratio": 0.6249144330912392,
+    "soh": 96.28694515075887
+  },
+  {
+    "cycles": 99,
+    "temperature_c": 34.25348559125249,
+    "depth_of_discharge": 0.6774523919086108,
+    "fast_charge_ratio": 0.6425314004169198,
+    "soh": 98.3949802173999
+  },
+  {
+    "cycles": 238,
+    "temperature_c": 20.456014216537884,
+    "depth_of_discharge": 0.3678400612431235,
+    "fast_charge_ratio": 0.030162561594290326,
+    "soh": 99.25766296489618
+  },
+  {
+    "cycles": 198,
+    "temperature_c": 21.675743330162447,
+    "depth_of_discharge": 0.7072706620463369,
+    "fast_charge_ratio": 0.2106208317483749,
+    "soh": 97.39246430730249
+  },
+  {
+    "cycles": 660,
+    "temperature_c": 25.301157563795595,
+    "depth_of_discharge": 0.427374828656921,
+    "fast_charge_ratio": 0.6074501100693853,
+    "soh": 95.87978631299018
+  },
+  {
+    "cycles": 313,
+    "temperature_c": 49.7474877398871,
+    "depth_of_discharge": 0.6056944071733176,
+    "fast_charge_ratio": 0.5613681413357198,
+    "soh": 96.14199088472012
+  },
+  {
+    "cycles": 379,
+    "temperature_c": 34.94799973461862,
+    "depth_of_discharge": 0.5886786047060526,
+    "fast_charge_ratio": 0.3287729798844264,
+    "soh": 96.22725526090436
+  },
+  {
+    "cycles": 517,
+    "temperature_c": 34.64554359446014,
+    "depth_of_discharge": 0.33044796584956315,
+    "fast_charge_ratio": 0.1773805201595739,
+    "soh": 98.53182638053921
+  },
+  {
+    "cycles": 578,
+    "temperature_c": 40.9514198110931,
+    "depth_of_discharge": 0.28095481726197974,
+    "fast_charge_ratio": 0.2365459641176865,
+    "soh": 98.74539854295332
+  },
+  {
+    "cycles": 585,
+    "temperature_c": 40.833209914341424,
+    "depth_of_discharge": 0.4790192593771757,
+    "fast_charge_ratio": 0.32611914726544655,
+    "soh": 96.1431196132976
+  },
+  {
+    "cycles": 1053,
+    "temperature_c": 42.85960949205858,
+    "depth_of_discharge": 0.6571567565375971,
+    "fast_charge_ratio": 0.5952513478905933,
+    "soh": 84.59551760648225
+  },
+  {
+    "cycles": 1178,
+    "temperature_c": 29.39828453493549,
+    "depth_of_discharge": 0.48598150445358756,
+    "fast_charge_ratio": 0.15145657861749354,
+    "soh": 93.02289635808746
+  },
+  {
+    "cycles": 1039,
+    "temperature_c": 31.11691707853504,
+    "depth_of_discharge": 0.9102868149935263,
+    "fast_charge_ratio": 0.14157995952047073,
+    "soh": 78.62213262331505
+  },
+  {
+    "cycles": 165,
+    "temperature_c": 26.88079277411292,
+    "depth_of_discharge": 0.7401658823329389,
+    "fast_charge_ratio": 0.5510951961777601,
+    "soh": 97.00535774925254
+  },
+  {
+    "cycles": 1182,
+    "temperature_c": 25.573201333741487,
+    "depth_of_discharge": 0.5960015600998327,
+    "fast_charge_ratio": 0.6716318819065505,
+    "soh": 85.16091079402909
+  },
+  {
+    "cycles": 1321,
+    "temperature_c": 25.489796158014805,
+    "depth_of_discharge": 0.7189030966742774,
+    "fast_charge_ratio": 0.361234253414114,
+    "soh": 80.07860086248166
+  },
+  {
+    "cycles": 237,
+    "temperature_c": 18.253018244596483,
+    "depth_of_discharge": 0.8993670755446381,
+    "fast_charge_ratio": 0.39042292119243494,
+    "soh": 94.28743874226039
+  },
+  {
+    "cycles": 684,
+    "temperature_c": 19.03724205885344,
+    "depth_of_discharge": 0.38530813429796706,
+    "fast_charge_ratio": 0.330377648282647,
+    "soh": 97.08793620101619
+  },
+  {
+    "cycles": 495,
+    "temperature_c": 34.12629137092958,
+    "depth_of_discharge": 0.7064211576051956,
+    "fast_charge_ratio": 0.5275920122170921,
+    "soh": 91.95784668444504
+  },
+  {
+    "cycles": 779,
+    "temperature_c": 50.929636702101654,
+    "depth_of_discharge": 0.6786686078690858,
+    "fast_charge_ratio": 0.38161316232040704,
+    "soh": 89.33681724050555
+  },
+  {
+    "cycles": 443,
+    "temperature_c": 19.318215677415438,
+    "depth_of_discharge": 0.3344282198146302,
+    "fast_charge_ratio": 0.42829183014414013,
+    "soh": 98.47592268549273
+  },
+  {
+    "cycles": 1076,
+    "temperature_c": 34.96493948863739,
+    "depth_of_discharge": 0.921343176559853,
+    "fast_charge_ratio": 0.6819424161156664,
+    "soh": 67.54417977789691
+  },
+  {
+    "cycles": 863,
+    "temperature_c": 46.11940440165771,
+    "depth_of_discharge": 0.7347496602496729,
+    "fast_charge_ratio": 0.3297909869394776,
+    "soh": 86.66102394534448
+  },
+  {
+    "cycles": 255,
+    "temperature_c": 38.57317024028345,
+    "depth_of_discharge": 0.8185542825223164,
+    "fast_charge_ratio": 0.16697885171288152,
+    "soh": 95.64287893883838
+  },
+  {
+    "cycles": 767,
+    "temperature_c": 36.75693705150098,
+    "depth_of_discharge": 0.9194600026150884,
+    "fast_charge_ratio": 0.3395362454090194,
+    "soh": 81.34463552304265
+  },
+  {
+    "cycles": 968,
+    "temperature_c": 34.78433953955508,
+    "depth_of_discharge": 0.5529392076406318,
+    "fast_charge_ratio": 0.10752410918581447,
+    "soh": 92.830753777595
+  },
+  {
+    "cycles": 51,
+    "temperature_c": 33.063988340606286,
+    "depth_of_discharge": 0.45247247461340007,
+    "fast_charge_ratio": 0.06655379646402898,
+    "soh": 99.73056291505652
+  },
+  {
+    "cycles": 800,
+    "temperature_c": 38.616765928754404,
+    "depth_of_discharge": 0.9491412649320792,
+    "fast_charge_ratio": 0.877329109310742,
+    "soh": 71.59199559715353
+  },
+  {
+    "cycles": 335,
+    "temperature_c": 37.53518002729596,
+    "depth_of_discharge": 0.6993774323127516,
+    "fast_charge_ratio": 0.30536196105616387,
+    "soh": 95.37258527796928
+  },
+  {
+    "cycles": 930,
+    "temperature_c": 28.949610520613838,
+    "depth_of_discharge": 0.30595025229319683,
+    "fast_charge_ratio": 0.028964302938456123,
+    "soh": 98.01336616858879
+  },
+  {
+    "cycles": 258,
+    "temperature_c": 22.127782089337764,
+    "depth_of_discharge": 0.45613934501862774,
+    "fast_charge_ratio": 0.2161326713194558,
+    "soh": 98.57351605504816
+  },
+  {
+    "cycles": 45,
+    "temperature_c": 32.02280698823059,
+    "depth_of_discharge": 0.5720085229848559,
+    "fast_charge_ratio": 0.1935141021606316,
+    "soh": 99.59489415697226
+  },
+  {
+    "cycles": 68,
+    "temperature_c": 22.09784226751632,
+    "depth_of_discharge": 0.3240553914676305,
+    "fast_charge_ratio": 0.7549885203137338,
+    "soh": 99.72038041326796
+  },
+  {
+    "cycles": 800,
+    "temperature_c": 29.24842435418248,
+    "depth_of_discharge": 0.3909036594190406,
+    "fast_charge_ratio": 0.8168424301901624,
+    "soh": 95.31166631032757
+  },
+  {
+    "cycles": 569,
+    "temperature_c": 18.933637700186534,
+    "depth_of_discharge": 0.4888389937892699,
+    "fast_charge_ratio": 0.19385123055362657,
+    "soh": 96.47310352978856
+  },
+  {
+    "cycles": 1194,
+    "temperature_c": 25.644775775472777,
+    "depth_of_discharge": 0.8362590696501905,
+    "fast_charge_ratio": 0.52787498686927,
+    "soh": 72.88413661726304
+  },
+  {
+    "cycles": 903,
+    "temperature_c": 42.49961660036932,
+    "depth_of_discharge": 0.7398249221759061,
+    "fast_charge_ratio": 0.5379523826020828,
+    "soh": 83.8221775835914
+  },
+  {
+    "cycles": 424,
+    "temperature_c": 39.00605845716603,
+    "depth_of_discharge": 0.5678009666557075,
+    "fast_charge_ratio": 0.27832675518854016,
+    "soh": 96.20533207057366
+  },
+  {
+    "cycles": 100,
+    "temperature_c": 20.679906330977957,
+    "depth_of_discharge": 0.9198027427631206,
+    "fast_charge_ratio": 0.6994439680463616,
+    "soh": 96.95225167210789
+  },
+  {
+    "cycles": 646,
+    "temperature_c": 33.558361969064684,
+    "depth_of_discharge": 0.5452879045703547,
+    "fast_charge_ratio": 0.6503151929935768,
+    "soh": 93.27437975560639
+  },
+  {
+    "cycles": 1360,
+    "temperature_c": 37.60178231499441,
+    "depth_of_discharge": 0.7813756649835486,
+    "fast_charge_ratio": 0.632002007000986,
+    "soh": 71.30984712418802
+  },
+  {
+    "cycles": 503,
+    "temperature_c": 38.71237038536128,
+    "depth_of_discharge": 0.384816049568112,
+    "fast_charge_ratio": 0.207014366826318,
+    "soh": 98.02242893946482
+  },
+  {
+    "cycles": 486,
+    "temperature_c": 26.806673847808636,
+    "depth_of_discharge": 0.6633274137260441,
+    "fast_charge_ratio": 0.5632863640916964,
+    "soh": 92.89095443894756
+  },
+  {
+    "cycles": 56,
+    "temperature_c": 38.101203624211365,
+    "depth_of_discharge": 0.8133917672432073,
+    "fast_charge_ratio": 0.270807619382693,
+    "soh": 98.95358855317181
+  },
+  {
+    "cycles": 535,
+    "temperature_c": 43.86384096906906,
+    "depth_of_discharge": 0.6188011082412237,
+    "fast_charge_ratio": 0.19000567605210375,
+    "soh": 94.6799600431055
+  },
+  {
+    "cycles": 272,
+    "temperature_c": 47.82586600954986,
+    "depth_of_discharge": 0.5297908882110315,
+    "fast_charge_ratio": 0.5487124878761847,
+    "soh": 97.4401741922829
+  },
+  {
+    "cycles": 397,
+    "temperature_c": 43.690371510543685,
+    "depth_of_discharge": 0.5288076773866242,
+    "fast_charge_ratio": 0.8792342278680932,
+    "soh": 95.58288887489947
+  },
+  {
+    "cycles": 847,
+    "temperature_c": 40.146340322928666,
+    "depth_of_discharge": 0.8000595425073312,
+    "fast_charge_ratio": 0.558955478200514,
+    "soh": 82.03636762192973
+  },
+  {
+    "cycles": 103,
+    "temperature_c": 26.988336837273202,
+    "depth_of_discharge": 0.32616311137244536,
+    "fast_charge_ratio": 0.1355838185690462,
+    "soh": 99.70981918358326
+  },
+  {
+    "cycles": 1133,
+    "temperature_c": 29.082654288328985,
+    "depth_of_discharge": 0.8414613722706881,
+    "fast_charge_ratio": 0.5580686408045538,
+    "soh": 73.4648592462375
+  },
+  {
+    "cycles": 1262,
+    "temperature_c": 44.79987329605834,
+    "depth_of_discharge": 0.9219055967072411,
+    "fast_charge_ratio": 0.18561379192738223,
+    "soh": 72.41690916653889
+  },
+  {
+    "cycles": 86,
+    "temperature_c": 24.335758050090014,
+    "depth_of_discharge": 0.37707491563103956,
+    "fast_charge_ratio": 0.5725631010332212,
+    "soh": 99.57489516628284
+  },
+  {
+    "cycles": 152,
+    "temperature_c": 28.90628710567428,
+    "depth_of_discharge": 0.3822069353416274,
+    "fast_charge_ratio": 0.5468207807319216,
+    "soh": 99.24959484929812
+  },
+  {
+    "cycles": 989,
+    "temperature_c": 19.63184606243319,
+    "depth_of_discharge": 0.8961371554620106,
+    "fast_charge_ratio": 0.4089952774938042,
+    "soh": 76.08113473699338
+  },
+  {
+    "cycles": 334,
+    "temperature_c": 39.60070962430049,
+    "depth_of_discharge": 0.8848775212260112,
+    "fast_charge_ratio": 0.08614443117167386,
+    "soh": 93.76542904988608
+  },
+  {
+    "cycles": 205,
+    "temperature_c": 41.57731626561477,
+    "depth_of_discharge": 0.5827697516248572,
+    "fast_charge_ratio": 0.8892626899139356,
+    "soh": 97.20420465701966
+  },
+  {
+    "cycles": 481,
+    "temperature_c": 26.610010527902965,
+    "depth_of_discharge": 0.593459126065447,
+    "fast_charge_ratio": 0.08865829404119417,
+    "soh": 95.9563395624546
+  },
+  {
+    "cycles": 513,
+    "temperature_c": 29.6487401650675,
+    "depth_of_discharge": 0.46698012353525886,
+    "fast_charge_ratio": 0.03261042011728587,
+    "soh": 97.44438881357475
+  },
+  {
+    "cycles": 208,
+    "temperature_c": 38.59062985931362,
+    "depth_of_discharge": 0.5873980672523442,
+    "fast_charge_ratio": 0.6095313050843792,
+    "soh": 97.52158438967709
+  },
+  {
+    "cycles": 1282,
+    "temperature_c": 25.768280059571673,
+    "depth_of_discharge": 0.7991293940029258,
+    "fast_charge_ratio": 0.525929103358092,
+    "soh": 73.44466887650906
+  },
+  {
+    "cycles": 808,
+    "temperature_c": 47.86002201864386,
+    "depth_of_discharge": 0.3401414959321864,
+    "fast_charge_ratio": 0.42523768770203707,
+    "soh": 97.10540831555777
+  },
+  {
+    "cycles": 1064,
+    "temperature_c": 18.81347055361596,
+    "depth_of_discharge": 0.9322734714781512,
+    "fast_charge_ratio": 0.8334783463558911,
+    "soh": 64.38055903517957
+  },
+  {
+    "cycles": 1253,
+    "temperature_c": 30.067052421386254,
+    "depth_of_discharge": 0.9415226245533445,
+    "fast_charge_ratio": 0.41374490188925206,
+    "soh": 66.44169639667354
+  },
+  {
+    "cycles": 446,
+    "temperature_c": 36.81947538192689,
+    "depth_of_discharge": 0.4623547331900686,
+    "fast_charge_ratio": 0.42760627001588336,
+    "soh": 97.06444162678011
+  },
+  {
+    "cycles": 652,
+    "temperature_c": 35.71828549180459,
+    "depth_of_discharge": 0.42016626698890946,
+    "fast_charge_ratio": 0.6653500715261654,
+    "soh": 95.92204466399238
+  },
+  {
+    "cycles": 672,
+    "temperature_c": 24.85283832565186,
+    "depth_of_discharge": 0.7704273856440457,
+    "fast_charge_ratio": 0.13933370516136753,
+    "soh": 90.1065444137882
+  },
+  {
+    "cycles": 512,
+    "temperature_c": 22.8120434130079,
+    "depth_of_discharge": 0.6826818271762537,
+    "fast_charge_ratio": 0.4205556266195547,
+    "soh": 92.74707819837187
+  },
+  {
+    "cycles": 1295,
+    "temperature_c": 19.56344661860874,
+    "depth_of_discharge": 0.5545664644740175,
+    "fast_charge_ratio": 0.26619763029832205,
+    "soh": 89.12484967010266
+  },
+  {
+    "cycles": 583,
+    "temperature_c": 19.905276268891626,
+    "depth_of_discharge": 0.8351978369567917,
+    "fast_charge_ratio": 0.4261212304179492,
+    "soh": 87.60767815862735
+  },
+  {
+    "cycles": 1284,
+    "temperature_c": 51.66483244290967,
+    "depth_of_discharge": 0.769469326141912,
+    "fast_charge_ratio": 0.47591558234903564,
+    "soh": 76.0505637018985
+  },
+  {
+    "cycles": 667,
+    "temperature_c": 44.8219526613741,
+    "depth_of_discharge": 0.6738685744082156,
+    "fast_charge_ratio": 0.7895065024839479,
+    "soh": 88.5574853551972
+  },
+  {
+    "cycles": 1269,
+    "temperature_c": 19.064710496991662,
+    "depth_of_discharge": 0.28869161108332103,
+    "fast_charge_ratio": 0.14342319131252887,
+    "soh": 97.35914971255916
+  },
+  {
+    "cycles": 1040,
+    "temperature_c": 43.11192390820662,
+    "depth_of_discharge": 0.31306111935960357,
+    "fast_charge_ratio": 0.38234740842634807,
+    "soh": 96.94495057885136
+  },
+  {
+    "cycles": 921,
+    "temperature_c": 51.43158013822082,
+    "depth_of_discharge": 0.5966373586798894,
+    "fast_charge_ratio": 0.10071065834736963,
+    "soh": 92.07359933324179
+  },
+  {
+    "cycles": 765,
+    "temperature_c": 40.30376343059628,
+    "depth_of_discharge": 0.6401814563682331,
+    "fast_charge_ratio": 0.010385350834919605,
+    "soh": 93.00196365414456
+  },
+  {
+    "cycles": 428,
+    "temperature_c": 40.2906145639253,
+    "depth_of_discharge": 0.547181403034098,
+    "fast_charge_ratio": 0.807534610324485,
+    "soh": 95.09575471405171
+  },
+  {
+    "cycles": 1321,
+    "temperature_c": 42.71397116920355,
+    "depth_of_discharge": 0.5585334744015266,
+    "fast_charge_ratio": 0.36000632763440676,
+    "soh": 87.95607000598909
+  },
+  {
+    "cycles": 173,
+    "temperature_c": 48.89474180671459,
+    "depth_of_discharge": 0.4311492306434822,
+    "fast_charge_ratio": 0.7125939195235574,
+    "soh": 98.78543245811008
+  },
+  {
+    "cycles": 1130,
+    "temperature_c": 27.41458619791603,
+    "depth_of_discharge": 0.8553806309830712,
+    "fast_charge_ratio": 0.23936590461370044,
+    "soh": 77.87190181037252
+  },
+  {
+    "cycles": 481,
+    "temperature_c": 27.750394733450396,
+    "depth_of_discharge": 0.3313778892910775,
+    "fast_charge_ratio": 0.13871002711730376,
+    "soh": 98.67251387997445
+  },
+  {
+    "cycles": 1256,
+    "temperature_c": 49.95369157719107,
+    "depth_of_discharge": 0.9052646042850895,
+    "fast_charge_ratio": 0.49229501836348577,
+    "soh": 67.26649330847656
+  },
+  {
+    "cycles": 1369,
+    "temperature_c": 18.034484529593307,
+    "depth_of_discharge": 0.9235119884869181,
+    "fast_charge_ratio": 0.0030105993060308366,
+    "soh": 74.23041443640021
+  },
+  {
+    "cycles": 355,
+    "temperature_c": 22.241508052981494,
+    "depth_of_discharge": 0.9509592360573181,
+    "fast_charge_ratio": 0.5354425232652666,
+    "soh": 89.51782003277741
+  },
+  {
+    "cycles": 460,
+    "temperature_c": 28.465907120737164,
+    "depth_of_discharge": 0.7902136388228757,
+    "fast_charge_ratio": 0.6119923244478673,
+    "soh": 90.17898876965707
+  },
+  {
+    "cycles": 1252,
+    "temperature_c": 24.449773340723304,
+    "depth_of_discharge": 0.46158132951101266,
+    "fast_charge_ratio": 0.139629427262473,
+    "soh": 93.37652607951992
+  },
+  {
+    "cycles": 1081,
+    "temperature_c": 49.48912860035176,
+    "depth_of_discharge": 0.6533426212355493,
+    "fast_charge_ratio": 0.33607668660772916,
+    "soh": 86.72319124921104
+  },
+  {
+    "cycles": 1104,
+    "temperature_c": 28.222629555857218,
+    "depth_of_discharge": 0.6385569047973232,
+    "fast_charge_ratio": 0.6213395122597424,
+    "soh": 84.53748780895029
+  },
+  {
+    "cycles": 1175,
+    "temperature_c": 39.50043263166084,
+    "depth_of_discharge": 0.710729604695534,
+    "fast_charge_ratio": 0.03763666937396152,
+    "soh": 86.4651181135239
+  },
+  {
+    "cycles": 168,
+    "temperature_c": 36.861560497612174,
+    "depth_of_discharge": 0.8621790528962444,
+    "fast_charge_ratio": 0.5274932156971843,
+    "soh": 95.917379703899
+  },
+  {
+    "cycles": 649,
+    "temperature_c": 26.38216070972114,
+    "depth_of_discharge": 0.9592360455332096,
+    "fast_charge_ratio": 0.01920574291780709,
+    "soh": 86.61607574754343
+  },
+  {
+    "cycles": 573,
+    "temperature_c": 28.749499423352354,
+    "depth_of_discharge": 0.8137953064420884,
+    "fast_charge_ratio": 0.0797280639774204,
+    "soh": 91.03112274946002
+  },
+  {
+    "cycles": 89,
+    "temperature_c": 22.550114322471583,
+    "depth_of_discharge": 0.8844381621425511,
+    "fast_charge_ratio": 0.8269335651464689,
+    "soh": 97.31240456737703
+  },
+  {
+    "cycles": 1153,
+    "temperature_c": 26.089678378738014,
+    "depth_of_discharge": 0.9275177303787264,
+    "fast_charge_ratio": 0.37629030299786426,
+    "soh": 70.76869342809756
+  },
+  {
+    "cycles": 803,
+    "temperature_c": 38.367702045513255,
+    "depth_of_discharge": 0.30102548989225264,
+    "fast_charge_ratio": 0.3855993850310861,
+    "soh": 97.81057194289673
+  },
+  {
+    "cycles": 1007,
+    "temperature_c": 34.97086583215262,
+    "depth_of_discharge": 0.9350798594655468,
+    "fast_charge_ratio": 0.017599623970113564,
+    "soh": 80.29396176447959
+  },
+  {
+    "cycles": 802,
+    "temperature_c": 46.1789807650828,
+    "depth_of_discharge": 0.7404936410887413,
+    "fast_charge_ratio": 0.19208130664717782,
+    "soh": 88.6056094307626
+  },
+  {
+    "cycles": 189,
+    "temperature_c": 21.703071533610988,
+    "depth_of_discharge": 0.6925938049846028,
+    "fast_charge_ratio": 0.5719341857297602,
+    "soh": 96.9633014187277
+  },
+  {
+    "cycles": 612,
+    "temperature_c": 41.0253861816877,
+    "depth_of_discharge": 0.33239116465100116,
+    "fast_charge_ratio": 0.09898887955847667,
+    "soh": 98.34262595778014
+  },
+  {
+    "cycles": 1093,
+    "temperature_c": 28.579243777643555,
+    "depth_of_discharge": 0.5254270318559695,
+    "fast_charge_ratio": 0.8750046827677157,
+    "soh": 88.11253574529941
+  },
+  {
+    "cycles": 689,
+    "temperature_c": 18.48559876750277,
+    "depth_of_discharge": 0.8473124266795651,
+    "fast_charge_ratio": 0.1363918244652822,
+    "soh": 87.76824701126755
+  },
+  {
+    "cycles": 399,
+    "temperature_c": 25.698015116210527,
+    "depth_of_discharge": 0.7862376882428126,
+    "fast_charge_ratio": 0.6595942815885327,
+    "soh": 91.33388905811518
+  },
+  {
+    "cycles": 1066,
+    "temperature_c": 32.39754609562851,
+    "depth_of_discharge": 0.9395759615354573,
+    "fast_charge_ratio": 0.4162080943334806,
+    "soh": 71.51604365596536
+  },
+  {
+    "cycles": 1115,
+    "temperature_c": 46.197045529141064,
+    "depth_of_discharge": 0.676069418345711,
+    "fast_charge_ratio": 0.2153774400453355,
+    "soh": 86.56758504568617
+  },
+  {
+    "cycles": 1358,
+    "temperature_c": 51.20901748740435,
+    "depth_of_discharge": 0.4179184682971136,
+    "fast_charge_ratio": 0.12869140014189878,
+    "soh": 94.11837374185588
+  },
+  {
+    "cycles": 194,
+    "temperature_c": 36.66461945420325,
+    "depth_of_discharge": 0.9185900535433733,
+    "fast_charge_ratio": 0.08468393943956067,
+    "soh": 96.09356111973037
+  },
+  {
+    "cycles": 1275,
+    "temperature_c": 50.70504123386988,
+    "depth_of_discharge": 0.7373388161415318,
+    "fast_charge_ratio": 0.17927404865993588,
+    "soh": 82.23167340826588
+  },
+  {
+    "cycles": 162,
+    "temperature_c": 23.564786097739173,
+    "depth_of_discharge": 0.6615929294294338,
+    "fast_charge_ratio": 0.03508217406294047,
+    "soh": 98.37390065115088
+  },
+  {
+    "cycles": 1375,
+    "temperature_c": 30.122111209769713,
+    "depth_of_discharge": 0.9466829912124962,
+    "fast_charge_ratio": 0.07099288136596407,
+    "soh": 71.13479310761227
+  },
+  {
+    "cycles": 182,
+    "temperature_c": 49.879752110033905,
+    "depth_of_discharge": 0.6907346568399088,
+    "fast_charge_ratio": 0.31571001347325217,
+    "soh": 97.49105272418443
+  },
+  {
+    "cycles": 817,
+    "temperature_c": 46.58916396120827,
+    "depth_of_discharge": 0.7232834600838349,
+    "fast_charge_ratio": 0.5173157849188817,
+    "soh": 86.17123482549263
+  },
+  {
+    "cycles": 779,
+    "temperature_c": 30.606764768866867,
+    "depth_of_discharge": 0.6373475160073776,
+    "fast_charge_ratio": 0.042856215452248526,
+    "soh": 92.74660100140868
+  },
+  {
+    "cycles": 210,
+    "temperature_c": 43.32383930612817,
+    "depth_of_discharge": 0.7447299591302587,
+    "fast_charge_ratio": 0.7145921249620492,
+    "soh": 95.74830729927507
+  },
+  {
+    "cycles": 571,
+    "temperature_c": 31.69571389560539,
+    "depth_of_discharge": 0.35152674793911654,
+    "fast_charge_ratio": 0.06750984723653995,
+    "soh": 98.32898105787366
+  },
+  {
+    "cycles": 1046,
+    "temperature_c": 21.04623153019437,
+    "depth_of_discharge": 0.5788150186770324,
+    "fast_charge_ratio": 0.8619514014567712,
+    "soh": 86.29452413996337
+  },
+  {
+    "cycles": 639,
+    "temperature_c": 48.985869480483835,
+    "depth_of_discharge": 0.930834361564091,
+    "fast_charge_ratio": 0.17104324264769546,
+    "soh": 85.89079103995614
+  },
+  {
+    "cycles": 681,
+    "temperature_c": 31.319336323764823,
+    "depth_of_discharge": 0.2976882330073799,
+    "fast_charge_ratio": 0.46243007426399035,
+    "soh": 98.09576853039565
+  },
+  {
+    "cycles": 323,
+    "temperature_c": 43.33019055541797,
+    "depth_of_discharge": 0.4113660885804243,
+    "fast_charge_ratio": 0.899727181968722,
+    "soh": 97.78237317589101
+  },
+  {
+    "cycles": 768,
+    "temperature_c": 29.99376583427606,
+    "depth_of_discharge": 0.31785210101118744,
+    "fast_charge_ratio": 0.2688745764205215,
+    "soh": 97.85733859300493
+  },
+  {
+    "cycles": 249,
+    "temperature_c": 40.101931734937125,
+    "depth_of_discharge": 0.9011011721936526,
+    "fast_charge_ratio": 0.11852415894592432,
+    "soh": 95.0417149255578
+  },
+  {
+    "cycles": 289,
+    "temperature_c": 31.508827148782412,
+    "depth_of_discharge": 0.5178880890239682,
+    "fast_charge_ratio": 0.3879078598599945,
+    "soh": 97.67519830098978
+  },
+  {
+    "cycles": 353,
+    "temperature_c": 19.475760110244305,
+    "depth_of_discharge": 0.8902267899025402,
+    "fast_charge_ratio": 0.4806792440374481,
+    "soh": 91.16887028105438
+  },
+  {
+    "cycles": 180,
+    "temperature_c": 31.637841573582367,
+    "depth_of_discharge": 0.36720440393300163,
+    "fast_charge_ratio": 0.5272970151644168,
+    "soh": 99.188296717722
+  },
+  {
+    "cycles": 1343,
+    "temperature_c": 37.32145414735723,
+    "depth_of_discharge": 0.43982545971979825,
+    "fast_charge_ratio": 0.5513481544687983,
+    "soh": 91.41677617821081
+  },
+  {
+    "cycles": 707,
+    "temperature_c": 41.43949939806636,
+    "depth_of_discharge": 0.6992763828217178,
+    "fast_charge_ratio": 0.7636197595925032,
+    "soh": 87.12920365426758
+  },
+  {
+    "cycles": 289,
+    "temperature_c": 36.18993140288931,
+    "depth_of_discharge": 0.47443157356815635,
+    "fast_charge_ratio": 0.24173374962145802,
+    "soh": 98.22762423747366
+  },
+  {
+    "cycles": 1384,
+    "temperature_c": 23.713001660037495,
+    "depth_of_discharge": 0.7517058507991319,
+    "fast_charge_ratio": 0.052542893073308894,
+    "soh": 81.96442422765816
+  },
+  {
+    "cycles": 1367,
+    "temperature_c": 44.676407799987885,
+    "depth_of_discharge": 0.45806483208659765,
+    "fast_charge_ratio": 0.8124969072088678,
+    "soh": 89.03140939081801
+  },
+  {
+    "cycles": 1059,
+    "temperature_c": 39.61880699116465,
+    "depth_of_discharge": 0.9033132817049377,
+    "fast_charge_ratio": 0.7044185884147429,
+    "soh": 68.90216695080504
+  },
+  {
+    "cycles": 623,
+    "temperature_c": 35.26719207264527,
+    "depth_of_discharge": 0.4063819746416675,
+    "fast_charge_ratio": 0.6797404332491369,
+    "soh": 96.32306958563274
+  },
+  {
+    "cycles": 805,
+    "temperature_c": 29.84444134649176,
+    "depth_of_discharge": 0.5204845107703966,
+    "fast_charge_ratio": 0.48128550475713194,
+    "soh": 93.10169167173069
+  },
+  {
+    "cycles": 1045,
+    "temperature_c": 50.26149806529183,
+    "depth_of_discharge": 0.7572206384269999,
+    "fast_charge_ratio": 0.6087223989065554,
+    "soh": 79.53937139082484
+  },
+  {
+    "cycles": 431,
+    "temperature_c": 30.608561135050476,
+    "depth_of_discharge": 0.9314105724294651,
+    "fast_charge_ratio": 0.5137054954305242,
+    "soh": 87.94778397657893
+  },
+  {
+    "cycles": 1371,
+    "temperature_c": 22.587681375933595,
+    "depth_of_discharge": 0.5182146589010621,
+    "fast_charge_ratio": 0.5396321748929741,
+    "soh": 87.95010307597636
+  },
+  {
+    "cycles": 737,
+    "temperature_c": 19.91995869439445,
+    "depth_of_discharge": 0.5523649432458344,
+    "fast_charge_ratio": 0.38725888780325224,
+    "soh": 93.31451139877635
+  },
+  {
+    "cycles": 143,
+    "temperature_c": 19.549706617849083,
+    "depth_of_discharge": 0.352001241956869,
+    "fast_charge_ratio": 0.7701320667029635,
+    "soh": 99.32596412900646
+  },
+  {
+    "cycles": 733,
+    "temperature_c": 26.756610149725667,
+    "depth_of_discharge": 0.5834814266514439,
+    "fast_charge_ratio": 0.7390294627823608,
+    "soh": 90.83878279728003
+  },
+  {
+    "cycles": 869,
+    "temperature_c": 36.86605297145843,
+    "depth_of_discharge": 0.2652885908754324,
+    "fast_charge_ratio": 0.3554315617934939,
+    "soh": 98.19323836372045
+  },
+  {
+    "cycles": 429,
+    "temperature_c": 48.82221380293481,
+    "depth_of_discharge": 0.5410162869266311,
+    "fast_charge_ratio": 0.18968971355320033,
+    "soh": 96.7127417890023
+  },
+  {
+    "cycles": 551,
+    "temperature_c": 25.354564834625094,
+    "depth_of_discharge": 0.9106973494694606,
+    "fast_charge_ratio": 0.4886587316541134,
+    "soh": 85.50657864568186
+  },
+  {
+    "cycles": 364,
+    "temperature_c": 48.076789056405914,
+    "depth_of_discharge": 0.5976689852089692,
+    "fast_charge_ratio": 0.666134200020839,
+    "soh": 95.37314991178795
+  },
+  {
+    "cycles": 899,
+    "temperature_c": 21.710905679522345,
+    "depth_of_discharge": 0.3242032795663188,
+    "fast_charge_ratio": 0.8671026025713835,
+    "soh": 96.28338186322898
+  },
+  {
+    "cycles": 1356,
+    "temperature_c": 20.880797932104517,
+    "depth_of_discharge": 0.7283627401315869,
+    "fast_charge_ratio": 0.18141252798639682,
+    "soh": 81.57486039583175
+  },
+  {
+    "cycles": 1079,
+    "temperature_c": 23.750052330924518,
+    "depth_of_discharge": 0.5290328414743317,
+    "fast_charge_ratio": 0.48397383917174935,
+    "soh": 90.44546853003791
+  },
+  {
+    "cycles": 609,
+    "temperature_c": 38.59028407183625,
+    "depth_of_discharge": 0.9405498736618866,
+    "fast_charge_ratio": 0.8365792770230297,
+    "soh": 79.19041743545831
+  },
+  {
+    "cycles": 847,
+    "temperature_c": 21.415456171885214,
+    "depth_of_discharge": 0.7778248224595563,
+    "fast_charge_ratio": 0.30963433618901226,
+    "soh": 85.56924749729116
+  },
+  {
+    "cycles": 793,
+    "temperature_c": 43.299965776272835,
+    "depth_of_discharge": 0.5785067627140692,
+    "fast_charge_ratio": 0.755850542829528,
+    "soh": 90.14815618755672
+  },
+  {
+    "cycles": 1311,
+    "temperature_c": 29.106212799703002,
+    "depth_of_discharge": 0.4424739396356051,
+    "fast_charge_ratio": 0.7812940329635013,
+    "soh": 90.36091265796587
+  },
+  {
+    "cycles": 550,
+    "temperature_c": 29.952901369942715,
+    "depth_of_discharge": 0.6788973558891729,
+    "fast_charge_ratio": 0.8657666002442959,
+    "soh": 90.05507376028312
+  },
+  {
+    "cycles": 729,
+    "temperature_c": 30.87558946359042,
+    "depth_of_discharge": 0.8497736691376873,
+    "fast_charge_ratio": 0.8532700270568208,
+    "soh": 79.50143754267037
+  },
+  {
+    "cycles": 996,
+    "temperature_c": 43.80763080193891,
+    "depth_of_discharge": 0.5488166444320888,
+    "fast_charge_ratio": 0.6053654369049835,
+    "soh": 89.7619821010773
+  },
+  {
+    "cycles": 1383,
+    "temperature_c": 47.41330293342973,
+    "depth_of_discharge": 0.6816327702188856,
+    "fast_charge_ratio": 0.029846724870582743,
+    "soh": 85.43377773043815
+  },
+  {
+    "cycles": 554,
+    "temperature_c": 31.763881607976213,
+    "depth_of_discharge": 0.2882195951850337,
+    "fast_charge_ratio": 0.6716365797106475,
+    "soh": 98.3510503092134
+  },
+  {
+    "cycles": 146,
+    "temperature_c": 34.03323678435057,
+    "depth_of_discharge": 0.34369114994010286,
+    "fast_charge_ratio": 0.8378725716851241,
+    "soh": 99.30733814203874
+  },
+  {
+    "cycles": 149,
+    "temperature_c": 20.33169513669269,
+    "depth_of_discharge": 0.7743343190249737,
+    "fast_charge_ratio": 0.7163406654628517,
+    "soh": 96.75282338681913
+  },
+  {
+    "cycles": 523,
+    "temperature_c": 23.533973449796598,
+    "depth_of_discharge": 0.6442968873503272,
+    "fast_charge_ratio": 0.04279348086703107,
+    "soh": 95.02285006224763
+  },
+  {
+    "cycles": 932,
+    "temperature_c": 48.46780007028156,
+    "depth_of_discharge": 0.771186798034678,
+    "fast_charge_ratio": 0.7630051952517694,
+    "soh": 79.37947010387983
+  },
+  {
+    "cycles": 133,
+    "temperature_c": 42.22452976509061,
+    "depth_of_discharge": 0.7374790445676165,
+    "fast_charge_ratio": 0.8151727739844228,
+    "soh": 97.20171477383732
+  },
+  {
+    "cycles": 518,
+    "temperature_c": 32.78761126690864,
+    "depth_of_discharge": 0.9208344123106362,
+    "fast_charge_ratio": 0.3974338089505463,
+    "soh": 86.85488523252405
+  },
+  {
+    "cycles": 306,
+    "temperature_c": 48.16711647764477,
+    "depth_of_discharge": 0.2640910232911394,
+    "fast_charge_ratio": 0.11053020265601825,
+    "soh": 99.43218181181314
+  },
+  {
+    "cycles": 875,
+    "temperature_c": 38.53647717622097,
+    "depth_of_discharge": 0.7882199380381211,
+    "fast_charge_ratio": 0.5002982858457086,
+    "soh": 82.62170982365758
+  },
+  {
+    "cycles": 523,
+    "temperature_c": 18.821517462989036,
+    "depth_of_discharge": 0.8365428776256366,
+    "fast_charge_ratio": 0.06596520484504273,
+    "soh": 91.45642929148184
+  },
+  {
+    "cycles": 222,
+    "temperature_c": 24.822730478098936,
+    "depth_of_discharge": 0.5611159622861762,
+    "fast_charge_ratio": 0.5810395019579726,
+    "soh": 97.64027637566997
+  },
+  {
+    "cycles": 239,
+    "temperature_c": 35.291665121730816,
+    "depth_of_discharge": 0.6507701617537227,
+    "fast_charge_ratio": 0.4911193148869827,
+    "soh": 96.76024094877326
+  },
+  {
+    "cycles": 1221,
+    "temperature_c": 46.60987898455612,
+    "depth_of_discharge": 0.628659489325289,
+    "fast_charge_ratio": 0.04884418365936116,
+    "soh": 88.86904006315035
+  },
+  {
+    "cycles": 294,
+    "temperature_c": 42.19069306569568,
+    "depth_of_discharge": 0.5734166149518563,
+    "fast_charge_ratio": 0.8208546458382805,
+    "soh": 96.26280143156417
+  },
+  {
+    "cycles": 183,
+    "temperature_c": 31.709111317184707,
+    "depth_of_discharge": 0.3741587813014278,
+    "fast_charge_ratio": 0.1342642532174477,
+    "soh": 99.34385619674984
+  },
+  {
+    "cycles": 317,
+    "temperature_c": 29.728689261150226,
+    "depth_of_discharge": 0.7850762183365084,
+    "fast_charge_ratio": 0.7547939945521646,
+    "soh": 92.75933858390584
+  },
+  {
+    "cycles": 772,
+    "temperature_c": 39.03196481696974,
+    "depth_of_discharge": 0.4189802809737415,
+    "fast_charge_ratio": 0.22624855101482896,
+    "soh": 96.37739708545331
+  },
+  {
+    "cycles": 893,
+    "temperature_c": 43.05904383158791,
+    "depth_of_discharge": 0.590163520797216,
+    "fast_charge_ratio": 0.08266461689571529,
+    "soh": 92.60745756820805
+  },
+  {
+    "cycles": 459,
+    "temperature_c": 36.991162497002456,
+    "depth_of_discharge": 0.7741194063316569,
+    "fast_charge_ratio": 0.7104714926864504,
+    "soh": 90.04824766929744
+  },
+  {
+    "cycles": 621,
+    "temperature_c": 46.98950489924131,
+    "depth_of_discharge": 0.7219484639855298,
+    "fast_charge_ratio": 0.6012428014370684,
+    "soh": 88.9771509033986
+  },
+  {
+    "cycles": 586,
+    "temperature_c": 51.348300012674905,
+    "depth_of_discharge": 0.7306699436815811,
+    "fast_charge_ratio": 0.5191106186251286,
+    "soh": 89.84199211057077
+  },
+  {
+    "cycles": 957,
+    "temperature_c": 20.49526740323961,
+    "depth_of_discharge": 0.48212292251794514,
+    "fast_charge_ratio": 0.36678247934441777,
+    "soh": 93.47600935161978
+  },
+  {
+    "cycles": 411,
+    "temperature_c": 23.347461871370413,
+    "depth_of_discharge": 0.3168572489906542,
+    "fast_charge_ratio": 0.036527048805657505,
+    "soh": 99.04565571925463
+  },
+  {
+    "cycles": 169,
+    "temperature_c": 46.33394349402188,
+    "depth_of_discharge": 0.611992979815871,
+    "fast_charge_ratio": 0.20611709830948574,
+    "soh": 98.30168697116088
+  },
+  {
+    "cycles": 140,
+    "temperature_c": 24.267650763182335,
+    "depth_of_discharge": 0.6856800970843728,
+    "fast_charge_ratio": 0.3141076845754116,
+    "soh": 98.12513624219585
+  },
+  {
+    "cycles": 236,
+    "temperature_c": 29.146756960772905,
+    "depth_of_discharge": 0.3151581830537026,
+    "fast_charge_ratio": 0.3221234479577338,
+    "soh": 99.31306729108917
+  },
+  {
+    "cycles": 1263,
+    "temperature_c": 48.812072383128466,
+    "depth_of_discharge": 0.42408718956775804,
+    "fast_charge_ratio": 0.17894572272793424,
+    "soh": 94.14473699462592
+  },
+  {
+    "cycles": 1216,
+    "temperature_c": 21.779756642818505,
+    "depth_of_discharge": 0.7022280199926625,
+    "fast_charge_ratio": 0.4136936198397521,
+    "soh": 81.88066925437269
+  },
+  {
+    "cycles": 172,
+    "temperature_c": 19.16219659609155,
+    "depth_of_discharge": 0.7655337871865396,
+    "fast_charge_ratio": 0.1888381918293815,
+    "soh": 97.39172443855182
+  },
+  {
+    "cycles": 1123,
+    "temperature_c": 31.360991422526922,
+    "depth_of_discharge": 0.9272819354663585,
+    "fast_charge_ratio": 0.6542227577588975,
+    "soh": 66.22428478992575
+  },
+  {
+    "cycles": 673,
+    "temperature_c": 20.986895970776445,
+    "depth_of_discharge": 0.7250032782910798,
+    "fast_charge_ratio": 0.7243439529620418,
+    "soh": 87.12905798490998
+  },
+  {
+    "cycles": 187,
+    "temperature_c": 23.201450995111752,
+    "depth_of_discharge": 0.41498889604864997,
+    "fast_charge_ratio": 0.009042436302050072,
+    "soh": 99.26915138591957
+  },
+  {
+    "cycles": 1231,
+    "temperature_c": 50.860049478639006,
+    "depth_of_discharge": 0.6330071322117687,
+    "fast_charge_ratio": 0.8436090355143009,
+    "soh": 80.85084674718769
+  },
+  {
+    "cycles": 388,
+    "temperature_c": 22.563068889800547,
+    "depth_of_discharge": 0.3815203675730423,
+    "fast_charge_ratio": 0.6189831536070082,
+    "soh": 98.04923859199747
+  },
+  {
+    "cycles": 1147,
+    "temperature_c": 45.463069852897476,
+    "depth_of_discharge": 0.6099750306391509,
+    "fast_charge_ratio": 0.5874728683635166,
+    "soh": 85.60146956744462
+  },
+  {
+    "cycles": 1310,
+    "temperature_c": 33.56325075620694,
+    "depth_of_discharge": 0.5371142015067768,
+    "fast_charge_ratio": 0.06355550376877869,
+    "soh": 91.18352550291628
+  },
+  {
+    "cycles": 1150,
+    "temperature_c": 51.0120231847595,
+    "depth_of_discharge": 0.7151866686034805,
+    "fast_charge_ratio": 0.17421248377630924,
+    "soh": 84.97154002694552
+  },
+  {
+    "cycles": 667,
+    "temperature_c": 36.709817202556906,
+    "depth_of_discharge": 0.6427867007096646,
+    "fast_charge_ratio": 0.24984745882530196,
+    "soh": 92.54309769161061
+  },
+  {
+    "cycles": 468,
+    "temperature_c": 21.88156112571715,
+    "depth_of_discharge": 0.421120441588402,
+    "fast_charge_ratio": 0.6318244330487048,
+    "soh": 97.1201678184122
+  },
+  {
+    "cycles": 51,
+    "temperature_c": 29.331275351889364,
+    "depth_of_discharge": 0.7305451481218149,
+    "fast_charge_ratio": 0.33808036630394367,
+    "soh": 99.19707572327238
+  },
+  {
+    "cycles": 514,
+    "temperature_c": 42.898120985414934,
+    "depth_of_discharge": 0.7262802506437893,
+    "fast_charge_ratio": 0.6334110341518265,
+    "soh": 90.59427546619193
+  },
+  {
+    "cycles": 375,
+    "temperature_c": 48.06127403060708,
+    "depth_of_discharge": 0.7327097541777506,
+    "fast_charge_ratio": 0.7107194552441041,
+    "soh": 92.68644967821123
+  },
+  {
+    "cycles": 447,
+    "temperature_c": 46.47630685906027,
+    "depth_of_discharge": 0.6938222861912696,
+    "fast_charge_ratio": 0.7915976538418094,
+    "soh": 91.84557001709628
+  },
+  {
+    "cycles": 822,
+    "temperature_c": 25.92452907785576,
+    "depth_of_discharge": 0.46155136347562964,
+    "fast_charge_ratio": 0.7476132320727745,
+    "soh": 93.5366852589259
+  },
+  {
+    "cycles": 1194,
+    "temperature_c": 42.029971064569445,
+    "depth_of_discharge": 0.8691201547664842,
+    "fast_charge_ratio": 0.2782042599387611,
+    "soh": 75.15078003268951
+  },
+  {
+    "cycles": 1124,
+    "temperature_c": 19.602367372178207,
+    "depth_of_discharge": 0.32464103725345445,
+    "fast_charge_ratio": 0.1718119422123716,
+    "soh": 96.97680009877878
+  },
+  {
+    "cycles": 1051,
+    "temperature_c": 39.42722416221568,
+    "depth_of_discharge": 0.9322788006131569,
+    "fast_charge_ratio": 0.7471435894569349,
+    "soh": 66.35561039539027
+  },
+  {
+    "cycles": 602,
+    "temperature_c": 50.26670097385855,
+    "depth_of_discharge": 0.2842905395940121,
+    "fast_charge_ratio": 0.5847995571092658,
+    "soh": 98.30947395294834
+  },
+  {
+    "cycles": 608,
+    "temperature_c": 25.69331056140296,
+    "depth_of_discharge": 0.3882403138793883,
+    "fast_charge_ratio": 0.5926499756545442,
+    "soh": 96.88985628322264
+  },
+  {
+    "cycles": 209,
+    "temperature_c": 51.16113333667462,
+    "depth_of_discharge": 0.5365649413586823,
+    "fast_charge_ratio": 0.1357098061989029,
+    "soh": 98.45542606185872
+  },
+  {
+    "cycles": 1094,
+    "temperature_c": 23.468148106348465,
+    "depth_of_discharge": 0.6542177683900656,
+    "fast_charge_ratio": 0.656073343723286,
+    "soh": 83.5996209130542
+  },
+  {
+    "cycles": 529,
+    "temperature_c": 38.58836162283773,
+    "depth_of_discharge": 0.2813530676568469,
+    "fast_charge_ratio": 0.7255989378193299,
+    "soh": 98.44374093049446
+  },
+  {
+    "cycles": 1365,
+    "temperature_c": 40.234868009462886,
+    "depth_of_discharge": 0.47689217489679736,
+    "fast_charge_ratio": 0.19232878097702644,
+    "soh": 91.9522393071654
+  },
+  {
+    "cycles": 41,
+    "temperature_c": 20.24741213966971,
+    "depth_of_discharge": 0.848653975306155,
+    "fast_charge_ratio": 0.5367858411712204,
+    "soh": 99.02202226935373
+  },
+  {
+    "cycles": 1258,
+    "temperature_c": 18.712644568390264,
+    "depth_of_discharge": 0.45721966693038607,
+    "fast_charge_ratio": 0.09203159584685715,
+    "soh": 93.72159408071894
+  },
+  {
+    "cycles": 977,
+    "temperature_c": 20.361671471528933,
+    "depth_of_discharge": 0.5474579501775041,
+    "fast_charge_ratio": 0.871148933522471,
+    "soh": 88.49272573850477
+  },
+  {
+    "cycles": 1080,
+    "temperature_c": 51.161990180047304,
+    "depth_of_discharge": 0.4901903737314201,
+    "fast_charge_ratio": 0.07143641377350422,
+    "soh": 93.86461036100256
+  },
+  {
+    "cycles": 866,
+    "temperature_c": 38.995930206160786,
+    "depth_of_discharge": 0.8692760329909638,
+    "fast_charge_ratio": 0.3773633998210779,
+    "soh": 80.68009419628024
+  },
+  {
+    "cycles": 1329,
+    "temperature_c": 44.0565282129042,
+    "depth_of_discharge": 0.3691672694644479,
+    "fast_charge_ratio": 0.5301284734544183,
+    "soh": 94.07135721549585
+  },
+  {
+    "cycles": 1337,
+    "temperature_c": 27.618336094487073,
+    "depth_of_discharge": 0.5408791243783782,
+    "fast_charge_ratio": 0.28144209353898664,
+    "soh": 89.1950060214636
+  },
+  {
+    "cycles": 322,
+    "temperature_c": 30.15471724849065,
+    "depth_of_discharge": 0.5079300828764524,
+    "fast_charge_ratio": 0.054644020023706864,
+    "soh": 98.05974349879669
+  },
+  {
+    "cycles": 1299,
+    "temperature_c": 26.3114673488863,
+    "depth_of_discharge": 0.607540363763489,
+    "fast_charge_ratio": 0.12534922353593242,
+    "soh": 88.24260518620689
+  },
+  {
+    "cycles": 1391,
+    "temperature_c": 40.73855944385281,
+    "depth_of_discharge": 0.8365385346485111,
+    "fast_charge_ratio": 0.10818532959317506,
+    "soh": 76.46288369677904
+  },
+  {
+    "cycles": 1341,
+    "temperature_c": 38.116129974904084,
+    "depth_of_discharge": 0.5658336830682065,
+    "fast_charge_ratio": 0.22244483777067497,
+    "soh": 88.63072720085283
+  },
+  {
+    "cycles": 336,
+    "temperature_c": 23.855398458705757,
+    "depth_of_discharge": 0.461847543005923,
+    "fast_charge_ratio": 0.4463830257624089,
+    "soh": 97.77272990861621
+  },
+  {
+    "cycles": 1029,
+    "temperature_c": 51.89107697042296,
+    "depth_of_discharge": 0.8721861374993665,
+    "fast_charge_ratio": 0.8174026109906853,
+    "soh": 70.04918190052763
+  },
+  {
+    "cycles": 1353,
+    "temperature_c": 48.4971165311631,
+    "depth_of_discharge": 0.3005393357222301,
+    "fast_charge_ratio": 0.448446953353721,
+    "soh": 96.17392702720623
+  },
+  {
+    "cycles": 1054,
+    "temperature_c": 45.939525804966486,
+    "depth_of_discharge": 0.35208769543974533,
+    "fast_charge_ratio": 0.07536285655639433,
+    "soh": 96.88388715069867
+  },
+  {
+    "cycles": 788,
+    "temperature_c": 22.001677378218112,
+    "depth_of_discharge": 0.663304120874883,
+    "fast_charge_ratio": 0.8985020431532538,
+    "soh": 86.18905325250364
+  },
+  {
+    "cycles": 1327,
+    "temperature_c": 46.215524111662035,
+    "depth_of_discharge": 0.2693327464372823,
+    "fast_charge_ratio": 0.554172302462863,
+    "soh": 96.77881657018067
+  },
+  {
+    "cycles": 371,
+    "temperature_c": 34.598446066735555,
+    "depth_of_discharge": 0.9594510066279828,
+    "fast_charge_ratio": 0.2097644989912685,
+    "soh": 91.04019762345902
+  },
+  {
+    "cycles": 256,
+    "temperature_c": 45.704891214866294,
+    "depth_of_discharge": 0.6374542054102759,
+    "fast_charge_ratio": 0.1288453248720866,
+    "soh": 97.3999347924527
+  },
+  {
+    "cycles": 1364,
+    "temperature_c": 23.72646871040272,
+    "depth_of_discharge": 0.4048126226443386,
+    "fast_charge_ratio": 0.8193655775981675,
+    "soh": 91.43918995311982
+  },
+  {
+    "cycles": 805,
+    "temperature_c": 45.93343490857276,
+    "depth_of_discharge": 0.2527469788446916,
+    "fast_charge_ratio": 0.3863115341623576,
+    "soh": 98.42871096740225
+  },
+  {
+    "cycles": 1009,
+    "temperature_c": 20.894836471326855,
+    "depth_of_discharge": 0.7341178401698587,
+    "fast_charge_ratio": 0.47642889209848766,
+    "soh": 82.89228843909423
+  },
+  {
+    "cycles": 1220,
+    "temperature_c": 51.99364154628417,
+    "depth_of_discharge": 0.757194740295944,
+    "fast_charge_ratio": 0.8450722133651475,
+    "soh": 72.84606163827692
+  },
+  {
+    "cycles": 541,
+    "temperature_c": 31.627385534073042,
+    "depth_of_discharge": 0.5644973564362741,
+    "fast_charge_ratio": 0.6046077918128706,
+    "soh": 94.11924956285901
+  },
+  {
+    "cycles": 1113,
+    "temperature_c": 22.824254353593346,
+    "depth_of_discharge": 0.5919358526677767,
+    "fast_charge_ratio": 0.6359916251220638,
+    "soh": 86.49319362871046
+  },
+  {
+    "cycles": 1205,
+    "temperature_c": 18.14653166473811,
+    "depth_of_discharge": 0.8917822454870548,
+    "fast_charge_ratio": 0.13199212325508833,
+    "soh": 76.39958068338672
+  },
+  {
+    "cycles": 1352,
+    "temperature_c": 24.72034794782787,
+    "depth_of_discharge": 0.44721565392505946,
+    "fast_charge_ratio": 0.6850814402618604,
+    "soh": 90.36546760647181
+  },
+  {
+    "cycles": 55,
+    "temperature_c": 42.35055200581079,
+    "depth_of_discharge": 0.9204754305465908,
+    "fast_charge_ratio": 0.6841010671125064,
+    "soh": 98.30398106562284
+  },
+  {
+    "cycles": 223,
+    "temperature_c": 34.25269920729477,
+    "depth_of_discharge": 0.7789394387799541,
+    "fast_charge_ratio": 0.2728120180589763,
+    "soh": 96.26501846217005
+  },
+  {
+    "cycles": 513,
+    "temperature_c": 33.9141856235248,
+    "depth_of_discharge": 0.34217760365314703,
+    "fast_charge_ratio": 0.7713727972880182,
+    "soh": 97.7341987044633
+  },
+  {
+    "cycles": 1246,
+    "temperature_c": 39.87007027084432,
+    "depth_of_discharge": 0.6327140590943449,
+    "fast_charge_ratio": 0.6780721826563301,
+    "soh": 82.29394433115992
+  },
+  {
+    "cycles": 524,
+    "temperature_c": 45.56218716341286,
+    "depth_of_discharge": 0.5314817289030812,
+    "fast_charge_ratio": 0.2967604122341576,
+    "soh": 95.82810034748272
+  },
+  {
+    "cycles": 241,
+    "temperature_c": 38.746780857923326,
+    "depth_of_discharge": 0.8355314222239976,
+    "fast_charge_ratio": 0.4993065001289738,
+    "soh": 94.60166564904345
+  },
+  {
+    "cycles": 1160,
+    "temperature_c": 19.569817843372014,
+    "depth_of_discharge": 0.6100314908101588,
+    "fast_charge_ratio": 0.5040330897928734,
+    "soh": 86.18085501325291
+  },
+  {
+    "cycles": 889,
+    "temperature_c": 44.33112234064263,
+    "depth_of_discharge": 0.3470252779951922,
+    "fast_charge_ratio": 0.3900312960170119,
+    "soh": 96.77458093012444
+  },
+  {
+    "cycles": 589,
+    "temperature_c": 19.019580458557392,
+    "depth_of_discharge": 0.4326516459314089,
+    "fast_charge_ratio": 0.49725093365276163,
+    "soh": 96.4752019957744
+  },
+  {
+    "cycles": 1309,
+    "temperature_c": 18.27341859228592,
+    "depth_of_discharge": 0.27587015669592757,
+    "fast_charge_ratio": 0.81034201769905,
+    "soh": 96.19669932065504
+  },
+  {
+    "cycles": 772,
+    "temperature_c": 42.56789998293458,
+    "depth_of_discharge": 0.7265096143487577,
+    "fast_charge_ratio": 0.857009075972993,
+    "soh": 84.08122939010843
+  },
+  {
+    "cycles": 1118,
+    "temperature_c": 42.13580397468657,
+    "depth_of_discharge": 0.5898355032760827,
+    "fast_charge_ratio": 0.13940405334107986,
+    "soh": 90.33007839699118
+  },
+  {
+    "cycles": 398,
+    "temperature_c": 23.74872725531379,
+    "depth_of_discharge": 0.9462243875378609,
+    "fast_charge_ratio": 0.7476078773420993,
+    "soh": 86.86853944178772
+  },
+  {
+    "cycles": 267,
+    "temperature_c": 49.49837946579132,
+    "depth_of_discharge": 0.6802764836842015,
+    "fast_charge_ratio": 0.34933545302024493,
+    "soh": 96.37218642215889
+  },
+  {
+    "cycles": 680,
+    "temperature_c": 20.562793255628762,
+    "depth_of_discharge": 0.384151113019724,
+    "fast_charge_ratio": 0.08360998178652505,
+    "soh": 97.61148392086734
+  },
+  {
+    "cycles": 1032,
+    "temperature_c": 18.868378172734083,
+    "depth_of_discharge": 0.5667307473805179,
+    "fast_charge_ratio": 0.558619464320337,
+    "soh": 89.02803663321689
+  },
+  {
+    "cycles": 455,
+    "temperature_c": 49.234370159537605,
+    "depth_of_discharge": 0.36738274304770796,
+    "fast_charge_ratio": 0.5816241480075508,
+    "soh": 97.88756672936199
+  },
+  {
+    "cycles": 936,
+    "temperature_c": 36.19181574225695,
+    "depth_of_discharge": 0.42710724858803245,
+    "fast_charge_ratio": 0.17416817669025236,
+    "soh": 95.6248365092414
+  },
+  {
+    "cycles": 944,
+    "temperature_c": 23.825031245426153,
+    "depth_of_discharge": 0.634938026557816,
+    "fast_charge_ratio": 0.7549684463425222,
+    "soh": 85.92148907739215
+  },
+  {
+    "cycles": 660,
+    "temperature_c": 32.7632372126322,
+    "depth_of_discharge": 0.5344027596577163,
+    "fast_charge_ratio": 0.3890493582175716,
+    "soh": 94.37572153894273
+  },
+  {
+    "cycles": 617,
+    "temperature_c": 36.064793792654775,
+    "depth_of_discharge": 0.3099483582776668,
+    "fast_charge_ratio": 0.5603599726458477,
+    "soh": 98.00855666607707
+  },
+  {
+    "cycles": 1247,
+    "temperature_c": 49.324471605370874,
+    "depth_of_discharge": 0.5349661382770574,
+    "fast_charge_ratio": 0.11042891176460533,
+    "soh": 91.3140057764404
+  },
+  {
+    "cycles": 1146,
+    "temperature_c": 27.204352141258724,
+    "depth_of_discharge": 0.7113079093243804,
+    "fast_charge_ratio": 0.7118086765387015,
+    "soh": 79.05186608744603
+  },
+  {
+    "cycles": 714,
+    "temperature_c": 37.806532254404004,
+    "depth_of_discharge": 0.3481715139744472,
+    "fast_charge_ratio": 0.3037714296547758,
+    "soh": 97.54301485007755
+  },
+  {
+    "cycles": 1276,
+    "temperature_c": 37.25181293249623,
+    "depth_of_discharge": 0.5916402427888513,
+    "fast_charge_ratio": 0.5796526872495538,
+    "soh": 85.01607139349717
+  },
+  {
+    "cycles": 56,
+    "temperature_c": 43.16976325806441,
+    "depth_of_discharge": 0.8486617021132701,
+    "fast_charge_ratio": 0.15864756839776353,
+    "soh": 98.94487601540456
+  },
+  {
+    "cycles": 154,
+    "temperature_c": 28.33581568049192,
+    "depth_of_discharge": 0.41635361710309216,
+    "fast_charge_ratio": 0.7195709787192104,
+    "soh": 99.01139126390078
+  },
+  {
+    "cycles": 329,
+    "temperature_c": 18.644462137150896,
+    "depth_of_discharge": 0.5965223417747116,
+    "fast_charge_ratio": 0.6693067361550216,
+    "soh": 95.85949739281062
+  },
+  {
+    "cycles": 559,
+    "temperature_c": 32.64065680816451,
+    "depth_of_discharge": 0.4162667484226034,
+    "fast_charge_ratio": 0.09250610126522572,
+    "soh": 97.66613747944602
+  },
+  {
+    "cycles": 1002,
+    "temperature_c": 32.45311134999975,
+    "depth_of_discharge": 0.7189060999059634,
+    "fast_charge_ratio": 0.5693951218945311,
+    "soh": 82.74346829824168
+  },
+  {
+    "cycles": 396,
+    "temperature_c": 50.49888416548295,
+    "depth_of_discharge": 0.7949676716039665,
+    "fast_charge_ratio": 0.2811786909047331,
+    "soh": 93.0435916618668
+  },
+  {
+    "cycles": 1227,
+    "temperature_c": 41.00507824250249,
+    "depth_of_discharge": 0.361464150329602,
+    "fast_charge_ratio": 0.16375701556149805,
+    "soh": 95.91600004006055
+  },
+  {
+    "cycles": 569,
+    "temperature_c": 27.511884028440775,
+    "depth_of_discharge": 0.7169079180444385,
+    "fast_charge_ratio": 0.20074827561520436,
+    "soh": 92.38370847871406
+  },
+  {
+    "cycles": 59,
+    "temperature_c": 20.759433438343454,
+    "depth_of_discharge": 0.8284214820438084,
+    "fast_charge_ratio": 0.5665859269046546,
+    "soh": 98.640121096904
+  },
+  {
+    "cycles": 72,
+    "temperature_c": 24.12141148220119,
+    "depth_of_discharge": 0.6901155694746152,
+    "fast_charge_ratio": 0.7846541581610483,
+    "soh": 98.69556434439207
+  },
+  {
+    "cycles": 495,
+    "temperature_c": 38.130275050807555,
+    "depth_of_discharge": 0.9001809266779058,
+    "fast_charge_ratio": 0.23390337245012782,
+    "soh": 89.28519766651576
+  },
+  {
+    "cycles": 602,
+    "temperature_c": 51.16194160708168,
+    "depth_of_discharge": 0.7102000302865017,
+    "fast_charge_ratio": 0.061871609590571974,
+    "soh": 92.88884267603054
+  },
+  {
+    "cycles": 527,
+    "temperature_c": 49.7382260354773,
+    "depth_of_discharge": 0.9577075750198148,
+    "fast_charge_ratio": 0.31984960359951115,
+    "soh": 86.24935478040837
+  },
+  {
+    "cycles": 310,
+    "temperature_c": 49.32399215082282,
+    "depth_of_discharge": 0.8419323968483773,
+    "fast_charge_ratio": 0.4285968575202497,
+    "soh": 93.24646966734433
+  },
+  {
+    "cycles": 1249,
+    "temperature_c": 28.20909821558665,
+    "depth_of_discharge": 0.5737263140454307,
+    "fast_charge_ratio": 0.7483442495438734,
+    "soh": 84.84276178061342
+  },
+  {
+    "cycles": 1389,
+    "temperature_c": 34.33786362278351,
+    "depth_of_discharge": 0.3360079115792336,
+    "fast_charge_ratio": 0.47511347553171096,
+    "soh": 95.04720034673849
+  },
+  {
+    "cycles": 316,
+    "temperature_c": 22.765104870610845,
+    "depth_of_discharge": 0.9572854915047857,
+    "fast_charge_ratio": 0.31668331723920023,
+    "soh": 91.79718891271511
+  },
+  {
+    "cycles": 162,
+    "temperature_c": 32.59125958502813,
+    "depth_of_discharge": 0.890787374601985,
+    "fast_charge_ratio": 0.4056660900107333,
+    "soh": 96.11402453617202
+  },
+  {
+    "cycles": 965,
+    "temperature_c": 33.22091645103702,
+    "depth_of_discharge": 0.4273238925417282,
+    "fast_charge_ratio": 0.3735234167792452,
+    "soh": 94.79388468611816
+  },
+  {
+    "cycles": 943,
+    "temperature_c": 36.07086301382971,
+    "depth_of_discharge": 0.33194188755519655,
+    "fast_charge_ratio": 0.22839680109234703,
+    "soh": 97.21443622607133
+  },
+  {
+    "cycles": 1369,
+    "temperature_c": 24.285110924210066,
+    "depth_of_discharge": 0.37108289243012854,
+    "fast_charge_ratio": 0.25694439441941197,
+    "soh": 94.87618266496287
+  },
+  {
+    "cycles": 553,
+    "temperature_c": 42.728750771952924,
+    "depth_of_discharge": 0.2749439025469002,
+    "fast_charge_ratio": 0.7690554597011621,
+    "soh": 98.40347136921106
+  },
+  {
+    "cycles": 678,
+    "temperature_c": 51.32435763482965,
+    "depth_of_discharge": 0.7426078940584224,
+    "fast_charge_ratio": 0.8410686774032088,
+    "soh": 85.48824780450853
+  },
+  {
+    "cycles": 743,
+    "temperature_c": 48.313998707638866,
+    "depth_of_discharge": 0.7855548413376177,
+    "fast_charge_ratio": 0.6568568118810295,
+    "soh": 83.89782417278198
+  },
+  {
+    "cycles": 972,
+    "temperature_c": 48.43680064366893,
+    "depth_of_discharge": 0.7757160691257967,
+    "fast_charge_ratio": 0.8278425192309448,
+    "soh": 77.49321366747054
+  },
+  {
+    "cycles": 975,
+    "temperature_c": 37.885630275183,
+    "depth_of_discharge": 0.884953576854598,
+    "fast_charge_ratio": 0.5285010535840875,
+    "soh": 75.17907198786907
+  },
+  {
+    "cycles": 526,
+    "temperature_c": 20.693759978506407,
+    "depth_of_discharge": 0.6824775924295523,
+    "fast_charge_ratio": 0.6465047504618854,
+    "soh": 91.4590749849912
+  },
+  {
+    "cycles": 913,
+    "temperature_c": 44.62458467354537,
+    "depth_of_discharge": 0.37918202258461453,
+    "fast_charge_ratio": 0.026687398220477065,
+    "soh": 96.99876905978236
+  },
+  {
+    "cycles": 1158,
+    "temperature_c": 38.67867832023053,
+    "depth_of_discharge": 0.6945075675364771,
+    "fast_charge_ratio": 0.8157106391201959,
+    "soh": 78.65717694792261
+  },
+  {
+    "cycles": 396,
+    "temperature_c": 51.12207843001209,
+    "depth_of_discharge": 0.4810257428399532,
+    "fast_charge_ratio": 0.2478902101698494,
+    "soh": 97.47542063039319
+  },
+  {
+    "cycles": 1233,
+    "temperature_c": 42.473886889731276,
+    "depth_of_discharge": 0.551022458955886,
+    "fast_charge_ratio": 0.030634768996687878,
+    "soh": 91.49693578806523
+  },
+  {
+    "cycles": 550,
+    "temperature_c": 34.31917727949575,
+    "depth_of_discharge": 0.5519061594070029,
+    "fast_charge_ratio": 0.8368006488135196,
+    "soh": 93.51109083658112
+  },
+  {
+    "cycles": 537,
+    "temperature_c": 24.310488596360774,
+    "depth_of_discharge": 0.7095654779824239,
+    "fast_charge_ratio": 0.35744962933412794,
+    "soh": 92.12085759846713
+  },
+  {
+    "cycles": 1324,
+    "temperature_c": 22.10303563423366,
+    "depth_of_discharge": 0.6634249239416311,
+    "fast_charge_ratio": 0.2976148742803653,
+    "soh": 83.73010807819
+  },
+  {
+    "cycles": 1343,
+    "temperature_c": 43.33456785074418,
+    "depth_of_discharge": 0.919880276872137,
+    "fast_charge_ratio": 0.28731636369879676,
+    "soh": 68.49241875221333
+  },
+  {
+    "cycles": 1016,
+    "temperature_c": 49.747597244018465,
+    "depth_of_discharge": 0.897952300821544,
+    "fast_charge_ratio": 0.6430802023406682,
+    "soh": 71.49062358782237
+  },
+  {
+    "cycles": 913,
+    "temperature_c": 23.68271428264554,
+    "depth_of_discharge": 0.2984223888471129,
+    "fast_charge_ratio": 0.32719524394874144,
+    "soh": 97.66751742562307
+  },
+  {
+    "cycles": 750,
+    "temperature_c": 46.79447403701167,
+    "depth_of_discharge": 0.7063144496418127,
+    "fast_charge_ratio": 0.32092320323932627,
+    "soh": 89.34248654474575
+  },
+  {
+    "cycles": 1290,
+    "temperature_c": 24.58981986672633,
+    "depth_of_discharge": 0.7257836336394802,
+    "fast_charge_ratio": 0.5332007832252791,
+    "soh": 77.85885258643604
+  },
+  {
+    "cycles": 165,
+    "temperature_c": 19.331332921223623,
+    "depth_of_discharge": 0.39493817966182954,
+    "fast_charge_ratio": 0.07420119410953595,
+    "soh": 99.38208415885487
+  },
+  {
+    "cycles": 1312,
+    "temperature_c": 44.99701821842712,
+    "depth_of_discharge": 0.6493380750047039,
+    "fast_charge_ratio": 0.04634959930172653,
+    "soh": 87.27743764670504
+  },
+  {
+    "cycles": 880,
+    "temperature_c": 41.17210209164213,
+    "depth_of_discharge": 0.37447456987207905,
+    "fast_charge_ratio": 0.4920761693497553,
+    "soh": 96.04524838964527
+  },
+  {
+    "cycles": 1231,
+    "temperature_c": 38.63469255074602,
+    "depth_of_discharge": 0.8477349374156725,
+    "fast_charge_ratio": 0.7654342101102986,
+    "soh": 67.09633841736226
+  },
+  {
+    "cycles": 113,
+    "temperature_c": 39.025797543848014,
+    "depth_of_discharge": 0.4013817445002519,
+    "fast_charge_ratio": 0.08546676019324372,
+    "soh": 99.53462710979709
+  },
+  {
+    "cycles": 530,
+    "temperature_c": 28.430870411085344,
+    "depth_of_discharge": 0.42968816591221726,
+    "fast_charge_ratio": 0.16188525318199276,
+    "soh": 97.51249691376489
+  },
+  {
+    "cycles": 758,
+    "temperature_c": 44.219724946797385,
+    "depth_of_discharge": 0.9493726482306284,
+    "fast_charge_ratio": 0.6181292908363293,
+    "soh": 76.56510340976114
+  },
+  {
+    "cycles": 1228,
+    "temperature_c": 44.430934590821394,
+    "depth_of_discharge": 0.5236498955186284,
+    "fast_charge_ratio": 0.8960723016408493,
+    "soh": 86.57410519337874
+  },
+  {
+    "cycles": 816,
+    "temperature_c": 18.04279811031972,
+    "depth_of_discharge": 0.5888139383643995,
+    "fast_charge_ratio": 0.07379206794311255,
+    "soh": 93.34953525379757
+  },
+  {
+    "cycles": 377,
+    "temperature_c": 51.07178440854774,
+    "depth_of_discharge": 0.3736623388035746,
+    "fast_charge_ratio": 0.6448427042935136,
+    "soh": 98.1110082645142
+  },
+  {
+    "cycles": 348,
+    "temperature_c": 33.61011790921299,
+    "depth_of_discharge": 0.7062329919438104,
+    "fast_charge_ratio": 0.6780651927495391,
+    "soh": 93.82453249678657
+  },
+  {
+    "cycles": 944,
+    "temperature_c": 43.077455819792604,
+    "depth_of_discharge": 0.7068502221980522,
+    "fast_charge_ratio": 0.33815511738596443,
+    "soh": 86.42462562244992
+  },
+  {
+    "cycles": 273,
+    "temperature_c": 34.336559931841094,
+    "depth_of_discharge": 0.7155294341427743,
+    "fast_charge_ratio": 0.43794299189790564,
+    "soh": 95.6855241896483
+  },
+  {
+    "cycles": 832,
+    "temperature_c": 41.281930181156255,
+    "depth_of_discharge": 0.427579702297751,
+    "fast_charge_ratio": 0.1599739029220286,
+    "soh": 96.13404642778266
+  },
+  {
+    "cycles": 843,
+    "temperature_c": 51.05597859065811,
+    "depth_of_discharge": 0.2580958134207451,
+    "fast_charge_ratio": 0.42148521064095734,
+    "soh": 98.23711463682791
+  },
+  {
+    "cycles": 423,
+    "temperature_c": 23.314652036128773,
+    "depth_of_discharge": 0.4419162198238462,
+    "fast_charge_ratio": 0.8584248307572679,
+    "soh": 96.76189258087263
+  },
+  {
+    "cycles": 813,
+    "temperature_c": 27.534712734192937,
+    "depth_of_discharge": 0.6737358454442718,
+    "fast_charge_ratio": 0.0649387466268714,
+    "soh": 91.38648603853994
+  },
+  {
+    "cycles": 615,
+    "temperature_c": 34.97048386546176,
+    "depth_of_discharge": 0.37975462924560827,
+    "fast_charge_ratio": 0.6701970508878126,
+    "soh": 96.84354457930849
+  },
+  {
+    "cycles": 180,
+    "temperature_c": 40.88451191340597,
+    "depth_of_discharge": 0.6096701951970169,
+    "fast_charge_ratio": 0.2893811117607211,
+    "soh": 98.10767016562203
+  },
+  {
+    "cycles": 1132,
+    "temperature_c": 32.3040806857107,
+    "depth_of_discharge": 0.5786823858145105,
+    "fast_charge_ratio": 0.45147645041805123,
+    "soh": 88.24657345920068
+  },
+  {
+    "cycles": 74,
+    "temperature_c": 39.91551599977048,
+    "depth_of_discharge": 0.7570205627329377,
+    "fast_charge_ratio": 0.23087709010169194,
+    "soh": 98.83770532925107
+  },
+  {
+    "cycles": 711,
+    "temperature_c": 42.06809551059753,
+    "depth_of_discharge": 0.792344601380824,
+    "fast_charge_ratio": 0.8705548544141742,
+    "soh": 82.44657043032015
+  },
+  {
+    "cycles": 511,
+    "temperature_c": 42.90097050135265,
+    "depth_of_discharge": 0.8721763878743394,
+    "fast_charge_ratio": 0.2688957371777117,
+    "soh": 89.33812988383215
+  },
+  {
+    "cycles": 689,
+    "temperature_c": 42.153202847403385,
+    "depth_of_discharge": 0.3627297307789077,
+    "fast_charge_ratio": 0.5453073089381062,
+    "soh": 96.98756858710375
+  },
+  {
+    "cycles": 436,
+    "temperature_c": 26.137625703931437,
+    "depth_of_discharge": 0.2616113145105222,
+    "fast_charge_ratio": 0.12948755626420577,
+    "soh": 99.24805812848099
+  },
+  {
+    "cycles": 628,
+    "temperature_c": 39.299050592783686,
+    "depth_of_discharge": 0.88584914476241,
+    "fast_charge_ratio": 0.4545798230932483,
+    "soh": 84.68808792416444
+  },
+  {
+    "cycles": 216,
+    "temperature_c": 28.292645846420033,
+    "depth_of_discharge": 0.7018012094244052,
+    "fast_charge_ratio": 0.2925204256213201,
+    "soh": 97.02244147889249
+  },
+  {
+    "cycles": 906,
+    "temperature_c": 28.660066920336185,
+    "depth_of_discharge": 0.4805000370183239,
+    "fast_charge_ratio": 0.45398339516462205,
+    "soh": 93.4965660799827
+  },
+  {
+    "cycles": 1283,
+    "temperature_c": 24.49645208878893,
+    "depth_of_discharge": 0.5242984305273388,
+    "fast_charge_ratio": 0.8326073536015528,
+    "soh": 86.40920500546922
+  },
+  {
+    "cycles": 1348,
+    "temperature_c": 47.419092770201644,
+    "depth_of_discharge": 0.469449853243937,
+    "fast_charge_ratio": 0.4376879771328365,
+    "soh": 90.83991584052303
+  },
+  {
+    "cycles": 1281,
+    "temperature_c": 50.619404923317276,
+    "depth_of_discharge": 0.5811268819251239,
+    "fast_charge_ratio": 0.6805961175401889,
+    "soh": 84.59532809961857
+  },
+  {
+    "cycles": 563,
+    "temperature_c": 29.033109494272274,
+    "depth_of_discharge": 0.9449747805234959,
+    "fast_charge_ratio": 0.6159168901552401,
+    "soh": 82.78689303874859
+  },
+  {
+    "cycles": 1359,
+    "temperature_c": 42.73358469187466,
+    "depth_of_discharge": 0.7462395864285718,
+    "fast_charge_ratio": 0.04146087600412347,
+    "soh": 82.68902276140484
+  },
+  {
+    "cycles": 155,
+    "temperature_c": 43.56109625796372,
+    "depth_of_discharge": 0.926248748183561,
+    "fast_charge_ratio": 0.5276924517345802,
+    "soh": 95.64316874487538
+  },
+  {
+    "cycles": 1057,
+    "temperature_c": 48.32486304892309,
+    "depth_of_discharge": 0.3135400633337604,
+    "fast_charge_ratio": 0.7983534808062043,
+    "soh": 96.01943331013771
+  },
+  {
+    "cycles": 518,
+    "temperature_c": 43.20526806705108,
+    "depth_of_discharge": 0.4727177835912879,
+    "fast_charge_ratio": 0.7674341090520308,
+    "soh": 95.65335364625514
+  },
+  {
+    "cycles": 218,
+    "temperature_c": 49.6541350246554,
+    "depth_of_discharge": 0.31602163220987545,
+    "fast_charge_ratio": 0.5174967189302319,
+    "soh": 99.24274105363689
+  },
+  {
+    "cycles": 1067,
+    "temperature_c": 44.95764335122611,
+    "depth_of_discharge": 0.7627617505396765,
+    "fast_charge_ratio": 0.8057984916037072,
+    "soh": 76.39357669973842
+  },
+  {
+    "cycles": 400,
+    "temperature_c": 26.64086137222379,
+    "depth_of_discharge": 0.46096541430556637,
+    "fast_charge_ratio": 0.5883450356295086,
+    "soh": 97.12056798122147
+  },
+  {
+    "cycles": 1103,
+    "temperature_c": 40.49841829687088,
+    "depth_of_discharge": 0.37096633433019466,
+    "fast_charge_ratio": 0.7961244294371128,
+    "soh": 94.23148633376651
+  },
+  {
+    "cycles": 915,
+    "temperature_c": 47.2615728588834,
+    "depth_of_discharge": 0.9572411526081421,
+    "fast_charge_ratio": 0.2382171513729758,
+    "soh": 77.55055765171205
+  },
+  {
+    "cycles": 677,
+    "temperature_c": 32.567895123263305,
+    "depth_of_discharge": 0.25169619260024095,
+    "fast_charge_ratio": 0.6183421953902973,
+    "soh": 98.50596754299202
+  },
+  {
+    "cycles": 752,
+    "temperature_c": 26.715532415696927,
+    "depth_of_discharge": 0.8140216602054808,
+    "fast_charge_ratio": 0.4412777210554159,
+    "soh": 84.66418382682907
+  },
+  {
+    "cycles": 256,
+    "temperature_c": 21.96589829712247,
+    "depth_of_discharge": 0.43341273805962766,
+    "fast_charge_ratio": 0.13440356586092822,
+    "soh": 98.79839353442149
+  },
+  {
+    "cycles": 1316,
+    "temperature_c": 43.53639351318802,
+    "depth_of_discharge": 0.729858346269036,
+    "fast_charge_ratio": 0.21939133857829454,
+    "soh": 81.49045141145467
+  },
+  {
+    "cycles": 1331,
+    "temperature_c": 29.3052566968939,
+    "depth_of_discharge": 0.6483314277857792,
+    "fast_charge_ratio": 0.4486812169704369,
+    "soh": 82.6996833349854
+  },
+  {
+    "cycles": 1211,
+    "temperature_c": 32.35367444909508,
+    "depth_of_discharge": 0.7995985272210839,
+    "fast_charge_ratio": 0.8910176522359782,
+    "soh": 69.28143381816827
+  },
+  {
+    "cycles": 527,
+    "temperature_c": 32.33897059652867,
+    "depth_of_discharge": 0.3681087477273177,
+    "fast_charge_ratio": 0.4471546254710285,
+    "soh": 97.77159299028095
+  },
+  {
+    "cycles": 261,
+    "temperature_c": 41.160790500557496,
+    "depth_of_discharge": 0.7486304511263123,
+    "fast_charge_ratio": 0.0611058535473897,
+    "soh": 96.56740747530505
+  },
+  {
+    "cycles": 376,
+    "temperature_c": 29.011451489902278,
+    "depth_of_discharge": 0.8892528665926506,
+    "fast_charge_ratio": 0.39140341571127124,
+    "soh": 91.13290216214222
+  },
+  {
+    "cycles": 1279,
+    "temperature_c": 28.268024892503917,
+    "depth_of_discharge": 0.7691511453669931,
+    "fast_charge_ratio": 0.8859027475010073,
+    "soh": 70.06059119108956
+  },
+  {
+    "cycles": 1079,
+    "temperature_c": 18.91388937056623,
+    "depth_of_discharge": 0.48909415250588495,
+    "fast_charge_ratio": 0.8207492110436102,
+    "soh": 90.11339191488554
+  },
+  {
+    "cycles": 985,
+    "temperature_c": 39.883248859916364,
+    "depth_of_discharge": 0.29523457180417373,
+    "fast_charge_ratio": 0.11799565597807539,
+    "soh": 97.87517534879666
+  },
+  {
+    "cycles": 406,
+    "temperature_c": 18.92558239216528,
+    "depth_of_discharge": 0.6054639677319179,
+    "fast_charge_ratio": 0.5598349605838319,
+    "soh": 95.06220433474296
+  },
+  {
+    "cycles": 946,
+    "temperature_c": 51.89262710196451,
+    "depth_of_discharge": 0.4856777552613751,
+    "fast_charge_ratio": 0.2618261564214045,
+    "soh": 93.87287007599159
+  },
+  {
+    "cycles": 835,
+    "temperature_c": 20.97738612510708,
+    "depth_of_discharge": 0.6579541983077903,
+    "fast_charge_ratio": 0.31904857242623247,
+    "soh": 89.74907281216073
+  },
+  {
+    "cycles": 670,
+    "temperature_c": 51.58374820913286,
+    "depth_of_discharge": 0.5776097204524591,
+    "fast_charge_ratio": 0.8959373614016876,
+    "soh": 91.05658982736357
+  },
+  {
+    "cycles": 448,
+    "temperature_c": 25.498844619426706,
+    "depth_of_discharge": 0.8019735776380972,
+    "fast_charge_ratio": 0.21237687802014962,
+    "soh": 92.43095477032657
+  },
+  {
+    "cycles": 186,
+    "temperature_c": 27.056988485443206,
+    "depth_of_discharge": 0.5502771285141237,
+    "fast_charge_ratio": 0.3234378609713717,
+    "soh": 98.38046991025475
+  },
+  {
+    "cycles": 1159,
+    "temperature_c": 30.95726255964653,
+    "depth_of_discharge": 0.9055214519711394,
+    "fast_charge_ratio": 0.2678918509006499,
+    "soh": 74.02795864785628
+  },
+  {
+    "cycles": 1013,
+    "temperature_c": 37.241017905222634,
+    "depth_of_discharge": 0.48598680243797227,
+    "fast_charge_ratio": 0.5786936291810336,
+    "soh": 91.96362340862123
+  },
+  {
+    "cycles": 634,
+    "temperature_c": 33.74870461592948,
+    "depth_of_discharge": 0.48437634220071174,
+    "fast_charge_ratio": 0.4779103941269648,
+    "soh": 95.29316425569579
+  },
+  {
+    "cycles": 611,
+    "temperature_c": 18.07872476466097,
+    "depth_of_discharge": 0.36567737929290006,
+    "fast_charge_ratio": 0.23018997799147634,
+    "soh": 97.81701280189611
+  },
+  {
+    "cycles": 365,
+    "temperature_c": 40.65861511361589,
+    "depth_of_discharge": 0.7689880376034434,
+    "fast_charge_ratio": 0.6097714252892469,
+    "soh": 92.60890346862791
+  },
+  {
+    "cycles": 819,
+    "temperature_c": 38.18808558451511,
+    "depth_of_discharge": 0.665833905339712,
+    "fast_charge_ratio": 0.5782463974873168,
+    "soh": 87.82208113508102
+  },
+  {
+    "cycles": 501,
+    "temperature_c": 31.891398593051044,
+    "depth_of_discharge": 0.607992005732543,
+    "fast_charge_ratio": 0.209467935806585,
+    "soh": 95.13295186352792
+  },
+  {
+    "cycles": 1344,
+    "temperature_c": 37.16182668826842,
+    "depth_of_discharge": 0.7839145412265754,
+    "fast_charge_ratio": 0.010355537132126669,
+    "soh": 81.62918107492798
+  },
+  {
+    "cycles": 524,
+    "temperature_c": 33.771283234374714,
+    "depth_of_discharge": 0.4551840524405098,
+    "fast_charge_ratio": 0.6731183304281838,
+    "soh": 96.13768865309841
+  },
+  {
+    "cycles": 774,
+    "temperature_c": 20.49437471855291,
+    "depth_of_discharge": 0.30563958353508863,
+    "fast_charge_ratio": 0.30563753487515916,
+    "soh": 97.95709897910348
+  },
+  {
+    "cycles": 378,
+    "temperature_c": 43.30378820919785,
+    "depth_of_discharge": 0.3132553016430215,
+    "fast_charge_ratio": 0.6150278333458407,
+    "soh": 98.69089974859031
+  },
+  {
+    "cycles": 1218,
+    "temperature_c": 30.558296305156688,
+    "depth_of_discharge": 0.9454649936430674,
+    "fast_charge_ratio": 0.06945723579280987,
+    "soh": 74.5264316132503
+  },
+  {
+    "cycles": 1316,
+    "temperature_c": 44.161459434851906,
+    "depth_of_discharge": 0.6160037545824192,
+    "fast_charge_ratio": 0.7020192603629607,
+    "soh": 82.02961340322908
+  },
+  {
+    "cycles": 355,
+    "temperature_c": 24.82763764307725,
+    "depth_of_discharge": 0.8568982060859539,
+    "fast_charge_ratio": 0.19648906198019225,
+    "soh": 93.23333391609654
+  },
+  {
+    "cycles": 180,
+    "temperature_c": 22.19164015383314,
+    "depth_of_discharge": 0.6169299932327176,
+    "fast_charge_ratio": 0.29758693037186734,
+    "soh": 98.07330371014184
+  },
+  {
+    "cycles": 610,
+    "temperature_c": 47.5757037285305,
+    "depth_of_discharge": 0.7832129355359904,
+    "fast_charge_ratio": 0.2981907007837548,
+    "soh": 89.50837350438019
+  },
+  {
+    "cycles": 241,
+    "temperature_c": 20.31272639096161,
+    "depth_of_discharge": 0.2723395697813278,
+    "fast_charge_ratio": 0.2238446056180785,
+    "soh": 99.51298800384279
+  },
+  {
+    "cycles": 287,
+    "temperature_c": 26.794487797757967,
+    "depth_of_discharge": 0.4816341596692137,
+    "fast_charge_ratio": 0.3715062425240804,
+    "soh": 98.02608250395508
+  },
+  {
+    "cycles": 632,
+    "temperature_c": 28.343729999519624,
+    "depth_of_discharge": 0.6301954270838653,
+    "fast_charge_ratio": 0.2619709622675411,
+    "soh": 93.1551986901278
+  },
+  {
+    "cycles": 526,
+    "temperature_c": 21.834942380527316,
+    "depth_of_discharge": 0.372088310098738,
+    "fast_charge_ratio": 0.6634775141298432,
+    "soh": 97.4255863778856
+  },
+  {
+    "cycles": 609,
+    "temperature_c": 36.5833706238622,
+    "depth_of_discharge": 0.36863724031527967,
+    "fast_charge_ratio": 0.41842540805988665,
+    "soh": 97.46318116082725
+  },
+  {
+    "cycles": 907,
+    "temperature_c": 24.93695982265836,
+    "depth_of_discharge": 0.7492469340828134,
+    "fast_charge_ratio": 0.6175272765079215,
+    "soh": 82.55489307421433
+  },
+  {
+    "cycles": 909,
+    "temperature_c": 18.310978043051744,
+    "depth_of_discharge": 0.8285325649364315,
+    "fast_charge_ratio": 0.3392023607359163,
+    "soh": 82.0678696932585
+  },
+  {
+    "cycles": 755,
+    "temperature_c": 32.65491878107803,
+    "depth_of_discharge": 0.2877778099593361,
+    "fast_charge_ratio": 0.14824689038584532,
+    "soh": 98.41540195475682
+  },
+  {
+    "cycles": 847,
+    "temperature_c": 30.034147452657457,
+    "depth_of_discharge": 0.8974889736660132,
+    "fast_charge_ratio": 0.8250994844999407,
+    "soh": 73.82208803329772
+  },
+  {
+    "cycles": 140,
+    "temperature_c": 25.597569911201187,
+    "depth_of_discharge": 0.5879582998613886,
+    "fast_charge_ratio": 0.6706167398452806,
+    "soh": 98.2741343813994
+  },
+  {
+    "cycles": 1378,
+    "temperature_c": 31.875744674347107,
+    "depth_of_discharge": 0.9286942273611046,
+    "fast_charge_ratio": 0.8242911993244884,
+    "soh": 60.0
+  },
+  {
+    "cycles": 495,
+    "temperature_c": 47.96647953207042,
+    "depth_of_discharge": 0.5049278590195745,
+    "fast_charge_ratio": 0.736139188555915,
+    "soh": 95.33299041763024
+  },
+  {
+    "cycles": 569,
+    "temperature_c": 40.66041178353338,
+    "depth_of_discharge": 0.6674402660298586,
+    "fast_charge_ratio": 0.6065773799105862,
+    "soh": 91.34253870683388
+  },
+  {
+    "cycles": 316,
+    "temperature_c": 23.930730814104866,
+    "depth_of_discharge": 0.5398758891085949,
+    "fast_charge_ratio": 0.88946818112185,
+    "soh": 96.3345088807444
+  },
+  {
+    "cycles": 606,
+    "temperature_c": 50.12031673307022,
+    "depth_of_discharge": 0.884509489634807,
+    "fast_charge_ratio": 0.4468802154461777,
+    "soh": 85.31821188079381
+  },
+  {
+    "cycles": 811,
+    "temperature_c": 47.05235614638636,
+    "depth_of_discharge": 0.5326595310605035,
+    "fast_charge_ratio": 0.0699531254310257,
+    "soh": 94.57000420120579
+  },
+  {
+    "cycles": 378,
+    "temperature_c": 31.70811260379933,
+    "depth_of_discharge": 0.5101973393537411,
+    "fast_charge_ratio": 0.6851719186011775,
+    "soh": 96.4760656160609
+  },
+  {
+    "cycles": 739,
+    "temperature_c": 22.812568023694837,
+    "depth_of_discharge": 0.5237592911909639,
+    "fast_charge_ratio": 0.36359885686198706,
+    "soh": 94.06427586025951
+  },
+  {
+    "cycles": 813,
+    "temperature_c": 41.65302989092828,
+    "depth_of_discharge": 0.25676718027441564,
+    "fast_charge_ratio": 0.6737437274366351,
+    "soh": 98.06737642394597
+  },
+  {
+    "cycles": 1078,
+    "temperature_c": 38.75146643482333,
+    "depth_of_discharge": 0.4758682899371255,
+    "fast_charge_ratio": 0.2390471996037807,
+    "soh": 93.4404428455884
+  },
+  {
+    "cycles": 1295,
+    "temperature_c": 21.33332878039414,
+    "depth_of_discharge": 0.3564595574780274,
+    "fast_charge_ratio": 0.21198716021747258,
+    "soh": 95.67406543219006
+  },
+  {
+    "cycles": 1120,
+    "temperature_c": 19.64052895686103,
+    "depth_of_discharge": 0.2695785163118512,
+    "fast_charge_ratio": 0.5228402259019541,
+    "soh": 97.35263693010005
+  },
+  {
+    "cycles": 53,
+    "temperature_c": 44.67091003450781,
+    "depth_of_discharge": 0.6139457728715084,
+    "fast_charge_ratio": 0.027710321268934135,
+    "soh": 99.5055256599208
+  },
+  {
+    "cycles": 1035,
+    "temperature_c": 23.764664615005586,
+    "depth_of_discharge": 0.6374631749015448,
+    "fast_charge_ratio": 0.7564258142036374,
+    "soh": 84.4310296845877
+  },
+  {
+    "cycles": 1041,
+    "temperature_c": 45.15945574771648,
+    "depth_of_discharge": 0.39526207092008114,
+    "fast_charge_ratio": 0.5131713096378606,
+    "soh": 94.72444314334885
+  },
+  {
+    "cycles": 520,
+    "temperature_c": 36.00584049853639,
+    "depth_of_discharge": 0.5825296865567581,
+    "fast_charge_ratio": 0.7563210928242474,
+    "soh": 93.44578107278076
+  },
+  {
+    "cycles": 1318,
+    "temperature_c": 28.76971525796305,
+    "depth_of_discharge": 0.6613744594048415,
+    "fast_charge_ratio": 0.4547644949682784,
+    "soh": 82.10418523106921
+  },
+  {
+    "cycles": 1193,
+    "temperature_c": 50.245972177869575,
+    "depth_of_discharge": 0.6417628526423039,
+    "fast_charge_ratio": 0.10882885853381506,
+    "soh": 88.0748627272128
+  },
+  {
+    "cycles": 402,
+    "temperature_c": 33.07827128337491,
+    "depth_of_discharge": 0.8634790792717946,
+    "fast_charge_ratio": 0.6249489918997598,
+    "soh": 89.67111011985679
+  },
+  {
+    "cycles": 856,
+    "temperature_c": 25.05479882349802,
+    "depth_of_discharge": 0.7959433159712029,
+    "fast_charge_ratio": 0.22293423095368065,
+    "soh": 85.65764132854756
+  },
+  {
+    "cycles": 542,
+    "temperature_c": 51.45700317917698,
+    "depth_of_discharge": 0.7237496831439613,
+    "fast_charge_ratio": 0.5373226967391935,
+    "soh": 90.67364615738059
+  },
+  {
+    "cycles": 1256,
+    "temperature_c": 30.11479677332071,
+    "depth_of_discharge": 0.9494816818363228,
+    "fast_charge_ratio": 0.4624731937258182,
+    "soh": 64.6981457869388
+  },
+  {
+    "cycles": 630,
+    "temperature_c": 23.598870463149773,
+    "depth_of_discharge": 0.8128988333166247,
+    "fast_charge_ratio": 0.3957987449169367,
+    "soh": 87.56184030681608
+  },
+  {
+    "cycles": 210,
+    "temperature_c": 18.028834326500903,
+    "depth_of_discharge": 0.5375698035834631,
+    "fast_charge_ratio": 0.8255982241441397,
+    "soh": 97.65976898267563
+  },
+  {
+    "cycles": 925,
+    "temperature_c": 27.82148709250896,
+    "depth_of_discharge": 0.47032281139583065,
+    "fast_charge_ratio": 0.09083974756344973,
+    "soh": 95.11002179107675
+  },
+  {
+    "cycles": 423,
+    "temperature_c": 37.774938177717814,
+    "depth_of_discharge": 0.5865200440468019,
+    "fast_charge_ratio": 0.8573560132195476,
+    "soh": 94.29630982784454
+  },
+  {
+    "cycles": 298,
+    "temperature_c": 39.076369002961954,
+    "depth_of_discharge": 0.3669816322580669,
+    "fast_charge_ratio": 0.10062672618935091,
+    "soh": 99.00297431484886
+  },
+  {
+    "cycles": 846,
+    "temperature_c": 50.666092747002565,
+    "depth_of_discharge": 0.4039156665042375,
+    "fast_charge_ratio": 0.7690218441977156,
+    "soh": 94.80406362660821
+  },
+  {
+    "cycles": 685,
+    "temperature_c": 24.249158576707813,
+    "depth_of_discharge": 0.8171330429888246,
+    "fast_charge_ratio": 0.5530055863950789,
+    "soh": 84.91219334398082
+  },
+  {
+    "cycles": 330,
+    "temperature_c": 41.78372827570083,
+    "depth_of_discharge": 0.26804853214744173,
+    "fast_charge_ratio": 0.7780590336432788,
+    "soh": 99.07449444085894
+  },
+  {
+    "cycles": 125,
+    "temperature_c": 51.91734457560828,
+    "depth_of_discharge": 0.5235647033298196,
+    "fast_charge_ratio": 0.42226643563714306,
+    "soh": 98.89850050476139
+  },
+  {
+    "cycles": 900,
+    "temperature_c": 20.378212750604092,
+    "depth_of_discharge": 0.8147134500700592,
+    "fast_charge_ratio": 0.24481522502479172,
+    "soh": 83.94728662767295
+  },
+  {
+    "cycles": 996,
+    "temperature_c": 22.78333270065607,
+    "depth_of_discharge": 0.28367589877628274,
+    "fast_charge_ratio": 0.10772431320582516,
+    "soh": 98.04946693106238
+  },
+  {
+    "cycles": 844,
+    "temperature_c": 35.54151372064871,
+    "depth_of_discharge": 0.8593280592512531,
+    "fast_charge_ratio": 0.5767798459358593,
+    "soh": 79.14185888259934
+  },
+  {
+    "cycles": 778,
+    "temperature_c": 34.86075216942952,
+    "depth_of_discharge": 0.6271925083032582,
+    "fast_charge_ratio": 0.8576329711092836,
+    "soh": 88.04194888262965
+  },
+  {
+    "cycles": 526,
+    "temperature_c": 26.41499797884538,
+    "depth_of_discharge": 0.8838320736597877,
+    "fast_charge_ratio": 0.04843357678857015,
+    "soh": 90.54719373851003
+  },
+  {
+    "cycles": 567,
+    "temperature_c": 46.23563042826736,
+    "depth_of_discharge": 0.6635221638314777,
+    "fast_charge_ratio": 0.47626808959535966,
+    "soh": 92.10689529876855
+  },
+  {
+    "cycles": 942,
+    "temperature_c": 44.220196996000965,
+    "depth_of_discharge": 0.8282415320043689,
+    "fast_charge_ratio": 0.35994660394940814,
+    "soh": 81.13513679800297
+  },
+  {
+    "cycles": 366,
+    "temperature_c": 29.17870722571094,
+    "depth_of_discharge": 0.6370653944781659,
+    "fast_charge_ratio": 0.20135530974219337,
+    "soh": 96.11809967419696
+  },
+  {
+    "cycles": 541,
+    "temperature_c": 26.280005132670006,
+    "depth_of_discharge": 0.6402367466163406,
+    "fast_charge_ratio": 0.17067353105204056,
+    "soh": 94.35286172998829
+  },
+  {
+    "cycles": 1027,
+    "temperature_c": 46.37988301763997,
+    "depth_of_discharge": 0.9182291672572791,
+    "fast_charge_ratio": 0.495161129283433,
+    "soh": 72.41287348523639
+  },
+  {
+    "cycles": 507,
+    "temperature_c": 36.73640552596358,
+    "depth_of_discharge": 0.6579382091325523,
+    "fast_charge_ratio": 0.6003233849946755,
+    "soh": 92.53221236977059
+  },
+  {
+    "cycles": 893,
+    "temperature_c": 43.05225443972381,
+    "depth_of_discharge": 0.3848698532008609,
+    "fast_charge_ratio": 0.698897916060088,
+    "soh": 95.21859701609928
+  },
+  {
+    "cycles": 291,
+    "temperature_c": 19.808900068164792,
+    "depth_of_discharge": 0.3150660560250135,
+    "fast_charge_ratio": 0.4554476434917874,
+    "soh": 99.0897831793565
+  },
+  {
+    "cycles": 306,
+    "temperature_c": 30.40304237516746,
+    "depth_of_discharge": 0.7939095012598032,
+    "fast_charge_ratio": 0.039122942775441115,
+    "soh": 95.58445816151166
+  },
+  {
+    "cycles": 1297,
+    "temperature_c": 40.309560476268345,
+    "depth_of_discharge": 0.5521349045399916,
+    "fast_charge_ratio": 0.30122121239886956,
+    "soh": 88.90702434162718
+  },
+  {
+    "cycles": 603,
+    "temperature_c": 42.593302480667234,
+    "depth_of_discharge": 0.5753401111116341,
+    "fast_charge_ratio": 0.48486336653157697,
+    "soh": 93.65244532673276
+  },
+  {
+    "cycles": 797,
+    "temperature_c": 30.104365382297264,
+    "depth_of_discharge": 0.6159284940240456,
+    "fast_charge_ratio": 0.3729838143512621,
+    "soh": 91.092537778908
+  },
+  {
+    "cycles": 453,
+    "temperature_c": 46.37260063146503,
+    "depth_of_discharge": 0.4604136228228734,
+    "fast_charge_ratio": 0.18634787773924807,
+    "soh": 97.48553626514462
+  },
+  {
+    "cycles": 1269,
+    "temperature_c": 38.00522217997643,
+    "depth_of_discharge": 0.4720181669756791,
+    "fast_charge_ratio": 0.7780790048030303,
+    "soh": 89.39152838897492
+  },
+  {
+    "cycles": 325,
+    "temperature_c": 22.00809775174636,
+    "depth_of_discharge": 0.8359114465269516,
+    "fast_charge_ratio": 0.6648094352981764,
+    "soh": 91.99896319064413
+  },
+  {
+    "cycles": 177,
+    "temperature_c": 24.557969177013987,
+    "depth_of_discharge": 0.5678641558811813,
+    "fast_charge_ratio": 0.2544196841946487,
+    "soh": 98.43913440944554
+  },
+  {
+    "cycles": 628,
+    "temperature_c": 20.983989026663444,
+    "depth_of_discharge": 0.35508421315614364,
+    "fast_charge_ratio": 0.6233732671097026,
+    "soh": 97.26569815303885
+  },
+  {
+    "cycles": 1384,
+    "temperature_c": 18.0766810172535,
+    "depth_of_discharge": 0.4573834460085461,
+    "fast_charge_ratio": 0.050042279591081484,
+    "soh": 93.33027055701675
+  },
+  {
+    "cycles": 596,
+    "temperature_c": 34.72144749598546,
+    "depth_of_discharge": 0.4569258066191896,
+    "fast_charge_ratio": 0.6862924323550785,
+    "soh": 95.54358249756274
+  },
+  {
+    "cycles": 1384,
+    "temperature_c": 43.59426456754534,
+    "depth_of_discharge": 0.4833776034713708,
+    "fast_charge_ratio": 0.5557611237766625,
+    "soh": 89.28533078520819
+  },
+  {
+    "cycles": 703,
+    "temperature_c": 20.599792902234984,
+    "depth_of_discharge": 0.892848527084289,
+    "fast_charge_ratio": 0.3241686528364889,
+    "soh": 84.0590452064622
+  },
+  {
+    "cycles": 43,
+    "temperature_c": 19.838549107377613,
+    "depth_of_discharge": 0.3842591563018719,
+    "fast_charge_ratio": 0.403385776272232,
+    "soh": 99.7953714114183
+  },
+  {
+    "cycles": 95,
+    "temperature_c": 50.154311529938454,
+    "depth_of_discharge": 0.3316645374174615,
+    "fast_charge_ratio": 0.5698456232687406,
+    "soh": 99.59571666432387
+  },
+  {
+    "cycles": 1290,
+    "temperature_c": 23.21091985086842,
+    "depth_of_discharge": 0.6506580986135511,
+    "fast_charge_ratio": 0.35014844027619185,
+    "soh": 84.18228324837419
+  },
+  {
+    "cycles": 770,
+    "temperature_c": 35.104901871308144,
+    "depth_of_discharge": 0.6103510751926444,
+    "fast_charge_ratio": 0.28986377559870624,
+    "soh": 92.01457336600298
+  },
+  {
+    "cycles": 276,
+    "temperature_c": 39.01379059204502,
+    "depth_of_discharge": 0.26340472661875014,
+    "fast_charge_ratio": 0.3828508616154617,
+    "soh": 99.39951675687831
+  },
+  {
+    "cycles": 1022,
+    "temperature_c": 21.328796473945395,
+    "depth_of_discharge": 0.5360302693770583,
+    "fast_charge_ratio": 0.7336886035737519,
+    "soh": 89.25861468368947
+  },
+  {
+    "cycles": 1320,
+    "temperature_c": 41.49271365894477,
+    "depth_of_discharge": 0.9349129152282261,
+    "fast_charge_ratio": 0.7128900794332295,
+    "soh": 60.0
+  },
+  {
+    "cycles": 1094,
+    "temperature_c": 33.50928580736139,
+    "depth_of_discharge": 0.6454063207884141,
+    "fast_charge_ratio": 0.7664577048669035,
+    "soh": 83.03227489299572
+  },
+  {
+    "cycles": 636,
+    "temperature_c": 33.09757553194795,
+    "depth_of_discharge": 0.2506807327126431,
+    "fast_charge_ratio": 0.7221590686989134,
+    "soh": 98.52324728841286
+  },
+  {
+    "cycles": 630,
+    "temperature_c": 37.810004161410134,
+    "depth_of_discharge": 0.45979170188815865,
+    "fast_charge_ratio": 0.3221361894338281,
+    "soh": 96.18814952153535
+  },
+  {
+    "cycles": 934,
+    "temperature_c": 37.34447936743051,
+    "depth_of_discharge": 0.5390358992947546,
+    "fast_charge_ratio": 0.49386937679386134,
+    "soh": 91.34428491257492
+  },
+  {
+    "cycles": 846,
+    "temperature_c": 40.70634161571104,
+    "depth_of_discharge": 0.5729994827268107,
+    "fast_charge_ratio": 0.08846394377367671,
+    "soh": 93.36586510501805
+  },
+  {
+    "cycles": 228,
+    "temperature_c": 31.29058106311384,
+    "depth_of_discharge": 0.7586959088872273,
+    "fast_charge_ratio": 0.4474556386519202,
+    "soh": 95.92598681077297
+  },
+  {
+    "cycles": 456,
+    "temperature_c": 36.67486617951903,
+    "depth_of_discharge": 0.9140248178767555,
+    "fast_charge_ratio": 0.13155689379310817,
+    "soh": 90.59591275225675
+  },
+  {
+    "cycles": 111,
+    "temperature_c": 49.070259624903656,
+    "depth_of_discharge": 0.3628649259066237,
+    "fast_charge_ratio": 0.4335466329964954,
+    "soh": 99.49923998857683
+  },
+  {
+    "cycles": 1059,
+    "temperature_c": 45.16065611119143,
+    "depth_of_discharge": 0.3070299257864448,
+    "fast_charge_ratio": 0.8030727103289471,
+    "soh": 96.17138675110048
+  },
+  {
+    "cycles": 187,
+    "temperature_c": 35.74942654314158,
+    "depth_of_discharge": 0.8932456598995314,
+    "fast_charge_ratio": 0.7071706048534855,
+    "soh": 94.59898325781883
+  },
+  {
+    "cycles": 215,
+    "temperature_c": 22.556780593945312,
+    "depth_of_discharge": 0.33643708440236075,
+    "fast_charge_ratio": 0.09567617180431108,
+    "soh": 99.40240220156107
+  },
+  {
+    "cycles": 1164,
+    "temperature_c": 43.01590227368396,
+    "depth_of_discharge": 0.9419053174760366,
+    "fast_charge_ratio": 0.23009805729566624,
+    "soh": 72.53527795963576
+  },
+  {
+    "cycles": 624,
+    "temperature_c": 44.21235465447562,
+    "depth_of_discharge": 0.44479730751672025,
+    "fast_charge_ratio": 0.13438014895213618,
+    "soh": 96.91240258445279
+  },
+  {
+    "cycles": 141,
+    "temperature_c": 51.81924294670702,
+    "depth_of_discharge": 0.5327460338411804,
+    "fast_charge_ratio": 0.23473696162760407,
+    "soh": 98.87268651298646
+  },
+  {
+    "cycles": 584,
+    "temperature_c": 34.38358914240821,
+    "depth_of_discharge": 0.6356385563923161,
+    "fast_charge_ratio": 0.6561730984170197,
+    "soh": 91.7157558253014
+  },
+  {
+    "cycles": 793,
+    "temperature_c": 37.61352816883342,
+    "depth_of_discharge": 0.2733688905386893,
+    "fast_charge_ratio": 0.761401052038276,
+    "soh": 97.77090705836132
+  },
+  {
+    "cycles": 243,
+    "temperature_c": 20.03106177594438,
+    "depth_of_discharge": 0.6372641099765114,
+    "fast_charge_ratio": 0.713096184849371,
+    "soh": 96.42125436116132
+  },
+  {
+    "cycles": 1301,
+    "temperature_c": 50.03415290125643,
+    "depth_of_discharge": 0.4029238804119648,
+    "fast_charge_ratio": 0.7483243726378944,
+    "soh": 92.16759603469234
+  },
+  {
+    "cycles": 315,
+    "temperature_c": 20.168661143113056,
+    "depth_of_discharge": 0.4967191407943453,
+    "fast_charge_ratio": 0.5368948795877345,
+    "soh": 97.4495076764596
+  },
+  {
+    "cycles": 1050,
+    "temperature_c": 30.361956287687157,
+    "depth_of_discharge": 0.25662322368098367,
+    "fast_charge_ratio": 0.1026037926620673,
+    "soh": 98.31529206375714
+  },
+  {
+    "cycles": 690,
+    "temperature_c": 36.900424114291845,
+    "depth_of_discharge": 0.815573030639689,
+    "fast_charge_ratio": 0.05947012876578944,
+    "soh": 89.3315346950253
+  },
+  {
+    "cycles": 397,
+    "temperature_c": 26.05676365656734,
+    "depth_of_discharge": 0.5996536487280787,
+    "fast_charge_ratio": 0.10389159058947918,
+    "soh": 96.5468484974853
+  },
+  {
+    "cycles": 1072,
+    "temperature_c": 47.29470472331583,
+    "depth_of_discharge": 0.8914178033059891,
+    "fast_charge_ratio": 0.850401466694522,
+    "soh": 66.86674109880889
+  },
+  {
+    "cycles": 1281,
+    "temperature_c": 49.95760209361201,
+    "depth_of_discharge": 0.698482856578351,
+    "fast_charge_ratio": 0.600845523705491,
+    "soh": 78.75951267099418
+  },
+  {
+    "cycles": 279,
+    "temperature_c": 49.344341451004084,
+    "depth_of_discharge": 0.5989162744750494,
+    "fast_charge_ratio": 0.012868281509698222,
+    "soh": 97.71836519754599
+  },
+  {
+    "cycles": 550,
+    "temperature_c": 41.31151766547464,
+    "depth_of_discharge": 0.667122258670972,
+    "fast_charge_ratio": 0.6752251904004233,
+    "soh": 91.30453037205308
+  },
+  {
+    "cycles": 449,
+    "temperature_c": 47.773110124205296,
+    "depth_of_discharge": 0.2545890510532114,
+    "fast_charge_ratio": 0.8900985038701296,
+    "soh": 98.79617688916309
+  },
+  {
+    "cycles": 741,
+    "temperature_c": 51.42222763069387,
+    "depth_of_discharge": 0.7252176469771379,
+    "fast_charge_ratio": 0.7627945972433087,
+    "soh": 85.48019192681744
+  },
+  {
+    "cycles": 832,
+    "temperature_c": 42.22743348025661,
+    "depth_of_discharge": 0.7340311985733549,
+    "fast_charge_ratio": 0.37150399105782134,
+    "soh": 86.80091339197082
+  },
+  {
+    "cycles": 1371,
+    "temperature_c": 39.29927409299961,
+    "depth_of_discharge": 0.8591727339624702,
+    "fast_charge_ratio": 0.14870304176895535,
+    "soh": 74.72082801534464
+  },
+  {
+    "cycles": 381,
+    "temperature_c": 42.09215537271879,
+    "depth_of_discharge": 0.6595484748374504,
+    "fast_charge_ratio": 0.8269119636300724,
+    "soh": 93.60106770188074
+  },
+  {
+    "cycles": 815,
+    "temperature_c": 42.94742734690254,
+    "depth_of_discharge": 0.6673537821839968,
+    "fast_charge_ratio": 0.5370497204871764,
+    "soh": 88.1143141984305
+  },
+  {
+    "cycles": 1274,
+    "temperature_c": 41.5312253263177,
+    "depth_of_discharge": 0.6027092706694644,
+    "fast_charge_ratio": 0.8369818620506865,
+    "soh": 82.11094298445515
+  },
+  {
+    "cycles": 509,
+    "temperature_c": 38.96327683403583,
+    "depth_of_discharge": 0.49788792643214785,
+    "fast_charge_ratio": 0.7566448209450866,
+    "soh": 95.29981241758884
+  },
+  {
+    "cycles": 585,
+    "temperature_c": 19.94525918674246,
+    "depth_of_discharge": 0.5943363009338063,
+    "fast_charge_ratio": 0.16155649027398095,
+    "soh": 94.77853933852813
+  },
+  {
+    "cycles": 1018,
+    "temperature_c": 33.96386488187272,
+    "depth_of_discharge": 0.32520264923093145,
+    "fast_charge_ratio": 0.25917095038095855,
+    "soh": 97.05194953613629
+  },
+  {
+    "cycles": 518,
+    "temperature_c": 47.15933988451579,
+    "depth_of_discharge": 0.5108995738075306,
+    "fast_charge_ratio": 0.7724953167146804,
+    "soh": 94.90809581108145
+  },
+  {
+    "cycles": 570,
+    "temperature_c": 28.850991543199697,
+    "depth_of_discharge": 0.9079613203550116,
+    "fast_charge_ratio": 0.36249104323159725,
+    "soh": 86.26800305723143
+  },
+  {
+    "cycles": 737,
+    "temperature_c": 49.814901592589614,
+    "depth_of_discharge": 0.3668301514656314,
+    "fast_charge_ratio": 0.1508662257397944,
+    "soh": 97.46631821737137
+  },
+  {
+    "cycles": 964,
+    "temperature_c": 46.41085841224068,
+    "depth_of_discharge": 0.6912551602001067,
+    "fast_charge_ratio": 0.4282880480446714,
+    "soh": 85.91226250038044
+  },
+  {
+    "cycles": 602,
+    "temperature_c": 21.297178744551164,
+    "depth_of_discharge": 0.8788574398286411,
+    "fast_charge_ratio": 0.08575924893722921,
+    "soh": 88.96570011553035
+  },
+  {
+    "cycles": 230,
+    "temperature_c": 44.64000637550954,
+    "depth_of_discharge": 0.2764058458052067,
+    "fast_charge_ratio": 0.8883962225173497,
+    "soh": 99.26036641427308
+  },
+  {
+    "cycles": 441,
+    "temperature_c": 34.00298390460331,
+    "depth_of_discharge": 0.34670366216024673,
+    "fast_charge_ratio": 0.23446379454563784,
+    "soh": 98.5605931840345
+  },
+  {
+    "cycles": 1296,
+    "temperature_c": 22.540417576113768,
+    "depth_of_discharge": 0.46085036432257176,
+    "fast_charge_ratio": 0.7937925198229674,
+    "soh": 89.6023331329099
+  },
+  {
+    "cycles": 236,
+    "temperature_c": 28.274487347675727,
+    "depth_of_discharge": 0.9299553969230032,
+    "fast_charge_ratio": 0.41786148848881327,
+    "soh": 93.80035395637194
+  },
+  {
+    "cycles": 684,
+    "temperature_c": 32.02685939833229,
+    "depth_of_discharge": 0.37789691266270165,
+    "fast_charge_ratio": 0.14430208467631286,
+    "soh": 97.54719303299797
+  },
+  {
+    "cycles": 150,
+    "temperature_c": 28.8452167756957,
+    "depth_of_discharge": 0.7080599368444502,
+    "fast_charge_ratio": 0.11449542697037654,
+    "soh": 98.15362654922733
+  },
+  {
+    "cycles": 976,
+    "temperature_c": 42.874495904866876,
+    "depth_of_discharge": 0.9358602502549442,
+    "fast_charge_ratio": 0.5839071415006812,
+    "soh": 71.27070289036821
+  },
+  {
+    "cycles": 826,
+    "temperature_c": 48.9151791245998,
+    "depth_of_discharge": 0.34978536958060974,
+    "fast_charge_ratio": 0.8873693523007196,
+    "soh": 95.9476480044718
+  },
+  {
+    "cycles": 1279,
+    "temperature_c": 46.97826490517136,
+    "depth_of_discharge": 0.6304443819563421,
+    "fast_charge_ratio": 0.3321683114005984,
+    "soh": 85.42399294030193
+  },
+  {
+    "cycles": 657,
+    "temperature_c": 45.195623114963084,
+    "depth_of_discharge": 0.4762129752102361,
+    "fast_charge_ratio": 0.22920445994575736,
+    "soh": 96.00089277537342
+  },
+  {
+    "cycles": 874,
+    "temperature_c": 26.56564874010054,
+    "depth_of_discharge": 0.6330439621320523,
+    "fast_charge_ratio": 0.5557461905531408,
+    "soh": 88.42107285955697
+  },
+  {
+    "cycles": 220,
+    "temperature_c": 48.89391906662807,
+    "depth_of_discharge": 0.4887997495522302,
+    "fast_charge_ratio": 0.643653548033045,
+    "soh": 98.12038651454003
+  },
+  {
+    "cycles": 500,
+    "temperature_c": 23.48526569744231,
+    "depth_of_discharge": 0.5350041070145088,
+    "fast_charge_ratio": 0.6972259816435451,
+    "soh": 94.85896523738563
+  },
+  {
+    "cycles": 1126,
+    "temperature_c": 45.3565299146852,
+    "depth_of_discharge": 0.25138256034845646,
+    "fast_charge_ratio": 0.8811073128394149,
+    "soh": 97.14779706106883
+  },
+  {
+    "cycles": 81,
+    "temperature_c": 39.97547624204701,
+    "depth_of_discharge": 0.9352797528803454,
+    "fast_charge_ratio": 0.8243406597056804,
+    "soh": 97.24915889835817
+  },
+  {
+    "cycles": 709,
+    "temperature_c": 49.81030161853329,
+    "depth_of_discharge": 0.6700856551945236,
+    "fast_charge_ratio": 0.74830033284298,
+    "soh": 88.22386539006597
+  },
+  {
+    "cycles": 1038,
+    "temperature_c": 30.776123612776686,
+    "depth_of_discharge": 0.7285593601399577,
+    "fast_charge_ratio": 0.3033429180516054,
+    "soh": 84.54605063659164
+  },
+  {
+    "cycles": 578,
+    "temperature_c": 34.63601103831286,
+    "depth_of_discharge": 0.5532441474066914,
+    "fast_charge_ratio": 0.2722509550771088,
+    "soh": 95.12633987578792
+  },
+  {
+    "cycles": 1017,
+    "temperature_c": 24.137443010653016,
+    "depth_of_discharge": 0.500879443278633,
+    "fast_charge_ratio": 0.5034910497186285,
+    "soh": 91.82592447318012
+  },
+  {
+    "cycles": 807,
+    "temperature_c": 37.78065499792516,
+    "depth_of_discharge": 0.9465173353601432,
+    "fast_charge_ratio": 0.07481457190031013,
+    "soh": 82.9911183697119
+  },
+  {
+    "cycles": 1254,
+    "temperature_c": 28.471567621044095,
+    "depth_of_discharge": 0.5342183759577426,
+    "fast_charge_ratio": 0.47443775486457646,
+    "soh": 88.74374406021782
+  },
+  {
+    "cycles": 567,
+    "temperature_c": 41.63383481728725,
+    "depth_of_discharge": 0.4533961584852959,
+    "fast_charge_ratio": 0.530793880568228,
+    "soh": 96.17242294959928
+  },
+  {
+    "cycles": 658,
+    "temperature_c": 41.05934987548808,
+    "depth_of_discharge": 0.47864272880978775,
+    "fast_charge_ratio": 0.35582011886678055,
+    "soh": 95.58416562274856
+  },
+  {
+    "cycles": 147,
+    "temperature_c": 24.656370638657734,
+    "depth_of_discharge": 0.31468555012335536,
+    "fast_charge_ratio": 0.5442133797432602,
+    "soh": 99.50516814434387
+  },
+  {
+    "cycles": 961,
+    "temperature_c": 25.329157928148252,
+    "depth_of_discharge": 0.3846720340692046,
+    "fast_charge_ratio": 0.4577941216862571,
+    "soh": 95.56433079531332
+  },
+  {
+    "cycles": 1151,
+    "temperature_c": 36.107294944813006,
+    "depth_of_discharge": 0.6008169439893111,
+    "fast_charge_ratio": 0.43868496753134517,
+    "soh": 87.2204940875106
+  },
+  {
+    "cycles": 66,
+    "temperature_c": 19.367166573782573,
+    "depth_of_discharge": 0.5717870522996503,
+    "fast_charge_ratio": 0.7873689320751102,
+    "soh": 99.17494842719066
+  },
+  {
+    "cycles": 1196,
+    "temperature_c": 29.384046512573704,
+    "depth_of_discharge": 0.45714395110639805,
+    "fast_charge_ratio": 0.8700101639530559,
+    "soh": 90.1738030348143
+  },
+  {
+    "cycles": 594,
+    "temperature_c": 31.805701619082235,
+    "depth_of_discharge": 0.6230067749132524,
+    "fast_charge_ratio": 0.49970368222775197,
+    "soh": 92.62216584675373
+  },
+  {
+    "cycles": 1327,
+    "temperature_c": 31.809629239034194,
+    "depth_of_discharge": 0.8317719627414178,
+    "fast_charge_ratio": 0.200325820361296,
+    "soh": 76.13624796208022
+  },
+  {
+    "cycles": 131,
+    "temperature_c": 25.061784760118677,
+    "depth_of_discharge": 0.5630013324501133,
+    "fast_charge_ratio": 0.35232749002943375,
+    "soh": 98.77877150173377
+  },
+  {
+    "cycles": 174,
+    "temperature_c": 42.05589183420247,
+    "depth_of_discharge": 0.7662477057517355,
+    "fast_charge_ratio": 0.7146027720870568,
+    "soh": 96.26786595657484
+  },
+  {
+    "cycles": 969,
+    "temperature_c": 34.050756711281686,
+    "depth_of_discharge": 0.5297329183306888,
+    "fast_charge_ratio": 0.4685714524582829,
+    "soh": 91.46787073339324
+  },
+  {
+    "cycles": 1079,
+    "temperature_c": 23.356133115844713,
+    "depth_of_discharge": 0.4851935661533633,
+    "fast_charge_ratio": 0.5517165863201855,
+    "soh": 91.62026024651118
+  },
+  {
+    "cycles": 143,
+    "temperature_c": 51.84669756487138,
+    "depth_of_discharge": 0.38556240362513317,
+    "fast_charge_ratio": 0.013582226590644998,
+    "soh": 99.46561592124887
+  },
+  {
+    "cycles": 68,
+    "temperature_c": 33.143848930550874,
+    "depth_of_discharge": 0.6482553518345873,
+    "fast_charge_ratio": 0.10128149736443588,
+    "soh": 99.28795913825769
+  },
+  {
+    "cycles": 1300,
+    "temperature_c": 40.88967817164318,
+    "depth_of_discharge": 0.6708232571206423,
+    "fast_charge_ratio": 0.7056805853649972,
+    "soh": 78.91885870166794
+  },
+  {
+    "cycles": 712,
+    "temperature_c": 25.36496458646359,
+    "depth_of_discharge": 0.9005615688372709,
+    "fast_charge_ratio": 0.6904344608491371,
+    "soh": 79.38406875121493
+  },
+  {
+    "cycles": 1085,
+    "temperature_c": 33.85059460462646,
+    "depth_of_discharge": 0.32137435809835985,
+    "fast_charge_ratio": 0.2578270810282952,
+    "soh": 96.93569075430975
+  },
+  {
+    "cycles": 931,
+    "temperature_c": 26.41343889714763,
+    "depth_of_discharge": 0.8866074789663227,
+    "fast_charge_ratio": 0.3719385974005817,
+    "soh": 78.49095678389156
+  },
+  {
+    "cycles": 927,
+    "temperature_c": 18.431092316828252,
+    "depth_of_discharge": 0.9309146568914587,
+    "fast_charge_ratio": 0.5406190970367455,
+    "soh": 73.71400294404467
+  },
+  {
+    "cycles": 829,
+    "temperature_c": 29.098107163324357,
+    "depth_of_discharge": 0.36040356500463866,
+    "fast_charge_ratio": 0.7600855705207245,
+    "soh": 95.9888249763983
+  },
+  {
+    "cycles": 510,
+    "temperature_c": 34.41494778146071,
+    "depth_of_discharge": 0.3022256922196388,
+    "fast_charge_ratio": 0.5923637431664023,
+    "soh": 98.40117734280071
+  },
+  {
+    "cycles": 1280,
+    "temperature_c": 41.23436257640154,
+    "depth_of_discharge": 0.469262869782177,
+    "fast_charge_ratio": 0.6721688578028533,
+    "soh": 90.00996845823
+  },
+  {
+    "cycles": 455,
+    "temperature_c": 19.938583672663427,
+    "depth_of_discharge": 0.4721838567355634,
+    "fast_charge_ratio": 0.8518872353105859,
+    "soh": 96.0427718223159
+  },
+  {
+    "cycles": 468,
+    "temperature_c": 32.234594402342694,
+    "depth_of_discharge": 0.3345654268445265,
+    "fast_charge_ratio": 0.28115695938348406,
+    "soh": 98.53089559737631
+  },
+  {
+    "cycles": 404,
+    "temperature_c": 47.10776519328923,
+    "depth_of_discharge": 0.3853141091907361,
+    "fast_charge_ratio": 0.6436180641034994,
+    "soh": 97.86688459089385
+  },
+  {
+    "cycles": 92,
+    "temperature_c": 29.1216868680228,
+    "depth_of_discharge": 0.28607431947327466,
+    "fast_charge_ratio": 0.4357445002984681,
+    "soh": 99.74769046729786
+  },
+  {
+    "cycles": 1051,
+    "temperature_c": 51.35437658131877,
+    "depth_of_discharge": 0.8698284060394829,
+    "fast_charge_ratio": 0.555631404707901,
+    "soh": 73.69795918026479
+  },
+  {
+    "cycles": 1207,
+    "temperature_c": 47.586678117612806,
+    "depth_of_discharge": 0.6885442433453313,
+    "fast_charge_ratio": 0.10612262619525224,
+    "soh": 86.15829173382758
+  },
+  {
+    "cycles": 940,
+    "temperature_c": 31.03451180486008,
+    "depth_of_discharge": 0.493535087759385,
+    "fast_charge_ratio": 0.5945017130686784,
+    "soh": 92.24400364685181
+  },
+  {
+    "cycles": 636,
+    "temperature_c": 33.41412795261756,
+    "depth_of_discharge": 0.34117133814027145,
+    "fast_charge_ratio": 0.6527672649388594,
+    "soh": 97.38816477399456
+  },
+  {
+    "cycles": 1350,
+    "temperature_c": 22.5126710394937,
+    "depth_of_discharge": 0.7636802318709481,
+    "fast_charge_ratio": 0.6083112415126797,
+    "soh": 73.1796147045626
+  },
+  {
+    "cycles": 1112,
+    "temperature_c": 39.1377954615334,
+    "depth_of_discharge": 0.8954487127160126,
+    "fast_charge_ratio": 0.26023400428363475,
+    "soh": 75.7555848515915
+  },
+  {
+    "cycles": 1090,
+    "temperature_c": 38.82026351365852,
+    "depth_of_discharge": 0.8156286935410343,
+    "fast_charge_ratio": 0.67054931880189,
+    "soh": 74.38620073744192
+  },
+  {
+    "cycles": 1266,
+    "temperature_c": 43.89379067724148,
+    "depth_of_discharge": 0.2708649699876718,
+    "fast_charge_ratio": 0.7169261737193979,
+    "soh": 96.59557628635157
+  },
+  {
+    "cycles": 347,
+    "temperature_c": 44.489186352378425,
+    "depth_of_discharge": 0.4622675982465374,
+    "fast_charge_ratio": 0.4917636659619317,
+    "soh": 97.60302724699372
+  },
+  {
+    "cycles": 870,
+    "temperature_c": 45.61570493279111,
+    "depth_of_discharge": 0.3207864304989982,
+    "fast_charge_ratio": 0.36341115132235374,
+    "soh": 97.34028248326635
+  },
+  {
+    "cycles": 571,
+    "temperature_c": 32.27119723050463,
+    "depth_of_discharge": 0.8834884417933799,
+    "fast_charge_ratio": 0.8715838149217491,
+    "soh": 82.47813731453957
+  },
+  {
+    "cycles": 1166,
+    "temperature_c": 42.950456153619,
+    "depth_of_discharge": 0.3300361840670547,
+    "fast_charge_ratio": 0.8068868816001779,
+    "soh": 95.13609998157979
+  },
+  {
+    "cycles": 1179,
+    "temperature_c": 22.146667037126775,
+    "depth_of_discharge": 0.8534291090986471,
+    "fast_charge_ratio": 0.5570833700457414,
+    "soh": 71.62063996874093
+  },
+  {
+    "cycles": 1015,
+    "temperature_c": 26.394337858267768,
+    "depth_of_discharge": 0.6084463743579648,
+    "fast_charge_ratio": 0.42095223525883335,
+    "soh": 88.58219452228204
+  },
+  {
+    "cycles": 426,
+    "temperature_c": 27.09250968530884,
+    "depth_of_discharge": 0.6863678476931833,
+    "fast_charge_ratio": 0.5063545975220592,
+    "soh": 93.55297547663385
+  },
+  {
+    "cycles": 223,
+    "temperature_c": 30.77857410481903,
+    "depth_of_discharge": 0.6557396807172409,
+    "fast_charge_ratio": 0.6318165541308837,
+    "soh": 96.66747431588503
+  },
+  {
+    "cycles": 1322,
+    "temperature_c": 25.29948529712863,
+    "depth_of_discharge": 0.45870399273221957,
+    "fast_charge_ratio": 0.033968512593313405,
+    "soh": 93.67512299376382
+  },
+  {
+    "cycles": 503,
+    "temperature_c": 25.298591221760155,
+    "depth_of_discharge": 0.5277793960767633,
+    "fast_charge_ratio": 0.6634925154496475,
+    "soh": 95.05864557305676
+  },
+  {
+    "cycles": 144,
+    "temperature_c": 33.51984534733473,
+    "depth_of_discharge": 0.3804782386448361,
+    "fast_charge_ratio": 0.8526768499685429,
+    "soh": 99.16293300081867
+  },
+  {
+    "cycles": 222,
+    "temperature_c": 37.78140030514645,
+    "depth_of_discharge": 0.7917304351229068,
+    "fast_charge_ratio": 0.7507334508832038,
+    "soh": 94.83783300916649
+  },
+  {
+    "cycles": 728,
+    "temperature_c": 33.960352350303005,
+    "depth_of_discharge": 0.26404978211402447,
+    "fast_charge_ratio": 0.17081369836273558,
+    "soh": 98.68460995070534
+  },
+  {
+    "cycles": 772,
+    "temperature_c": 26.130910710295865,
+    "depth_of_discharge": 0.38378343065105264,
+    "fast_charge_ratio": 0.25874219354090455,
+    "soh": 96.89694666223895
+  },
+  {
+    "cycles": 913,
+    "temperature_c": 27.602902284089303,
+    "depth_of_discharge": 0.2975972065712604,
+    "fast_charge_ratio": 0.728428421838246,
+    "soh": 97.03462061307532
+  },
+  {
+    "cycles": 146,
+    "temperature_c": 19.298863328004753,
+    "depth_of_discharge": 0.6814813240601222,
+    "fast_charge_ratio": 0.07847938082579604,
+    "soh": 98.38904102095168
+  },
+  {
+    "cycles": 676,
+    "temperature_c": 30.395274247877186,
+    "depth_of_discharge": 0.8209530290166973,
+    "fast_charge_ratio": 0.22277150878165888,
+    "soh": 87.9442133448193
+  },
+  {
+    "cycles": 1112,
+    "temperature_c": 23.12847457420392,
+    "depth_of_discharge": 0.6902823444675215,
+    "fast_charge_ratio": 0.6354514661673062,
+    "soh": 81.66000056286225
+  },
+  {
+    "cycles": 770,
+    "temperature_c": 44.74076624370603,
+    "depth_of_discharge": 0.789001435291184,
+    "fast_charge_ratio": 0.633182688953198,
+    "soh": 83.40077170168956
+  },
+  {
+    "cycles": 141,
+    "temperature_c": 23.817439337306467,
+    "depth_of_discharge": 0.8238252428823206,
+    "fast_charge_ratio": 0.8595286799568305,
+    "soh": 96.24905010232227
+  },
+  {
+    "cycles": 405,
+    "temperature_c": 40.36306525592602,
+    "depth_of_discharge": 0.2612520433716336,
+    "fast_charge_ratio": 0.5037401184975514,
+    "soh": 99.07997636547123
+  },
+  {
+    "cycles": 790,
+    "temperature_c": 33.479385566231585,
+    "depth_of_discharge": 0.33201244183440265,
+    "fast_charge_ratio": 0.07862133838931674,
+    "soh": 97.92213586772543
+  },
+  {
+    "cycles": 893,
+    "temperature_c": 48.80710974482568,
+    "depth_of_discharge": 0.4567024555022967,
+    "fast_charge_ratio": 0.06384343126514858,
+    "soh": 95.61372532309056
+  }
+]

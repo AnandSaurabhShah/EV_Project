@@ -1,0 +1,764 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String           @id @default(cuid())
+  email         String           @unique
+  name          String
+  passwordHash  String
+  isActive      Boolean          @default(true)
+  roleId        String
+  role          Role             @relation(fields: [roleId], references: [id])
+  auditLogs     AuditLog[]
+  conversations AiConversation[]
+  feedback      AiFeedback[]
+  notifications Notification[]
+  reports       Report[]
+  createdAt     DateTime         @default(now())
+  updatedAt     DateTime         @updatedAt
+  deletedAt     DateTime?
+}
+
+model Role {
+  id              String           @id @default(cuid())
+  name            String           @unique
+  description     String?
+  users           User[]
+  rolePermissions RolePermission[]
+  createdAt       DateTime         @default(now())
+  updatedAt       DateTime         @updatedAt
+  deletedAt       DateTime?
+}
+
+model Permission {
+  id              String           @id @default(cuid())
+  resource        String
+  action          String
+  description     String?
+  rolePermissions RolePermission[]
+  createdAt       DateTime         @default(now())
+  updatedAt       DateTime         @updatedAt
+  deletedAt       DateTime?
+
+  @@unique([resource, action])
+}
+
+model RolePermission {
+  id           String     @id @default(cuid())
+  roleId       String
+  permissionId String
+  role         Role       @relation(fields: [roleId], references: [id])
+  permission   Permission @relation(fields: [permissionId], references: [id])
+  createdAt    DateTime   @default(now())
+  updatedAt    DateTime   @updatedAt
+  deletedAt    DateTime?
+
+  @@unique([roleId, permissionId])
+}
+
+model AuditLog {
+  id        String   @id @default(cuid())
+  userId    String?
+  user      User?    @relation(fields: [userId], references: [id])
+  action    String
+  resource  String
+  metadata  Json?
+  ipAddress String?
+  createdAt DateTime @default(now())
+
+  @@index([userId, createdAt])
+}
+
+model Fleet {
+  id              String           @id @default(cuid())
+  name            String
+  region          String
+  type            String
+  status          String           @default("active")
+  utilization     Float            @default(0.82)
+  availability    Float            @default(0.94)
+  vehicles        Vehicle[]
+  routes          Route[]
+  emissionRecords EmissionRecord[]
+  alerts          Alert[]
+  createdAt       DateTime         @default(now())
+  updatedAt       DateTime         @updatedAt
+  deletedAt       DateTime?
+}
+
+model VehicleModel {
+  id          String            @id @default(cuid())
+  manufacturer String
+  name        String
+  type        String
+  batteryKwh  Float
+  rangeKm     Float
+  payloadKg   Float
+  vehicles    Vehicle[]
+  batches     ProductionBatch[]
+  createdAt   DateTime          @default(now())
+  updatedAt   DateTime          @updatedAt
+  deletedAt   DateTime?
+}
+
+model Vehicle {
+  id               String              @id @default(cuid())
+  vin              String              @unique
+  fleetId          String
+  modelId          String
+  driverId         String?
+  routeId          String?
+  status           String              @default("available")
+  region           String
+  odometerKm       Float               @default(0)
+  stateOfCharge    Float               @default(80)
+  latitude         Float               @default(37.7749)
+  longitude        Float               @default(-122.4194)
+  riskScore        Float               @default(0.2)
+  fleet            Fleet               @relation(fields: [fleetId], references: [id])
+  model            VehicleModel        @relation(fields: [modelId], references: [id])
+  driver           Driver?             @relation(fields: [driverId], references: [id])
+  route            Route?              @relation(fields: [routeId], references: [id])
+  batteryPack      BatteryPack?
+  digitalTwin      DigitalTwin?
+  maintenanceJobs  MaintenanceJob[]
+  predictions      FailurePrediction[]
+  chargingSessions ChargingSession[]
+  alerts           Alert[]
+  traceability     TraceabilityLink[]
+  emissionRecords  EmissionRecord[]
+  createdAt        DateTime            @default(now())
+  updatedAt        DateTime            @updatedAt
+  deletedAt        DateTime?
+
+  @@index([fleetId, status])
+  @@index([region, riskScore])
+}
+
+model Driver {
+  id           String    @id @default(cuid())
+  name         String
+  licenseClass String
+  safetyScore  Float     @default(0.9)
+  region       String
+  vehicles     Vehicle[]
+  routes       Route[]
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+  deletedAt    DateTime?
+}
+
+model Route {
+  id             String    @id @default(cuid())
+  name           String
+  region         String
+  distanceKm     Float
+  averageTraffic Float     @default(0.5)
+  fleetId        String?
+  driverId       String?
+  fleet          Fleet?    @relation(fields: [fleetId], references: [id])
+  driver         Driver?   @relation(fields: [driverId], references: [id])
+  vehicles       Vehicle[]
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+  deletedAt      DateTime?
+}
+
+model DigitalTwin {
+  id             String                @id @default(cuid())
+  vehicleId      String                @unique
+  vehicle        Vehicle               @relation(fields: [vehicleId], references: [id])
+  currentState   Json
+  predictedState Json
+  riskScore      Float                 @default(0.2)
+  snapshots      DigitalTwinSnapshot[]
+  createdAt      DateTime              @default(now())
+  updatedAt      DateTime              @updatedAt
+  deletedAt      DateTime?
+}
+
+model DigitalTwinSnapshot {
+  id            String      @id @default(cuid())
+  digitalTwinId String
+  digitalTwin   DigitalTwin @relation(fields: [digitalTwinId], references: [id])
+  capturedAt    DateTime    @default(now())
+  state         Json
+
+  @@index([digitalTwinId, capturedAt])
+}
+
+model BatteryPack {
+  id               String                  @id @default(cuid())
+  serial           String                  @unique
+  vehicleId        String?                 @unique
+  vehicle          Vehicle?                @relation(fields: [vehicleId], references: [id])
+  chemistry        String
+  capacityKwh      Float
+  stateOfHealth    Float                   @default(94)
+  stateOfCharge    Float                   @default(80)
+  temperatureC     Float                   @default(28)
+  cycleCount       Int                     @default(0)
+  status           String                  @default("nominal")
+  modules          BatteryModule[]
+  snapshots        BatteryHealthSnapshot[]
+  chargingSessions ChargingSession[]
+  traceability     TraceabilityLink[]
+  createdAt        DateTime                @default(now())
+  updatedAt        DateTime                @updatedAt
+  deletedAt        DateTime?
+}
+
+model BatteryModule {
+  id            String        @id @default(cuid())
+  batteryPackId String
+  batteryPack   BatteryPack   @relation(fields: [batteryPackId], references: [id])
+  serial        String
+  position      Int
+  voltage       Float         @default(92)
+  temperatureC  Float         @default(28)
+  cells         BatteryCell[]
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+  deletedAt     DateTime?
+
+  @@unique([batteryPackId, position])
+}
+
+model BatteryCell {
+  id                 String        @id @default(cuid())
+  batteryModuleId    String
+  batteryModule      BatteryModule @relation(fields: [batteryModuleId], references: [id])
+  serial             String
+  position           Int
+  voltage            Float         @default(3.7)
+  internalResistance Float         @default(0.018)
+  temperatureC       Float         @default(28)
+  createdAt          DateTime      @default(now())
+  updatedAt          DateTime      @updatedAt
+  deletedAt          DateTime?
+}
+
+model BatteryHealthSnapshot {
+  id              String      @id @default(cuid())
+  batteryPackId   String
+  batteryPack     BatteryPack @relation(fields: [batteryPackId], references: [id])
+  recordedAt      DateTime    @default(now())
+  stateOfHealth   Float
+  stateOfCharge   Float
+  temperatureC    Float
+  cycleCount      Int
+  degradationRate Float
+
+  @@index([batteryPackId, recordedAt])
+}
+
+model ChargingSession {
+  id            String           @id @default(cuid())
+  batteryPackId String
+  vehicleId     String?
+  stationId     String?
+  batteryPack   BatteryPack      @relation(fields: [batteryPackId], references: [id])
+  vehicle       Vehicle?         @relation(fields: [vehicleId], references: [id])
+  station       ChargingStation? @relation(fields: [stationId], references: [id])
+  startTime     DateTime         @default(now())
+  endTime       DateTime?
+  energyKwh     Float            @default(0)
+  costUsd       Float            @default(0)
+  status        String           @default("active")
+  createdAt     DateTime         @default(now())
+  updatedAt     DateTime         @updatedAt
+  deletedAt     DateTime?
+}
+
+model ChargingStation {
+  id          String               @id @default(cuid())
+  name        String
+  region      String
+  latitude    Float
+  longitude   Float
+  chargerType String
+  capacityKw  Float
+  totalPorts  Int
+  availablePorts Int
+  status      String               @default("online")
+  sessions    ChargingSession[]
+  queueEvents ChargingQueueEvent[]
+  createdAt   DateTime             @default(now())
+  updatedAt   DateTime             @updatedAt
+  deletedAt   DateTime?
+}
+
+model ChargingQueueEvent {
+  id                String          @id @default(cuid())
+  chargingStationId String
+  station           ChargingStation @relation(fields: [chargingStationId], references: [id])
+  vehicleId         String?
+  occurredAt        DateTime        @default(now())
+  eventType         String
+  waitMinutes       Int             @default(0)
+  priorityScore     Float           @default(0)
+  metadata          Json?
+
+  @@index([chargingStationId, occurredAt])
+}
+
+model Technician {
+  id           String           @id @default(cuid())
+  name         String
+  region       String
+  skillSet     Json
+  utilization  Float            @default(0.7)
+  jobs         MaintenanceJob[]
+  createdAt    DateTime         @default(now())
+  updatedAt    DateTime         @updatedAt
+  deletedAt    DateTime?
+}
+
+model Workshop {
+  id        String           @id @default(cuid())
+  name      String
+  region    String
+  capacity  Int
+  status    String           @default("open")
+  jobs      MaintenanceJob[]
+  createdAt DateTime         @default(now())
+  updatedAt DateTime         @updatedAt
+  deletedAt DateTime?
+}
+
+model MaintenanceJob {
+  id            String               @id @default(cuid())
+  vehicleId     String?
+  technicianId  String?
+  workshopId    String?
+  title         String
+  status        String               @default("scheduled")
+  priority      String               @default("medium")
+  scheduledAt   DateTime
+  completedAt   DateTime?
+  estimatedCost Float                @default(0)
+  actualCost    Float?
+  vehicle       Vehicle?             @relation(fields: [vehicleId], references: [id])
+  technician    Technician?          @relation(fields: [technicianId], references: [id])
+  workshop      Workshop?            @relation(fields: [workshopId], references: [id])
+  parts         MaintenanceJobPart[]
+  createdAt     DateTime             @default(now())
+  updatedAt     DateTime             @updatedAt
+  deletedAt     DateTime?
+}
+
+model FailurePrediction {
+  id                     String   @id @default(cuid())
+  vehicleId              String
+  vehicle                Vehicle  @relation(fields: [vehicleId], references: [id])
+  component              String
+  probability            Float
+  remainingUsefulLifeDays Int
+  confidence             Float
+  recordedAt             DateTime @default(now())
+  evidence               Json
+
+  @@index([vehicleId, recordedAt])
+}
+
+model SparePart {
+  id             String               @id @default(cuid())
+  sku            String               @unique
+  name           String
+  category       String
+  stock          Int                  @default(0)
+  reorderPoint   Int                  @default(5)
+  unitCost       Float                @default(0)
+  jobParts       MaintenanceJobPart[]
+  createdAt      DateTime             @default(now())
+  updatedAt      DateTime             @updatedAt
+  deletedAt      DateTime?
+}
+
+model MaintenanceJobPart {
+  id               String         @id @default(cuid())
+  maintenanceJobId String
+  sparePartId      String
+  quantity         Int
+  unitCost         Float
+  job              MaintenanceJob @relation(fields: [maintenanceJobId], references: [id])
+  sparePart        SparePart      @relation(fields: [sparePartId], references: [id])
+  createdAt        DateTime       @default(now())
+  updatedAt        DateTime       @updatedAt
+  deletedAt        DateTime?
+}
+
+model Supplier {
+  id                String             @id @default(cuid())
+  name              String
+  country           String
+  riskScore         Float              @default(0.2)
+  reliabilityScore  Float              @default(0.9)
+  carbonScore       Float              @default(0.7)
+  costScore         Float              @default(0.7)
+  qualityScore      Float              @default(0.85)
+  status            String             @default("approved")
+  supplierMaterials SupplierMaterial[]
+  purchaseOrders    PurchaseOrder[]
+  events            SupplyChainEvent[]
+  inventories       Inventory[]
+  createdAt         DateTime           @default(now())
+  updatedAt         DateTime           @updatedAt
+  deletedAt         DateTime?
+}
+
+model Material {
+  id                String             @id @default(cuid())
+  name              String
+  category          String
+  unit              String
+  criticality       String             @default("medium")
+  supplierMaterials SupplierMaterial[]
+  inventories       Inventory[]
+  purchaseOrders    PurchaseOrder[]
+  supplyEvents      SupplyChainEvent[]
+  traceability      TraceabilityLink[]
+  createdAt         DateTime           @default(now())
+  updatedAt         DateTime           @updatedAt
+  deletedAt         DateTime?
+}
+
+model SupplierMaterial {
+  id          String   @id @default(cuid())
+  supplierId  String
+  materialId  String
+  leadTimeDays Int
+  unitCost    Float
+  qualityPpm  Float
+  supplier    Supplier @relation(fields: [supplierId], references: [id])
+  material    Material @relation(fields: [materialId], references: [id])
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  deletedAt   DateTime?
+
+  @@unique([supplierId, materialId])
+}
+
+model Inventory {
+  id          String              @id @default(cuid())
+  materialId  String
+  supplierId  String?
+  plantId     String?
+  material    Material            @relation(fields: [materialId], references: [id])
+  supplier    Supplier?           @relation(fields: [supplierId], references: [id])
+  plant       ManufacturingPlant? @relation(fields: [plantId], references: [id])
+  quantity    Float
+  safetyStock Float
+  location    String
+  status      String              @default("healthy")
+  createdAt   DateTime            @default(now())
+  updatedAt   DateTime            @updatedAt
+  deletedAt   DateTime?
+}
+
+model PurchaseOrder {
+  id          String   @id @default(cuid())
+  supplierId  String
+  materialId  String
+  supplier    Supplier @relation(fields: [supplierId], references: [id])
+  material    Material @relation(fields: [materialId], references: [id])
+  status      String   @default("open")
+  quantity    Float
+  unitCost    Float
+  orderedAt   DateTime @default(now())
+  expectedAt  DateTime
+  receivedAt  DateTime?
+  events      SupplyChainEvent[]
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  deletedAt   DateTime?
+}
+
+model SupplyChainEvent {
+  id              String         @id @default(cuid())
+  supplierId      String?
+  materialId      String?
+  purchaseOrderId String?
+  supplier        Supplier?      @relation(fields: [supplierId], references: [id])
+  material        Material?      @relation(fields: [materialId], references: [id])
+  purchaseOrder   PurchaseOrder? @relation(fields: [purchaseOrderId], references: [id])
+  occurredAt      DateTime       @default(now())
+  eventType       String
+  severity        String
+  payload         Json
+
+  @@index([supplierId, occurredAt])
+}
+
+model ManufacturingPlant {
+  id          String             @id @default(cuid())
+  name        String
+  region      String
+  country     String
+  capacity    Int
+  status      String             @default("operational")
+  batches     ProductionBatch[]
+  inventories Inventory[]
+  emissions   EmissionRecord[]
+  createdAt   DateTime           @default(now())
+  updatedAt   DateTime           @updatedAt
+  deletedAt   DateTime?
+}
+
+model ProductionBatch {
+  id          String              @id @default(cuid())
+  plantId     String
+  modelId     String?
+  plant       ManufacturingPlant  @relation(fields: [plantId], references: [id])
+  model       VehicleModel?       @relation(fields: [modelId], references: [id])
+  status      String              @default("running")
+  quantity    Int
+  startedAt   DateTime            @default(now())
+  completedAt DateTime?
+  defectRate  Float               @default(0)
+  inspections QualityInspection[]
+  defects     Defect[]
+  traceability TraceabilityLink[]
+  createdAt   DateTime            @default(now())
+  updatedAt   DateTime            @updatedAt
+  deletedAt   DateTime?
+}
+
+model QualityInspection {
+  id         String          @id @default(cuid())
+  batchId    String
+  batch      ProductionBatch @relation(fields: [batchId], references: [id])
+  inspector  String
+  result     String
+  score      Float
+  measuredAt DateTime        @default(now())
+  notes      String?
+  defects    Defect[]
+  createdAt  DateTime        @default(now())
+  updatedAt  DateTime        @updatedAt
+  deletedAt  DateTime?
+}
+
+model Defect {
+  id           String             @id @default(cuid())
+  batchId      String
+  inspectionId String?
+  batch        ProductionBatch    @relation(fields: [batchId], references: [id])
+  inspection   QualityInspection? @relation(fields: [inspectionId], references: [id])
+  severity     String
+  category     String
+  description  String
+  status       String             @default("open")
+  createdAt    DateTime           @default(now())
+  updatedAt    DateTime           @updatedAt
+  deletedAt    DateTime?
+}
+
+model TraceabilityLink {
+  id            String           @id @default(cuid())
+  batchId        String
+  vehicleId      String?
+  batteryPackId  String?
+  materialId     String?
+  relationType   String
+  metadata       Json?
+  batch          ProductionBatch @relation(fields: [batchId], references: [id])
+  vehicle        Vehicle?        @relation(fields: [vehicleId], references: [id])
+  batteryPack    BatteryPack?    @relation(fields: [batteryPackId], references: [id])
+  material       Material?       @relation(fields: [materialId], references: [id])
+  createdAt      DateTime        @default(now())
+  updatedAt      DateTime        @updatedAt
+  deletedAt      DateTime?
+}
+
+model EmissionRecord {
+  id          String              @id @default(cuid())
+  fleetId     String?
+  vehicleId   String?
+  plantId     String?
+  fleet       Fleet?              @relation(fields: [fleetId], references: [id])
+  vehicle     Vehicle?            @relation(fields: [vehicleId], references: [id])
+  plant       ManufacturingPlant? @relation(fields: [plantId], references: [id])
+  recordedAt  DateTime            @default(now())
+  scope       String
+  source      String
+  co2eKg      Float
+  intensity   Float
+  metadata    Json?
+
+  @@index([fleetId, recordedAt])
+}
+
+model CarbonTarget {
+  id          String   @id @default(cuid())
+  name        String
+  baselineKg  Float
+  targetKg    Float
+  targetDate  DateTime
+  owner       String
+  status      String   @default("on-track")
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  deletedAt   DateTime?
+}
+
+model CarbonCredit {
+  id          String   @id @default(cuid())
+  projectName String
+  registry    String
+  tonnes      Float
+  priceUsd    Float
+  status      String   @default("available")
+  retiredAt   DateTime?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  deletedAt   DateTime?
+}
+
+model AiRecommendation {
+  id              String       @id @default(cuid())
+  agent           String
+  subjectType     String
+  subjectId       String
+  reasoning       String
+  confidence      Float
+  evidence        Json
+  businessImpact  String
+  financialImpact Float?
+  carbonImpact    Float?
+  risk            String
+  alternatives    Json
+  priority        String
+  status          String       @default("open")
+  feedback        AiFeedback[]
+  createdAt       DateTime     @default(now())
+  updatedAt       DateTime     @updatedAt
+  deletedAt       DateTime?
+
+  @@index([status, createdAt])
+}
+
+model AiConversation {
+  id        String      @id @default(cuid())
+  userId    String?
+  user      User?       @relation(fields: [userId], references: [id])
+  title     String
+  status    String      @default("active")
+  messages  AiMessage[]
+  createdAt DateTime    @default(now())
+  updatedAt DateTime    @updatedAt
+  deletedAt DateTime?
+}
+
+model AiMessage {
+  id             String         @id @default(cuid())
+  conversationId String
+  conversation   AiConversation @relation(fields: [conversationId], references: [id])
+  role           String
+  content        String
+  metadata       Json?
+  createdAt      DateTime       @default(now())
+
+  @@index([conversationId, createdAt])
+}
+
+model AiFeedback {
+  id               String            @id @default(cuid())
+  userId           String?
+  recommendationId String?
+  user             User?             @relation(fields: [userId], references: [id])
+  recommendation   AiRecommendation? @relation(fields: [recommendationId], references: [id])
+  rating           Int
+  comment          String?
+  createdAt        DateTime          @default(now())
+  updatedAt        DateTime          @updatedAt
+  deletedAt        DateTime?
+}
+
+model SimulationConfiguration {
+  id              String            @id @default(cuid())
+  name            String
+  mode            String            @default("demo")
+  speedMultiplier Int               @default(1)
+  running         Boolean           @default(true)
+  config          Json
+  events          SimulationEvent[]
+  createdAt       DateTime          @default(now())
+  updatedAt       DateTime          @updatedAt
+  deletedAt       DateTime?
+}
+
+model SimulationEvent {
+  id              String                   @id @default(cuid())
+  configurationId String?
+  configuration   SimulationConfiguration? @relation(fields: [configurationId], references: [id])
+  type            String
+  channel         String
+  payload         Json
+  occurredAt      DateTime                 @default(now())
+
+  @@index([configurationId, occurredAt])
+}
+
+model Alert {
+  id        String   @id @default(cuid())
+  fleetId   String?
+  vehicleId String?
+  fleet     Fleet?   @relation(fields: [fleetId], references: [id])
+  vehicle   Vehicle? @relation(fields: [vehicleId], references: [id])
+  title     String
+  message   String
+  severity  String
+  status    String   @default("open")
+  source    String
+  payload   Json?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  deletedAt DateTime?
+
+  @@index([status, severity, createdAt])
+}
+
+model Notification {
+  id        String   @id @default(cuid())
+  userId    String?
+  user      User?    @relation(fields: [userId], references: [id])
+  title     String
+  message   String
+  status    String   @default("unread")
+  channel   String   @default("in-app")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  deletedAt DateTime?
+}
+
+model Report {
+  id        String   @id @default(cuid())
+  userId    String?
+  user      User?    @relation(fields: [userId], references: [id])
+  type      String
+  format    String
+  status    String   @default("queued")
+  fileName  String?
+  fileMime  String?
+  fileData  String?
+  error     String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  deletedAt DateTime?
+}
+
+model SystemSetting {
+  id        String   @id @default(cuid())
+  key       String   @unique
+  value     Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  deletedAt DateTime?
+}
